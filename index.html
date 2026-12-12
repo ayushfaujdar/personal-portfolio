@@ -52,7 +52,25 @@
   .nav-links a{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:10px 14px;border:1px solid rgba(255,255,255,.35);border-radius:99px;min-height:36px;display:inline-flex;align-items:center;transition:background .2s,color .2s}
   .nav-links a:hover{background:#fff;color:#000}
   .nav-clock{font-family:var(--mono);font-size:11px;letter-spacing:.08em}
-  @media(max-width:640px){ .nav-links a{padding:8px 10px;font-size:10px} .nav-clock{display:none} }
+  .nav-short{display:none}
+  @media(max-width:760px){
+    nav{padding:12px 14px;gap:10px}
+    .logo{font-size:18px;flex:0 0 auto}
+    .nav-clock{display:none}
+    .nav-links{flex:1 1 auto;justify-content:flex-end;gap:4px;flex-wrap:nowrap;min-width:0}
+    .nav-links a{padding:8px 9px;font-size:9.5px;letter-spacing:.04em;min-height:34px;white-space:nowrap}
+    .nav-full{display:none}
+    .nav-short{display:inline}
+    .hero{justify-content:flex-start;min-height:auto;padding:92px 18px 0}
+    .hero-meta{gap:8px 14px;font-size:10px}
+    footer{padding:72px 18px 28px}
+    .foot-links .btn{max-width:100%}
+  }
+  @media(max-width:400px){
+    nav{padding:10px;gap:6px}
+    .logo{font-size:16px}
+    .nav-links a{padding:7px;font-size:9px}
+  }
 
   /* HERO */
   .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:110px 24px 0;position:relative;background:radial-gradient(900px 500px at 85% 10%,rgba(200,243,29,.10),transparent 60%),var(--black)}
@@ -227,7 +245,7 @@
   <div class="nav-links">
     <a href="#work" data-hover>Work</a>
     <a href="#about" data-hover>About</a>
-    <a href="#oss" data-hover>Open Source</a>
+    <a href="#oss" data-hover aria-label="Open Source"><span class="nav-full">Open Source</span><span class="nav-short">OSS</span></a>
     <a href="#freelance" data-hover>Hire me</a>
     <a href="#contact" data-hover>Contact</a>
   </div>
@@ -492,7 +510,9 @@
   <p style="font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9a978c;margin:0 0 18px">( 07 — Contact ) &nbsp;·&nbsp; Got a freelance project, an internship, a collab, or a hard problem?</p>
   <h2 class="foot-big"><span class="f-line">LET'S</span><br><span class="f-line outline">BUILD</span> <span class="f-line serif">something</span><br><span class="f-line">REAL ↗</span></h2>
   <div class="foot-links">
-    <a class="btn btn-solid magnetic" href="https://github.com/ayushfaujdar" target="_blank" rel="noopener" data-hover>GitHub — @ayushfaujdar ↗</a>
+    <a class="btn btn-solid magnetic" href="mailto:ayushfaujdar007@gmail.com" data-hover>ayushfaujdar007@gmail.com ↗</a>
+    <a class="btn btn-ghost magnetic" href="tel:+917060706876" data-hover>+91 7060706876 ↗</a>
+    <a class="btn btn-ghost magnetic" href="https://github.com/ayushfaujdar" target="_blank" rel="noopener" data-hover>GitHub — @ayushfaujdar ↗</a>
     <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/ayush-faujdar-558571225/" target="_blank" rel="noopener" data-hover>LinkedIn ↗</a>
     <a class="btn btn-ghost magnetic" href="#work" data-hover>Revisit the work ↑</a>
   </div>
