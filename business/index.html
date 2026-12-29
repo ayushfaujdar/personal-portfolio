@@ -1,174 +1,214 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ayush Faujdar — Websites, AI Chatbots & Automation for Businesses</title>
-<meta name="description" content="Bold, colourful websites and AI chatbots for small businesses in India and the US. Research-first design, 5-7 day delivery.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+<meta name="description" content="Professional websites and AI chatbots for small businesses in India and the US. Research-first design, 5–7 day delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}:root{--bg:#070812;--panel:#101024;--ink:#f8f7ff;--mut:#a7a5c4;--pink:#ff2e88;--orange:#ff7a18;--violet:#7c3aed;--teal:#00d9c0;--lime:#b6f09c;--yellow:#ffd60a}
-html{scroll-behavior:smooth}body{font-family:Archivo,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 400px at 10% 0%,rgba(255,46,136,.25),transparent 60%),radial-gradient(700px 500px at 90% 10%,rgba(0,217,192,.20),transparent 60%),radial-gradient(800px 600px at 50% 90%,rgba(124,58,237,.28),transparent 60%);pointer-events:none;z-index:0}
-#glow{position:fixed;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,122,24,.18),transparent 65%);pointer-events:none;transform:translate(-50%,-50%);z-index:1;transition:opacity .3s}
-.wrap{max-width:1280px;margin:0 auto;padding:0 28px;position:relative;z-index:2}
-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;position:sticky;top:0;background:rgba(7,8,18,.78);backdrop-filter:blur(14px);z-index:50}
-.logo{font-size:26px;font-weight:900;color:var(--ink);text-decoration:none;letter-spacing:-.02em}.logo em{font-style:normal;background:linear-gradient(90deg,var(--pink),var(--orange),var(--yellow));-webkit-background-clip:text;background-clip:text;color:transparent}
-.links a{color:var(--ink);text-decoration:none;margin:0 15px;font-weight:600;font-size:15px;position:relative}.links a:after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--pink),var(--teal));transition:.35s}.links a:hover:after{width:100%}
-.btn{display:inline-block;background:linear-gradient(90deg,var(--pink),var(--orange));color:#fff;padding:15px 30px;border-radius:999px;text-decoration:none;font-weight:800;transition:.35s cubic-bezier(.2,.7,.2,1);box-shadow:0 10px 34px rgba(255,46,136,.35)}
-.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 18px 44px rgba(255,122,24,.45)}
-.btn.ghost{background:rgba(255,255,255,.06);color:var(--ink);border:1.5px solid rgba(255,255,255,.35);box-shadow:none}.btn.ghost:hover{border-color:var(--teal);color:var(--teal)}
-.hero{padding:96px 0 56px;text-align:left}.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:12px;font-weight:800;color:var(--teal);margin-bottom:22px}
-h1{font-size:clamp(52px,8.5vw,116px);line-height:.98;font-weight:900;letter-spacing:-.03em;text-transform:uppercase}
-h1 .grad{background:linear-gradient(92deg,var(--pink),var(--orange) 35%,var(--yellow) 55%,var(--teal) 80%,var(--violet));background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shift 7s ease infinite}
-h1 .serif{font-family:Fraunces,serif;font-style:italic;text-transform:none;font-weight:600;color:var(--lime)}
-@keyframes shift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-.sub{font-size:20px;color:var(--mut);max-width:62ch;margin:30px 0 38px;line-height:1.6}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:64px}
-.stat{border-radius:22px;padding:26px;color:#0b0b18;transition:.4s}.stat:hover{transform:translateY(-6px) rotate(-1deg)}
-.stat:nth-child(1){background:linear-gradient(135deg,var(--yellow),var(--orange))}.stat:nth-child(2){background:linear-gradient(135deg,var(--teal),#38bdf8)}
-.stat:nth-child(3){background:linear-gradient(135deg,var(--pink),var(--violet));color:#fff}.stat:nth-child(4){background:linear-gradient(135deg,var(--lime),var(--teal))}
-.stat b{font-size:52px;display:block;font-weight:900;letter-spacing:-.02em}.stat span{font-weight:700;opacity:.85}
-.marquee{overflow:hidden;background:linear-gradient(90deg,var(--pink),var(--violet),#2563eb,var(--teal));transform:rotate(-1.2deg) scale(1.03);padding:16px 0;margin:64px 0 0;white-space:nowrap}
-.marquee div{display:inline-block;animation:scroll 24s linear infinite;font-weight:900;font-size:24px;text-transform:uppercase;letter-spacing:.04em;color:#fff}
-.marquee span{margin:0 24px}@keyframes scroll{to{transform:translateX(-50%)}}
-section{padding:96px 0 24px}h2{font-size:clamp(40px,5.6vw,72px);font-weight:900;letter-spacing:-.025em;line-height:1.02;text-transform:uppercase}
-h2 .grad{background:linear-gradient(90deg,var(--teal),var(--pink),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{color:var(--mut);font-size:18px;margin:18px 0 44px;max-width:64ch;line-height:1.6}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
-.card{text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid rgba(255,255,255,.09);border-radius:26px;padding:18px;transition:box-shadow .4s;transform-style:preserve-3d;will-change:transform}
-.card:hover{box-shadow:0 30px 70px -18px var(--c1),0 0 0 1.5px var(--c1)}
-.card.extra{display:none}.grid.open .card.extra{display:block;animation:pop .6s cubic-bezier(.2,.7,.2,1) both}
-@keyframes pop{from{opacity:0;transform:translateY(34px) scale(.97)}to{opacity:1;transform:none}}
-.frame{border-radius:18px;overflow:hidden;background:linear-gradient(135deg,var(--c1),var(--c2));padding:10px}
-.bar{display:flex;align-items:center;gap:6px;padding:2px 4px 10px}.bar span{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.85)}.bar em{margin-left:10px;font-style:normal;font-size:12px;font-weight:700;color:rgba(255,255,255,.92);letter-spacing:.05em}
-.thumb{position:relative;border-radius:12px;overflow:hidden;height:300px;background:#fff}
-.thumb iframe{width:1280px;height:960px;border:0;transform:scale(.44);transform-origin:0 0;pointer-events:none;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-.card:hover .thumb iframe{transform:scale(.48)}
-.open{position:absolute;right:14px;bottom:14px;background:#0b0b18;color:#fff;font-weight:800;font-size:13px;padding:10px 16px;border-radius:999px;opacity:0;transform:translateY(10px);transition:.35s}
+:root{--paper:#F6F7F9;--white:#fff;--ink:#0C1424;--ink2:#111C30;--slate:#5B6675;--line:#E3E7EE;--accent:#2447E0;--accent-d:#1B37B4;--tint:#EBEEFC}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:0;z-index:50;background:rgba(246,247,249,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.navin{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-family:"Space Grotesk";font-size:23px;font-weight:700;letter-spacing:-.02em;color:var(--ink);text-decoration:none}.logo b{color:var(--accent)}
+.links a{color:var(--ink);text-decoration:none;margin:0 16px;font-weight:500;font-size:15px;position:relative}
+.links a:after{content:"";position:absolute;left:0;bottom:-5px;height:2px;width:0;background:var(--accent);transition:.3s}
+.links a:hover:after{width:100%}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;transition:.3s;box-shadow:0 8px 24px rgba(36,71,224,.25)}
+.btn:hover{background:var(--accent-d);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);box-shadow:none}.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero{padding:96px 0 64px;position:relative}
+.hero:before{content:"";position:absolute;right:-160px;top:-80px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(36,71,224,.14),transparent 65%);pointer-events:none}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:12px;font-weight:700;color:var(--accent);margin-bottom:24px;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:36px;height:2px;background:var(--accent)}
+h1{font-family:"Space Grotesk";font-size:clamp(44px,6.4vw,84px);line-height:1.02;letter-spacing:-.03em;font-weight:700;max-width:900px}
+h1 em{font-family:"Instrument Serif";font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em}
+.sub{font-size:19px;line-height:1.65;color:var(--slate);max-width:640px;margin:28px 0 36px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:64px}
+.stat{background:var(--white);padding:28px}.stat b{font-family:"Space Grotesk";font-size:38px;letter-spacing:-.02em}.stat b i{font-style:normal;color:var(--accent)}
+.stat p{color:var(--slate);font-size:14px;margin-top:6px}
+.marquee{background:var(--ink);color:#fff;overflow:hidden;padding:16px 0;transform:rotate(-.6deg) scale(1.02)}
+.track{display:flex;gap:48px;white-space:nowrap;animation:scroll 26s linear infinite;font-family:"Space Grotesk";font-weight:600;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.track span b{color:#8FA6FF;font-weight:600}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+.dark{background:var(--ink);color:#fff}
+.kicker{text-transform:uppercase;letter-spacing:.22em;font-size:12px;font-weight:700;color:var(--accent);margin-bottom:18px}
+.dark .kicker{color:#8FA6FF}
+h2{font-family:"Space Grotesk";font-size:clamp(34px,4.4vw,56px);letter-spacing:-.025em;line-height:1.08;font-weight:700}
+h2 em{font-family:"Instrument Serif";font-style:italic;font-weight:400;color:var(--accent)}
+.dark h2 em{color:#8FA6FF}
+.lead{color:var(--slate);font-size:17px;line-height:1.65;max-width:620px;margin-top:18px}
+.dark .lead{color:#A9B4C8}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:52px}
+.card{text-decoration:none;color:#fff;background:var(--ink2);border:1px solid #1E2A44;border-radius:18px;overflow:hidden;transition:.4s cubic-bezier(.2,.7,.2,1)}
+.card:hover{transform:translateY(-6px);border-color:#33477A;box-shadow:0 24px 48px rgba(0,0,0,.35)}
+.card.extra{display:none}.grid.all .card.extra{display:block}
+.thumb{position:relative;height:300px;overflow:hidden;background:#0A101D}
+.bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#0A101D;border-bottom:1px solid #1E2A44;position:relative;z-index:2}
+.bar span{width:9px;height:9px;border-radius:50%;background:#2A3854}.bar em{font-style:normal;color:#7C8AA5;font-size:12px;margin-left:10px}
+.thumb iframe{width:1280px;height:860px;border:0;transform:scale(.46);transform-origin:top left;pointer-events:none;transition:.6s}
+.card:hover .thumb iframe{transform:scale(.485)}
+.open{position:absolute;right:16px;bottom:16px;background:var(--accent);color:#fff;font-size:13px;font-weight:600;padding:9px 16px;border-radius:999px;opacity:0;transform:translateY(8px);transition:.35s;z-index:3}
 .card:hover .open{opacity:1;transform:none}
-.meta{display:flex;justify-content:space-between;align-items:flex-start;margin:20px 4px 6px}.meta h3{font-size:26px;font-weight:800;letter-spacing:-.01em}
-.cat{color:var(--c1);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.12em;margin-top:5px}
-.num{font-weight:900;font-size:20px;background:linear-gradient(135deg,var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.desc{color:var(--mut);line-height:1.55;margin:6px 4px 8px}
-.viewall{text-align:center;margin:48px 0 8px}
-.band{border-radius:34px;padding:64px 48px;margin-top:40px;position:relative;overflow:hidden}
-.band.violet{background:linear-gradient(135deg,#2a0a5e,#7c3aed 55%,#ff2e88)}
-.band.teal{background:linear-gradient(135deg,#022c2c,#0d9488 55%,#2563eb)}
-.band h2{color:#fff}.band .lead{color:rgba(255,255,255,.85)}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.s{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:28px;backdrop-filter:blur(6px);transition:.4s}
-.s:hover{transform:translateY(-8px) rotate(-.6deg);background:rgba(255,255,255,.18)}
-.s .dot{width:44px;height:44px;border-radius:14px;margin-bottom:18px}
-.s h3{font-size:21px;margin-bottom:10px}.s p{color:rgba(255,255,255,.85);line-height:1.55}.s b{display:block;margin-top:16px;font-size:19px}
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
-.step{border-radius:22px;padding:26px;color:#0b0b18;transition:.4s}.step:hover{transform:translateY(-8px) rotate(1deg)}
-.step:nth-child(1){background:var(--yellow)}.step:nth-child(2){background:var(--teal)}.step:nth-child(3){background:var(--pink);color:#fff}
-.step:nth-child(4){background:var(--orange)}.step:nth-child(5){background:var(--lime)}
-.step b{font-size:34px;display:block}.step h3{margin:10px 0 8px}.step p{line-height:1.5;font-weight:500;opacity:.88}
-.faq details{background:var(--panel);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:22px 26px;margin-bottom:14px;transition:.3s}
-.faq details:hover{border-color:var(--pink)}.faq summary{font-weight:800;font-size:18px;cursor:pointer}.faq p{color:var(--mut);line-height:1.6;margin-top:12px}
-.cta{text-align:center;border-radius:36px;padding:90px 40px;margin:80px 0;background:linear-gradient(120deg,var(--pink),var(--orange),var(--yellow),var(--teal),var(--violet));background-size:300% 300%;animation:shift 10s ease infinite;color:#fff}
-.cta h2{color:#fff}.cta p{font-size:19px;margin:20px auto 36px;max-width:56ch;line-height:1.6}
-.cta .btn{background:#0b0b18;box-shadow:0 16px 40px rgba(0,0,0,.35)}
-footer{padding:36px 0 54px;color:var(--mut);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
-footer a{color:var(--teal);text-decoration:none;font-weight:700}
-.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.meta{display:flex;justify-content:space-between;gap:20px;padding:24px 26px 28px}
+.meta h3{font-family:"Space Grotesk";font-size:23px;letter-spacing:-.01em}
+.cat{display:flex;align-items:center;gap:8px;color:#8FA6FF;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin:8px 0 10px}
+.cat i{width:22px;height:3px;border-radius:2px;display:inline-block}
+.desc{color:#A9B4C8;font-size:15px;line-height:1.6}
+.num{font-family:"Space Grotesk";color:#3D4E73;font-weight:700;font-size:15px}
+.viewall{display:block;margin:44px auto 0;background:transparent;border:1.5px solid #33477A;color:#fff;padding:15px 34px;border-radius:999px;font:600 15px Inter;cursor:pointer;transition:.3s}
+.viewall:hover{border-color:var(--accent);background:var(--accent)}
+.svcs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px}
+.svc{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:32px;transition:.35s}
+.svc:hover{transform:translateY(-5px);border-color:#C4CFF5;box-shadow:0 18px 40px rgba(12,20,36,.08)}
+.snum{font-family:"Space Grotesk";font-weight:700;color:var(--accent);font-size:14px}
+.svc h3{font-family:"Space Grotesk";font-size:22px;margin:16px 0 12px;letter-spacing:-.01em}
+.svc p{color:var(--slate);line-height:1.65;font-size:15px;margin-bottom:20px}
+.svc strong{font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:52px;border-top:2px solid var(--line)}
+.step{padding:28px 22px 8px 0;position:relative}
+.step:before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+.step span{font-family:"Space Grotesk";font-weight:700;color:var(--accent);font-size:14px}
+.step h3{font-family:"Space Grotesk";font-size:20px;margin:12px 0 10px}
+.step p{color:var(--slate);font-size:14.5px;line-height:1.65;padding-right:14px}
+details{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-top:14px}
+summary{cursor:pointer;font-weight:600;font-size:16.5px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}summary span{color:var(--accent);font-size:22px;font-weight:500;transition:.3s}
+details[open ] summary span{transform:rotate(45deg)}
+details p{color:var(--slate);line-height:1.7;margin-top:14px;font-size:15.5px}
+.cta{background:var(--ink);color:#fff;border-radius:24px;padding:72px 56px;text-align:center;position:relative;overflow:hidden}
+.cta:before{content:"";position:absolute;left:50%;top:-220px;transform:translateX(-50%);width:640px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(36,71,224,.4),transparent 65%)}
+.cta h2,.cta p,.cta a{position:relative;z-index:2}
+.cta p{color:#A9B4C8;margin:20px auto 34px;max-width:560px;line-height:1.7;font-size:17px}
+footer{padding:36px 0 44px;color:var(--slate);font-size:14.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:var(--ink);font-weight:600;text-decoration:none}footer a:hover{color:var(--accent)}
+.reveal{opacity:0;transform:translateY(26px);transition:.8s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
-@media(max-width:900px){.grid,.svc{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.links{display:none}.band{padding:44px 24px}.thumb{height:240px}.thumb iframe{transform:scale(.34)}.card:hover .thumb iframe{transform:scale(.37)}}
-</style></head><body><div id="glow"></div>
-<div class="wrap">
-<nav><a class="logo" href="#">Ayush<em>.</em>Studio</a><div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a></div><a class="btn" href="mailto:ayushfaujdar007@gmail.com">Start a project</a></nav>
-<header class="hero"><p class="eyebrow reveal">Websites · AI Chatbots · Automation — India &amp; US</p>
-<h1 class="reveal">Your business deserves a <span class="grad">website</span> that <span class="serif">sells.</span></h1>
-<p class="sub reveal">I research your brand first — your Instagram, your customers, where you're losing them — then design a bold website that turns scrollers into buyers. Delivered in 5–7 days.</p>
-<div class="reveal"><a class="btn" href="#work">See the work ↓</a> <a class="btn ghost" href="https://instagram.com/standal1_" target="_blank" rel="noopener">Instagram @standal1_</a></div>
-<div class="stats">
-<div class="stat reveal"><b><span class="count" data-n="11">0</span></b><span>Websites designed</span></div>
-<div class="stat reveal"><b><span class="count" data-n="2">0</span></b><span>Countries served</span></div>
-<div class="stat reveal"><b><span class="count" data-n="7">0</span> days</b><span>Average delivery</span></div>
-<div class="stat reveal"><b><span class="count" data-n="100">0</span>%</b><span>Research-first design</span></div></div></header>
-<div class="marquee"><div><span>Salons ✦ Gyms ✦ Cafés ✦ Boutiques ✦ Clinics ✦ Events ✦ E-commerce ✦ AI Chatbots ✦ Booking Systems ✦</span><span>Salons ✦ Gyms ✦ Cafés ✦ Boutiques ✦ Clinics ✦ Events ✦ E-commerce ✦ AI Chatbots ✦ Booking Systems ✦</span></div></div>
-<section id="work"><p class="eyebrow reveal">Selected Work</p><h2 class="reveal">Businesses I have <span class="grad">designed for.</span></h2>
+@media(max-width:900px){.grid,.svcs{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.links{display:none}.thumb{height:240px}.thumb iframe{transform:scale(.34)}.card:hover .thumb iframe{transform:scale(.36)}.cta{padding:52px 26px}}
+</style></head><body>
+<nav><div class="wrap navin"><a class="logo" href="#">Ayush<b>.</b>Studio</a>
+<div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
+<a class="btn" href="mailto:ayushfaujdar007@gmail.com?subject=Website%20for%20my%20business">Start a project</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<p class="eyebrow reveal">Websites · AI Chatbots · Automation — India &amp; US</p>
+<h1 class="reveal">Your business deserves a website that <em>sells.</em></h1>
+<p class="sub reveal">I research your brand first — your Instagram, your customers, where you're losing them — then design a website that turns scrollers into buyers. Delivered in 5–7 days.</p>
+<div class="ctas reveal"><a class="btn" href="#work">See the work ↓</a><a class="btn ghost" href="https://instagram.com/standal1_" target="_blank" rel="noopener">Instagram @standal1_</a></div>
+<div class="stats reveal">
+<div class="stat"><b><span data-count="11">0</span></b><p>Websites designed</p></div>
+<div class="stat"><b><span data-count="2">0</span></b><p>Countries served</p></div>
+<div class="stat"><b><span data-count="7">0</span><i> days</i></b><p>Average delivery</p></div>
+<div class="stat"><b><span data-count="100">0</span><i>%</i></b><p>Research-first design</p></div>
+</div></div></header>
+
+<div class="marquee"><div class="track" id="track"></div></div>
+
+<section class="dark" id="work"><div class="wrap">
+<p class="kicker reveal">Selected Work</p>
+<h2 class="reveal">Businesses I have <em>designed for.</em></h2>
 <p class="lead reveal">Every design starts with brand research — their content, colours, customers and gaps. Click any project to open the live website.</p>
-<div class="grid" id="grid"><a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/healup/" target="_blank" rel="noopener" style="--c1:#22c55e;--c2:#eab308">
-<div class="frame"><div class="bar"><span></span><span></span><span></span><em>healup</em></div>
-<div class="thumb"><iframe src="https://ayush-faujdar.vercel.app/demos/healup/" loading="lazy" title="HealUp" tabindex="-1"></iframe><span class="open">Open live site ↗</span></div></div>
-<div class="meta"><div><h3>HealUp</h3><p class="cat">E-commerce · Wellness</p></div><span class="num">01</span></div><p class="desc">Online store for medicines & wellness — categories, bestsellers, trust-first design.</p></a>
-<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/mp09-salon/" target="_blank" rel="noopener" style="--c1:#f59e0b;--c2:#111827">
-<div class="frame"><div class="bar"><span></span><span></span><span></span><em>mp09-salon</em></div>
-<div class="thumb"><iframe src="https://ayush-faujdar.vercel.app/demos/mp09-salon/" loading="lazy" title="MP09 Salon & Academy" tabindex="-1"></iframe><span class="open">Open live site ↗</span></div></div>
-<div class="meta"><div><h3>MP09 Salon & Academy</h3><p class="cat">Salon · Indore</p></div><span class="num">02</span></div><p class="desc">Black-and-gold salon empire — services, branches and academy courses in one place.</p></a>
-<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/momentum-fitness/" target="_blank" rel="noopener" style="--c1:#f97316;--c2:#dc2626">
-<div class="frame"><div class="bar"><span></span><span></span><span></span><em>momentum-fitness</em></div>
-<div class="thumb"><iframe src="https://ayush-faujdar.vercel.app/demos/momentum-fitness/" loading="lazy" title="Momentum Fitness" tabindex="-1"></iframe><span class="open">Open live site ↗</span></div></div>
-<div class="meta"><div><h3>Momentum Fitness</h3><p class="cat">Gym · Pune</p></div><span class="num">03</span></div><p class="desc">Bold athletic site for a brand-new gym — facilities, zones and free-trial push.</p></a>
-<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/mr-cafe/" target="_blank" rel="noopener" style="--c1:#ef4444;--c2:#7c2d12">
-<div class="frame"><div class="bar"><span></span><span></span><span></span><em>mr-cafe</em></div>
-<div class="thumb"><iframe src="https://ayush-faujdar.vercel.app/demos/mr-cafe/" loading="lazy" title="M&R Café" tabindex="-1"></iframe><span class="open">Open live site ↗</span></div></div>
-<div class="meta"><div><h3>M&R Café</h3><p class="cat">Café · Tampa, US</p></div><span class="num">04</span></div><p class="desc">Editorial menu-board café site — real menu, brunch events and catering enquiries.</p></a>
-<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/pawron-grooming/" target="_blank" rel="noopener" style="--c1:#14b8a6;--c2:#f43f5e">
-<div class="frame"><div class="bar"><span></span><span></span><span></span><em>pawron-grooming</em></div>
-<div class="thumb"><iframe src="https://ayush-faujdar.vercel.app/demos/pawron-grooming/" loading="lazy" title="Pawron Grooming" tabindex="-1"></iframe><span class="open">Open live site ↗</span></div></div>
-<div class="meta"><div><h3>Pawron Grooming</h3><p class="cat">Pet Grooming · Miami, US</p></div><span class="num">05</span></div><p class="desc">Playful bilingual grooming site — before/after slider and booking built in.</p></a>
-<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/the-party-pro/" target="_blank" rel="noopener" style="--c1:#ec4899;--c2:#8b5cf6">
-<div class="frame"><div class="bar"><span></span><span></span><span></span><em>the-party-pro</em></div>
-<div class="thumb"><iframe src="https://ayush-faujdar.vercel.app/demos/the-party-pro/" loading="lazy" title="The Party Pro" tabindex="-1"></iframe><span class="open">Open live site ↗</span></div></div>
-<div class="meta"><div><h3>The Party Pro</h3><p class="cat">Events · Delhi NCR</p></div><span class="num">06</span></div><p class="desc">Luxury kids' birthday portfolio — themed galleries that sell the celebration.</p></a>
-<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/tathastu-salon/" target="_blank" rel="noopener" style="--c1:#b91c1c;--c2:#f59e0b">
-<div class="frame"><div class="bar"><span></span><span></span><span></span><em>tathastu-salon</em></div>
-<div class="thumb"><iframe src="https://ayush-faujdar.vercel.app/demos/tathastu-salon/" loading="lazy" title="Tathastu Salon" tabindex="-1"></iframe><span class="open">Open live site ↗</span></div></div>
-<div class="meta"><div><h3>Tathastu Salon</h3><p class="cat">Salon & Spa · Indore</p></div><span class="num">07</span></div><p class="desc">Dark maroon-and-gold luxury spa experience with real client love.</p></a>
-<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/s-tatsaya/" target="_blank" rel="noopener" style="--c1:#2dd4bf;--c2:#f9a8d4">
-<div class="frame"><div class="bar"><span></span><span></span><span></span><em>s-tatsaya</em></div>
-<div class="thumb"><iframe src="https://ayush-faujdar.vercel.app/demos/s-tatsaya/" loading="lazy" title="S. Tatsaya" tabindex="-1"></iframe><span class="open">Open live site ↗</span></div></div>
-<div class="meta"><div><h3>S. Tatsaya</h3><p class="cat">Spa · Indore</p></div><span class="num">08</span></div><p class="desc">Soft blush-and-teal ritual journey — calm, premium, bookable.</p></a>
-<a class="card reveal extra" href="https://ayush-faujdar.vercel.app/demos/balloon-joy/" target="_blank" rel="noopener" style="--c1:#a855f7;--c2:#06b6d4">
-<div class="frame"><div class="bar"><span></span><span></span><span></span><em>balloon-joy</em></div>
-<div class="thumb"><iframe src="https://ayush-faujdar.vercel.app/demos/balloon-joy/" loading="lazy" title="Balloon Joy" tabindex="-1"></iframe><span class="open">Open live site ↗</span></div></div>
-<div class="meta"><div><h3>Balloon Joy</h3><p class="cat">Party Decor · Michigan, US</p></div><span class="num">09</span></div><p class="desc">Festive gallery-first party site with occasion filters and text-to-book.</p></a>
-<a class="card reveal extra" href="https://ayush-faujdar.vercel.app/demos/studio-421/" target="_blank" rel="noopener" style="--c1:#111827;--c2:#f43f5e">
-<div class="frame"><div class="bar"><span></span><span></span><span></span><em>studio-421</em></div>
-<div class="thumb"><iframe src="https://ayush-faujdar.vercel.app/demos/studio-421/" loading="lazy" title="Studio 421" tabindex="-1"></iframe><span class="open">Open live site ↗</span></div></div>
-<div class="meta"><div><h3>Studio 421</h3><p class="cat">Boutique · Atlanta, US</p></div><span class="num">010</span></div><p class="desc">Fashion lookbook storefront — shoppable grid, pickup and delivery story.</p></a>
-<a class="card reveal extra" href="https://ayush-faujdar.vercel.app/demos/sunny-beauty/" target="_blank" rel="noopener" style="--c1:#facc15;--c2:#fb7185">
-<div class="frame"><div class="bar"><span></span><span></span><span></span><em>sunny-beauty</em></div>
-<div class="thumb"><iframe src="https://ayush-faujdar.vercel.app/demos/sunny-beauty/" loading="lazy" title="Sunny Beauty" tabindex="-1"></iframe><span class="open">Open live site ↗</span></div></div>
-<div class="meta"><div><h3>Sunny Beauty</h3><p class="cat">Beauty Salon · Charlotte, US</p></div><span class="num">011</span></div><p class="desc">Beauty editorial with EN/ES toggle, signature colour stories and real prices.</p></a></div>
-<div class="viewall"><button class="btn" id="viewAll" type="button">View all work (11) ↓</button></div></section>
-<section id="services"><div class="band violet reveal"><p class="eyebrow" style="color:var(--yellow)">Services</p><h2>Grow your business.</h2>
-<p class="lead">Fixed prices, no surprises. 50% advance, balance on launch.</p><div class="svc">
-<div class="s"><div class="dot" style="background:linear-gradient(135deg,var(--yellow),var(--orange))"></div><h3>Business Website</h3><p>A complete, mobile-first website designed around your brand — services, gallery, reviews, maps and WhatsApp booking.</p><b>From ₹7,999 · US $499</b></div>
-<div class="s"><div class="dot" style="background:linear-gradient(135deg,var(--teal),#38bdf8)"></div><h3>AI Chatbot</h3><p>An AI assistant on your site that answers customer questions and captures leads while you sleep.</p><b>From ₹9,999</b></div>
-<div class="s"><div class="dot" style="background:linear-gradient(135deg,var(--pink),var(--violet))"></div><h3>E-commerce Store</h3><p>Sell products online with payments, offers and order management — like HealUp above.</p><b>From ₹14,999 · US $799</b></div>
-<div class="s"><div class="dot" style="background:linear-gradient(135deg,var(--lime),var(--teal))"></div><h3>Booking Systems</h3><p>Appointments, classes and reservations booked straight from your website — no DM ping-pong.</p><b>Included / add-on</b></div>
-<div class="s"><div class="dot" style="background:linear-gradient(135deg,var(--orange),var(--pink))"></div><h3>Automation</h3><p>Lead alerts, follow-ups and review requests on autopilot via WhatsApp and email.</p><b>From ₹4,999</b></div>
-<div class="s"><div class="dot" style="background:linear-gradient(135deg,#38bdf8,var(--violet))"></div><h3>Care Plan</h3><p>Hosting, updates, small changes and priority support — your site always fresh.</p><b>₹999/month</b></div>
-</div></div></section>
-<section id="process"><p class="eyebrow reveal">Process</p><h2 class="reveal">How ideas <span class="grad">come to life.</span></h2>
-<p class="lead reveal">Five steps, zero confusion. You always know what happens next.</p><div class="steps">
-<div class="step reveal"><b>01</b><h3>Discovery</h3><p>I study your Instagram, customers and competitors to find where you're losing buyers.</p></div>
-<div class="step reveal"><b>02</b><h3>Strategy</h3><p>Pages, colours and content planned around one goal — more calls, bookings and orders.</p></div>
-<div class="step reveal"><b>03</b><h3>Create</h3><p>You see a live demo of your homepage before paying the balance. No blind trust needed.</p></div>
-<div class="step reveal"><b>04</b><h3>Ship</h3><p>Launch in 5–7 days with your domain, Google listing help and WhatsApp connected.</p></div>
-<div class="step reveal"><b>05</b><h3>Improve</h3><p>Monthly tweaks, new offers and seasonal updates under the Care Plan.</p></div>
-</div></section>
-<section id="faq" class="faq"><p class="eyebrow reveal">FAQ</p><h2 class="reveal">Questions<span class="grad">.</span></h2><div style="height:36px"></div>
-<details class="reveal"><summary>How long does a website take?</summary><p>5–7 days for a business website once I have your photos, services and prices. E-commerce stores take 10–14 days.</p></details>
-<details class="reveal"><summary>What do you need from me?</summary><p>Your Instagram handle, logo if you have one, services and prices, and 15 minutes on a call. I research the rest myself.</p></details>
-<details class="reveal"><summary>Can I see a design before paying fully?</summary><p>Yes — that's the whole model. You get a live demo homepage first; the balance is due only when you're happy and we launch.</p></details>
-<details class="reveal"><summary>Do you work with businesses outside India?</summary><p>Yes — US clients pay via Contra or Wise, starting at $499, with the same 5–7 day delivery.</p></details>
-<details class="reveal"><summary>What if I already have a website?</summary><p>If it's outdated, broken or invisible on Google, I'll redesign it around your current brand — your domain and content stay yours.</p></details>
-</section>
-<div class="cta reveal"><h2>Want to see your business like this?</h2><p>Tell me your Instagram handle and I'll research your brand and show you a free homepage demo — no payment, no pressure.</p>
-<a class="btn" href="mailto:ayushfaujdar007@gmail.com?subject=Website%20for%20my%20business">Get my free demo →</a></div>
-<footer><span>© 2026 Ayush Faujdar — Websites, AI chatbots &amp; automation for small businesses.</span><span><a href="mailto:ayushfaujdar007@gmail.com">ayushfaujdar007@gmail.com</a> · <a href="https://instagram.com/standal1_" target="_blank" rel="noopener">@standal1_</a></span></footer>
+<div class="grid" id="grid"><a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/healup/" target="_blank" rel="noopener">
+<div class="thumb"><div class="bar"><span></span><span></span><span></span><em>healup</em></div>
+<iframe src="https://ayush-faujdar.vercel.app/demos/healup/" loading="lazy" tabindex="-1" title="HealUp preview"></iframe>
+<span class="open">Open live site ↗</span></div>
+<div class="meta"><div><h3>HealUp</h3><p class="cat"><i style="background:#1F9D63"></i>E-commerce · Wellness</p><p class="desc">Online store for medicines & wellness — categories, bestsellers, trust-first design.</p></div><span class="num">01</span></div></a>
+<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/mp09-salon/" target="_blank" rel="noopener">
+<div class="thumb"><div class="bar"><span></span><span></span><span></span><em>mp09-salon</em></div>
+<iframe src="https://ayush-faujdar.vercel.app/demos/mp09-salon/" loading="lazy" tabindex="-1" title="MP09 Salon & Academy preview"></iframe>
+<span class="open">Open live site ↗</span></div>
+<div class="meta"><div><h3>MP09 Salon & Academy</h3><p class="cat"><i style="background:#C9A227"></i>Salon · Indore</p><p class="desc">Services, three branches and academy courses brought into one clear booking journey.</p></div><span class="num">02</span></div></a>
+<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/momentum-fitness/" target="_blank" rel="noopener">
+<div class="thumb"><div class="bar"><span></span><span></span><span></span><em>momentum-fitness</em></div>
+<iframe src="https://ayush-faujdar.vercel.app/demos/momentum-fitness/" loading="lazy" tabindex="-1" title="Momentum Fitness preview"></iframe>
+<span class="open">Open live site ↗</span></div>
+<div class="meta"><div><h3>Momentum Fitness</h3><p class="cat"><i style="background:#E4572E"></i>Gym · Pune</p><p class="desc">Launch site for a brand-new gym — facilities, training zones and a free-trial push.</p></div><span class="num">03</span></div></a>
+<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/mr-cafe/" target="_blank" rel="noopener">
+<div class="thumb"><div class="bar"><span></span><span></span><span></span><em>mr-cafe</em></div>
+<iframe src="https://ayush-faujdar.vercel.app/demos/mr-cafe/" loading="lazy" tabindex="-1" title="M&R Café preview"></iframe>
+<span class="open">Open live site ↗</span></div>
+<div class="meta"><div><h3>M&R Café</h3><p class="cat"><i style="background:#B33A3A"></i>Café · Tampa, US</p><p class="desc">Editorial menu-board café site — real menu, brunch events and catering enquiries.</p></div><span class="num">04</span></div></a>
+<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/pawron-grooming/" target="_blank" rel="noopener">
+<div class="thumb"><div class="bar"><span></span><span></span><span></span><em>pawron-grooming</em></div>
+<iframe src="https://ayush-faujdar.vercel.app/demos/pawron-grooming/" loading="lazy" tabindex="-1" title="Pawron Grooming preview"></iframe>
+<span class="open">Open live site ↗</span></div>
+<div class="meta"><div><h3>Pawron Grooming</h3><p class="cat"><i style="background:#0E7C86"></i>Pet Grooming · Miami, US</p><p class="desc">Bilingual grooming site with before/after results and booking built in.</p></div><span class="num">05</span></div></a>
+<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/the-party-pro/" target="_blank" rel="noopener">
+<div class="thumb"><div class="bar"><span></span><span></span><span></span><em>the-party-pro</em></div>
+<iframe src="https://ayush-faujdar.vercel.app/demos/the-party-pro/" loading="lazy" tabindex="-1" title="The Party Pro preview"></iframe>
+<span class="open">Open live site ↗</span></div>
+<div class="meta"><div><h3>The Party Pro</h3><p class="cat"><i style="background:#8A6D3B"></i>Events · Delhi NCR</p><p class="desc">Luxury kids' birthday portfolio — themed galleries that sell the celebration.</p></div><span class="num">06</span></div></a>
+<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/tathastu-salon/" target="_blank" rel="noopener">
+<div class="thumb"><div class="bar"><span></span><span></span><span></span><em>tathastu-salon</em></div>
+<iframe src="https://ayush-faujdar.vercel.app/demos/tathastu-salon/" loading="lazy" tabindex="-1" title="Tathastu Salon preview"></iframe>
+<span class="open">Open live site ↗</span></div>
+<div class="meta"><div><h3>Tathastu Salon</h3><p class="cat"><i style="background:#7A2E3A"></i>Salon & Spa · Indore</p><p class="desc">Premium spa and salon experience with services, academy and client stories.</p></div><span class="num">07</span></div></a>
+<a class="card reveal" href="https://ayush-faujdar.vercel.app/demos/s-tatsaya/" target="_blank" rel="noopener">
+<div class="thumb"><div class="bar"><span></span><span></span><span></span><em>s-tatsaya</em></div>
+<iframe src="https://ayush-faujdar.vercel.app/demos/s-tatsaya/" loading="lazy" tabindex="-1" title="S. Tatsaya preview"></iframe>
+<span class="open">Open live site ↗</span></div>
+<div class="meta"><div><h3>S. Tatsaya</h3><p class="cat"><i style="background:#2E7D74"></i>Spa · Indore</p><p class="desc">Calm, premium ritual journey — treatments explained, booking made simple.</p></div><span class="num">08</span></div></a>
+<a class="card reveal extra" href="https://ayush-faujdar.vercel.app/demos/balloon-joy/" target="_blank" rel="noopener">
+<div class="thumb"><div class="bar"><span></span><span></span><span></span><em>balloon-joy</em></div>
+<iframe src="https://ayush-faujdar.vercel.app/demos/balloon-joy/" loading="lazy" tabindex="-1" title="Balloon Joy preview"></iframe>
+<span class="open">Open live site ↗</span></div>
+<div class="meta"><div><h3>Balloon Joy</h3><p class="cat"><i style="background:#D64570"></i>Party Decor · Michigan, US</p><p class="desc">Gallery-first party decor site with occasion filters and text-to-book.</p></div><span class="num">09</span></div></a>
+<a class="card reveal extra" href="https://ayush-faujdar.vercel.app/demos/studio-421/" target="_blank" rel="noopener">
+<div class="thumb"><div class="bar"><span></span><span></span><span></span><em>studio-421</em></div>
+<iframe src="https://ayush-faujdar.vercel.app/demos/studio-421/" loading="lazy" tabindex="-1" title="Studio 421 preview"></iframe>
+<span class="open">Open live site ↗</span></div>
+<div class="meta"><div><h3>Studio 421</h3><p class="cat"><i style="background:#333333"></i>Boutique · Atlanta, US</p><p class="desc">Fashion lookbook storefront — shoppable grid, pickup and delivery story.</p></div><span class="num">10</span></div></a>
+<a class="card reveal extra" href="https://ayush-faujdar.vercel.app/demos/sunny-beauty/" target="_blank" rel="noopener">
+<div class="thumb"><div class="bar"><span></span><span></span><span></span><em>sunny-beauty</em></div>
+<iframe src="https://ayush-faujdar.vercel.app/demos/sunny-beauty/" loading="lazy" tabindex="-1" title="Sunny Beauty preview"></iframe>
+<span class="open">Open live site ↗</span></div>
+<div class="meta"><div><h3>Sunny Beauty</h3><p class="cat"><i style="background:#C77D2A"></i>Beauty Salon · Charlotte, US</p><p class="desc">Beauty editorial with EN/ES toggle, colour stories and real prices.</p></div><span class="num">11</span></div></a>
 </div>
+<button class="viewall" id="viewall">View all work (11) ↓</button>
+</div></section>
+
+<section id="services"><div class="wrap">
+<p class="kicker reveal">Services</p>
+<h2 class="reveal">Grow your <em>business.</em></h2>
+<p class="lead reveal">Fixed prices, no surprises. 50% advance, balance on launch.</p>
+<div class="svcs"><div class="svc reveal"><span class="snum">01</span><h3>Business Website</h3><p>A complete, mobile-first website designed around your brand — services, gallery, reviews, maps and WhatsApp booking.</p><strong>From ₹7,999 · US $499</strong></div><div class="svc reveal"><span class="snum">02</span><h3>AI Chatbot</h3><p>An AI assistant on your site that answers customer questions and captures leads while you sleep.</p><strong>From ₹9,999</strong></div><div class="svc reveal"><span class="snum">03</span><h3>E-commerce Store</h3><p>Sell products online with payments, offers and order management — like HealUp above.</p><strong>From ₹14,999 · US $799</strong></div><div class="svc reveal"><span class="snum">04</span><h3>Booking Systems</h3><p>Appointments, classes and reservations booked straight from your website — no DM ping-pong.</p><strong>Included / add-on</strong></div><div class="svc reveal"><span class="snum">05</span><h3>Automation</h3><p>Lead alerts, follow-ups and review requests on autopilot via WhatsApp and email.</p><strong>From ₹4,999</strong></div><div class="svc reveal"><span class="snum">06</span><h3>Care Plan</h3><p>Hosting, updates, small changes and priority support — your site always fresh.</p><strong>₹999/month</strong></div></div>
+</div></section>
+
+<section id="process" style="padding-top:0"><div class="wrap">
+<p class="kicker reveal">Process</p>
+<h2 class="reveal">How ideas <em>come to life.</em></h2>
+<p class="lead reveal">Five steps, zero confusion. You always know what happens next.</p>
+<div class="steps"><div class="step reveal"><span>01</span><h3>Discovery</h3><p>I study your Instagram, customers and competitors to find where you're losing buyers.</p></div><div class="step reveal"><span>02</span><h3>Strategy</h3><p>Pages, colours and content planned around one goal — more calls, bookings and orders.</p></div><div class="step reveal"><span>03</span><h3>Create</h3><p>You see a live demo of your homepage before paying the balance. No blind trust needed.</p></div><div class="step reveal"><span>04</span><h3>Ship</h3><p>Launch in 5–7 days with your domain, Google listing help and WhatsApp connected.</p></div><div class="step reveal"><span>05</span><h3>Improve</h3><p>Monthly tweaks, new offers and seasonal updates under the Care Plan.</p></div></div>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap">
+<p class="kicker reveal">FAQ</p>
+<h2 class="reveal">Questions<em>.</em></h2>
+<div style="margin-top:36px"><details class="reveal"><summary>How long does a website take?<span>+</span></summary><p>5–7 days for a business website once I have your photos, services and prices. E-commerce stores take 10–14 days.</p></details><details class="reveal"><summary>What do you need from me?<span>+</span></summary><p>Your Instagram handle, logo if you have one, services and prices, and 15 minutes on a call. I research the rest myself.</p></details><details class="reveal"><summary>Can I see a design before paying fully?<span>+</span></summary><p>Yes — that's the whole model. You get a live demo homepage first; the balance is due only when you're happy and we launch.</p></details><details class="reveal"><summary>Do you work with businesses outside India?<span>+</span></summary><p>Yes — US clients pay via Contra or Wise, starting at $499, with the same 5–7 day delivery.</p></details><details class="reveal"><summary>What if I already have a website?<span>+</span></summary><p>If it's outdated, broken or invisible on Google, I'll redesign it around your current brand — your domain and content stay yours.</p></details></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="cta reveal">
+<h2>Want to see your business <em>like this?</em></h2>
+<p>Tell me your Instagram handle and I'll research your brand and show you a free homepage demo — no payment, no pressure.</p>
+<a class="btn" href="mailto:ayushfaujdar007@gmail.com?subject=Website%20for%20my%20business">Get my free demo →</a>
+</div></div></section>
+
+<div class="wrap"><footer>
+<span>© 2026 Ayush Faujdar — Websites, AI chatbots &amp; automation for small businesses.</span>
+<span><a href="mailto:ayushfaujdar007@gmail.com">ayushfaujdar007@gmail.com</a> · <a href="https://instagram.com/standal1_" target="_blank" rel="noopener">@standal1_</a></span>
+</footer></div>
+
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.querySelectorAll('.count').forEach(el=>{const n=+el.dataset.n;const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){let v=0;const t=setInterval(()=>{v+=Math.max(1,Math.round(n/28));if(v>=n){v=n;clearInterval(t)}el.textContent=v},36);o.disconnect()}}));o.observe(el)});
-const grid=document.getElementById('grid'),btn=document.getElementById('viewAll');
-btn.addEventListener('click',()=>{const open=grid.classList.toggle('open');btn.textContent=open?'Show less ↑':'View all work (11) ↓';
-if(open)grid.querySelectorAll('.card.extra').forEach(c=>c.classList.add('in'))});
-document.querySelectorAll('.card').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${-y*5}deg) rotateY(${x*5}deg) translateY(-6px)`});
-c.addEventListener('mouseleave',()=>c.style.transform='')});
-const glow=document.getElementById('glow');
-addEventListener('mousemove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});
+const items=["Salons","Gyms","Cafés","Boutiques","Clinics","Events","E-commerce","AI Chatbots","Booking Systems"];
+const half=items.map(i=>`<span>${i} <b>✦</b></span>`).join("");
+document.getElementById("track").innerHTML=half+half;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+document.querySelectorAll("[data-count]").forEach(el=>{
+ const target=+el.dataset.count;const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();let n=0;const t=setInterval(()=>{n+=Math.max(1,Math.round(target/40));if(n>=target){n=target;clearInterval(t)}el.textContent=n},30)}});o.observe(el);
+});
+const btn=document.getElementById("viewall"),grid=document.getElementById("grid");
+btn.onclick=()=>{const all=grid.classList.toggle("all");btn.textContent=all?"Show less ↑":"View all work (11) ↓";
+ if(all)grid.querySelectorAll(".card.extra").forEach(c=>c.classList.add("in"));};
 </script></body></html>
