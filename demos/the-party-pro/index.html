@@ -1,62 +1,332 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Party Pro by Ruchi — Delhi NCR</title><meta name="description" content="Weddings and soirées designed end to end — decor, florals, lighting and guest experience, across Delhi NCR.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,800;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>:root{--bg:#14100d;--ink:#f3ead9;--accent:#c9a35c;--muted:#a89880;--disp:'Cormorant Garamond';--body:'Inter'} 
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:var(--body),system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Party Pro by Ruchi — Luxury Themed Birthday &amp; Event Décor, Delhi NCR</title>
+<meta name="description" content="The Party Pro by Ruchi designs luxury themed birthdays and custom event décor across Delhi NCR — Winter ONEderland, jungle safari, teddy, mermaid and more. Designing moments, creating memories.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#fbf7f0;--blush:#f3e2d8;--rose:#c98a7d;--navy:#22304a;--gold:#b08d4f;--ink:#2b2620;--muted:#7d7264;--line:#e8ddcb}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--ink);line-height:1.7;font-weight:300}
+img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-nav .brand{font-family:var(--disp),serif;font-size:20px;letter-spacing:.02em;text-transform:none;font-weight:600}
-nav .links{display:none;gap:36px;color:var(--muted)}
-@media(min-width:760px){nav .links{display:flex}}
-.hero{display:grid;gap:40px;padding:48px 0 72px;align-items:end}
-@media(min-width:900px){.hero{grid-template-columns:42% 58%;padding:72px 0 96px}}
-.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:24px;display:flex;align-items:center;gap:12px}
-.eyebrow:before{content:"";width:36px;height:1px;background:var(--accent)}
-h1{font-family:var(--disp),serif;font-weight:500;font-size:clamp(3rem,7.5vw,6.2rem);line-height:.98;letter-spacing:-.02em;text-wrap:balance}
-h1 em{font-style:italic;font-weight:400;color:var(--accent)}
-h1 span{color:var(--accent)}
-.sub{margin:28px 0 36px;font-size:17px;line-height:1.65;color:var(--muted);max-width:46ch}
-.cta{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);padding:16px 30px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:.04em;transition:transform .25s,opacity .25s}
-.cta:hover{transform:translateY(-2px);opacity:.92}.cta .arr{transition:transform .25s}.cta:hover .arr{transform:translateX(4px)}
-.ghost{display:inline-block;margin-left:20px;font-size:14px;font-weight:600;border-bottom:1px solid var(--accent);padding-bottom:3px}
-.heroimg{border-radius:18px;overflow:hidden;aspect-ratio:4/3}
-.heroimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.6,.2,1)}
-.heroimg:hover img{transform:scale(1.04)}
-.meta{display:flex;gap:16px;align-items:center;margin-top:18px;font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-section{padding:72px 0}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:40px}
-h2{font-family:var(--disp),serif;font-weight:500;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.01em}
-.sec-head span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.rows{border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
-.row{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:baseline;padding:28px 8px;border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent);transition:background .25s,padding-left .25s}
-.row:hover{background:color-mix(in srgb,var(--accent) 6%,transparent);padding-left:18px}
-.row .num{font-size:13px;color:var(--accent);font-weight:600}
-.row h3{font-family:var(--disp),serif;font-weight:500;font-size:clamp(1.3rem,2.4vw,1.8rem)}
-.row p{color:var(--muted);font-size:15px;margin-top:6px}
-.row .go{font-size:20px;color:var(--accent)}
-.band{background:var(--ink);color:var(--bg);border-radius:24px;padding:64px 32px;text-align:left}
-@media(min-width:900px){.band{padding:88px 72px}}
-.band h2{max-width:16ch}.band p{color:color-mix(in srgb,var(--bg) 70%,transparent);margin:20px 0 36px;max-width:52ch;line-height:1.65}
-.band .cta{background:var(--accent);color:var(--bg)}
-footer{padding:48px 0 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-.reveal{opacity:0;transform:translateY(24px);animation:up .8s cubic-bezier(.2,.6,.2,1) forwards}
-.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}
-@keyframes up{to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
-</style></head>
-<body><div class="wrap">
-<nav><a class="brand" href="#">The Party Pro by Ruchi</a><div class="links"><a href="#services">Services</a><a href="#book">Book</a><a href="#book">Contact</a></div></nav>
-<header class="hero"><div>
-<p class="eyebrow reveal">Luxury Events · Delhi NCR</p><h1 class="reveal d1">Celebrations,<br><em>composed.</em></h1>
-<p class="sub reveal d2">Weddings and soirées designed end to end — decor, florals, lighting and guest experience, across Delhi NCR.</p>
-<div class="reveal d3"><a class="cta" href="#book">Plan your event <span class="arr">→</span></a><a class="ghost" href="#services">Explore</a></div>
-</div><div><div class="heroimg reveal d2"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1600&auto=format&fit=crop" alt="The Party Pro by Ruchi"></div>
-<div class="meta"><span>By appointment</span><span>·</span><span>Delhi NCR</span></div></div></header>
-<section id="services"><div class="sec-head"><h2>Services</h2><span>What we do</span></div><div class="rows"><a class="row" href="#book"><span class="num">01</span><span><h3>Weddings</h3><p>Design, decor & complete production</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">02</span><span><h3>Social Soirées</h3><p>Birthdays, anniversaries, baby showers</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">03</span><span><h3>Corporate Evenings</h3><p>Launches & brand celebrations</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">04</span><span><h3>Floral & Styling</h3><p>Installations that photograph beautifully</p></span><span class="go">→</span></a></div></section>
-<section id="book"><div class="band"><p class="eyebrow">Reservations</p><h2>Your next visit starts with one tap.</h2>
-<p>Message us to book, ask about availability, or plan something bigger. We reply during business hours.</p>
-<a class="cta" href="#book">Plan your event <span class="arr">→</span></a></div></section>
-<footer><span>The Party Pro by Ruchi · Delhi NCR</span><span>Demo concept — not the official website</span></footer>
-</div></body></html>
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:var(--rose)}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600;line-height:1.12}
+h2{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+h2 em{font-style:italic;color:var(--rose)}
+.btn{display:inline-block;padding:16px 36px;border-radius:999px;font-weight:500;font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;transition:.25s}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:#2e4062;transform:translateY(-2px)}
+.btn-line{border:1px solid var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* centred masthead nav — editorial, unlike the others */
+.masthead{text-align:center;padding:34px 20px 0}
+.masthead .est{font-size:.7rem;letter-spacing:.4em;text-transform:uppercase;color:var(--muted)}
+.masthead .brand{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:700;color:var(--navy);line-height:1.1}
+.masthead .brand em{font-style:italic;color:var(--rose);font-weight:500}
+.masthead .sub{font-size:.78rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+nav{position:sticky;top:0;z-index:50;background:rgba(251,247,240,.94);backdrop-filter:blur(8px);border-block:1px solid var(--line);margin-top:26px}
+nav .wrap{display:flex;justify-content:center;gap:38px;height:56px;align-items:center;font-size:.78rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;flex-wrap:wrap}
+nav a:hover{color:var(--rose)}
+nav a.book{color:var(--rose);border-bottom:1px solid var(--rose);padding-bottom:2px}
+
+/* full-bleed hero with offset caption card */
+.hero{position:relative}
+.hero img{width:100%;height:82vh;min-height:520px;object-fit:cover}
+.hero-card{position:absolute;left:6%;bottom:-64px;background:#fff;max-width:560px;padding:48px 52px;box-shadow:0 30px 60px rgba(34,48,74,.16)}
+.hero-card h1{font-size:clamp(2.2rem,4.4vw,3.4rem);color:var(--navy);margin:14px 0 16px}
+.hero-card h1 em{font-style:italic;color:var(--rose)}
+.hero-card p{color:var(--muted);margin-bottom:28px;font-size:1.05rem}
+.hero-spacer{height:110px}
+
+section{padding:90px 0}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 56px}
+.sec-head p{color:var(--muted);margin-top:16px;font-size:1.05rem}
+.rule{width:64px;height:1px;background:var(--gold);margin:22px auto 0;position:relative}
+.rule::after{content:"";position:absolute;left:50%;top:-3px;width:7px;height:7px;background:var(--gold);transform:translateX(-50%) rotate(45deg)}
+
+/* theme gallery — asymmetric editorial grid */
+.themes{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}
+.theme{position:relative;overflow:hidden}
+.theme img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.theme:hover img{transform:scale(1.05)}
+.theme figcaption{position:absolute;inset:auto 0 0 0;padding:70px 28px 24px;background:linear-gradient(transparent,rgba(24,30,46,.85));color:#fff}
+.theme figcaption .no{font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:#e9cf9f}
+.theme figcaption h3{font-size:1.7rem;margin:6px 0 4px}
+.theme figcaption p{font-size:.92rem;color:#e6e0d2;max-width:440px}
+.t1{grid-column:span 7;height:520px}
+.t2{grid-column:span 5;height:520px}
+.t3{grid-column:span 4;height:430px}
+.t4{grid-column:span 4;height:430px}
+.t5{grid-column:span 4;height:430px}
+.t6{grid-column:span 12;height:400px}
+
+/* story split with framed image */
+.story{background:#fff}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.story-img{position:relative}
+.story-img img{height:600px;width:100%;object-fit:cover}
+.story-img::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}
+.story-copy h2{margin:14px 0 20px}
+.story-copy p{color:var(--muted);margin-bottom:18px;font-size:1.05rem}
+.signature{font-family:'Playfair Display',serif;font-style:italic;font-size:1.6rem;color:var(--navy);margin-top:26px}
+.signature small{display:block;font-family:'Jost',sans-serif;font-style:normal;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+
+/* occasions */
+.occ-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.occ{background:#fff;border:1px solid var(--line);padding:42px 36px;text-align:center;transition:.25s}
+.occ:hover{transform:translateY(-5px);box-shadow:0 24px 44px rgba(34,48,74,.1)}
+.occ .glyph{width:52px;height:52px;margin:0 auto 20px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:'Playfair Display',serif;font-style:italic;font-size:1.3rem;color:var(--rose)}
+.occ h3{font-size:1.45rem;color:var(--navy);margin-bottom:10px}
+.occ p{color:var(--muted);font-size:.96rem}
+.occ .from{display:block;margin-top:18px;font-size:.72rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+
+/* signature details band */
+.details{background:var(--navy);color:#e9e2d2}
+.details h2{color:#fff}
+.details .sec-head p{color:#b9c0cf}
+.detail-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid #3a4a68}
+.detail{padding:40px 30px;border-right:1px solid #3a4a68}
+.detail:last-child{border-right:0}
+.detail .no{font-family:'Playfair Display',serif;font-style:italic;font-size:1.1rem;color:#e9cf9f}
+.detail h3{font-size:1.35rem;color:#fff;margin:12px 0 10px}
+.detail p{font-size:.94rem;color:#b9c0cf}
+
+/* process */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:34px;counter-reset:step}
+.step{text-align:center;padding:0 8px}
+.step .dot{width:74px;height:74px;margin:0 auto 22px;border-radius:50%;background:var(--blush);display:grid;place-items:center;font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--navy)}
+.step h3{font-size:1.3rem;color:var(--navy);margin-bottom:10px}
+.step p{color:var(--muted);font-size:.95rem}
+
+/* enquiry */
+.enquire{background:var(--blush)}
+.enq-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.enq-grid h2{color:var(--navy);margin:14px 0 18px}
+.enq-grid p{color:#6d5b50;margin-bottom:18px;font-size:1.05rem}
+.enq-list{list-style:none;display:grid;gap:12px;margin:24px 0 32px}
+.enq-list li{padding-left:30px;position:relative;font-weight:400}
+.enq-list li::before{content:"";position:absolute;left:2px;top:9px;width:9px;height:9px;background:var(--rose);transform:rotate(45deg)}
+.enq-card{background:#fff;padding:46px 42px;box-shadow:0 24px 50px rgba(34,48,74,.12)}
+.enq-card h3{font-size:1.7rem;color:var(--navy);margin-bottom:8px}
+.enq-card p{color:var(--muted);font-size:.96rem;margin-bottom:24px}
+.enq-card .btn{width:100%;text-align:center;margin-bottom:12px}
+.enq-card small{display:block;text-align:center;color:var(--muted)}
+
+/* faq */
+.faq-wrap{max-width:820px;margin:0 auto}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--rose)}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:12px}
+
+footer{background:var(--navy);color:#b9c0cf;padding:72px 0 34px;text-align:center}
+footer .brand{font-family:'Playfair Display',serif;font-size:2rem;color:#fff}
+footer .brand em{font-style:italic;color:#e0a899}
+footer .tag{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:#e9cf9f;margin:8px 0 34px}
+.foot-links{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:40px}
+.foot-links a:hover{color:#fff}
+.foot-base{border-top:1px solid #3a4a68;padding-top:24px;font-size:.82rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;text-align:left}
+.demo-note{color:#7e8aa0}
+
+@media(max-width:960px){
+nav .wrap{gap:20px;height:auto;padding-top:14px;padding-bottom:14px}
+.hero img{height:58vh}
+.hero-card{position:static;max-width:none;box-shadow:none;padding:40px 28px}
+.hero-spacer{height:0}
+.t1,.t2,.t3,.t4,.t5,.t6{grid-column:span 12;height:380px}
+.story-grid,.enq-grid{grid-template-columns:1fr}
+.occ-grid,.process-grid{grid-template-columns:1fr}
+.detail-grid{grid-template-columns:1fr}
+.detail{border-right:0;border-bottom:1px solid #3a4a68}
+section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+<p class="est">Custom Event Décor · Delhi NCR</p>
+<p class="brand">The Party Pro <em>by Ruchi</em></p>
+<p class="sub">Designing Moments · Creating Memories</p>
+</header>
+<nav><div class="wrap">
+<a href="#themes">Themes</a>
+<a href="#story">Our Story</a>
+<a href="#occasions">Occasions</a>
+<a href="#process">How It Works</a>
+<a href="#faq">FAQ</a>
+<a class="book" href="#enquire">Book Your Date</a>
+</div></nav>
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1800&q=80" alt="Balloon arch and styled celebration backdrop">
+<div class="hero-card">
+<p class="eyebrow">Luxury Themed Celebrations</p>
+<h1>Birthdays that look like <em>fairy tales</em></h1>
+<p>Winter ONEderlands, jungle safaris, teddy-bear pastels and mermaid seas — The Party Pro by Ruchi designs custom décor for Delhi NCR's most photographed first birthdays and milestone celebrations.</p>
+<a class="btn btn-navy" href="#enquire">Plan My Celebration</a>
+</div>
+</div>
+<div class="hero-spacer"></div>
+
+<section id="themes"><div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">The Theme Gallery</p>
+<h2>Recent worlds we've <em>built</em></h2>
+<div class="rule"></div>
+<p>Every setup is designed around your child, your colours and your venue — balloon architecture, custom backdrops, marquee letters, neon signs and photo corners included.</p>
+</div>
+<div class="themes">
+<figure class="theme t1 reveal">
+<img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=1400&q=80" alt="Birthday cake with balloons in soft colours">
+<figcaption><span class="no">Theme No. 01 — First Birthday</span><h3>Winter ONEderland</h3><p>Blue, white and silver snow-scapes with balloon arches, illuminated numbers, welcome signage and a wish-tree corner.</p></figcaption>
+</figure>
+<figure class="theme t2 reveal">
+<img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=1100&q=80" alt="Colourful party balloons">
+<figcaption><span class="no">Theme No. 02 — First Birthday</span><h3>Jungle Safari</h3><p>A wild little adventure — safari animals, lush greens and a "wild one" stage for your littlest explorer.</p></figcaption>
+</figure>
+<figure class="theme t3 reveal">
+<img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=900&q=80" alt="Confetti falling over a celebration">
+<figcaption><span class="no">Theme No. 03 — First &amp; Second Birthday</span><h3>Teddy &amp; Hot Air Balloon</h3><p>Pastel perfection with giant teddies, hot-air-balloon props and illuminated name letters.</p></figcaption>
+</figure>
+<figure class="theme t4 reveal">
+<img src="https://images.unsplash.com/photo-1607190074257-dd4b7af0309f?auto=format&fit=crop&w=900&q=80" alt="Pink and white balloon garland">
+<figcaption><span class="no">Theme No. 04 — Kids' Birthday</span><h3>Mermaid &amp; Under the Sea</h3><p>A splash of magic in sea-glass tones — bubbles, shells and shimmer for little mermaids.</p></figcaption>
+</figure>
+<figure class="theme t5 reveal">
+<img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Elegantly styled celebration table">
+<figcaption><span class="no">Theme No. 05 — Sweet 16</span><h3>Frozen &amp; Ice Palace</h3><p>An enchanted ice world in pink, blue and silver — fit for a sixteenth-birthday queen.</p></figcaption>
+</figure>
+<figure class="theme t6 reveal">
+<img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1600&q=80" alt="Long celebration table with warm lighting">
+<figcaption><span class="no">Also Designed</span><h3>Mundan, Baby Showers, Anniversaries &amp; Festive Décor</h3><p>Tradition meets elegance — from a baby's Mundan celebration to Ganpati décor, anniversaries and corporate evenings across Delhi NCR.</p></figcaption>
+</figure>
+</div>
+</div></section>
+
+<section class="story" id="story"><div class="wrap story-grid">
+<div class="story-img reveal">
+<img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1000&q=80" alt="Styled event table with florals and candles">
+</div>
+<div class="story-copy reveal">
+<p class="eyebrow">Our Story</p>
+<h2>Curated with love, <em>down to the last balloon</em></h2>
+<p>The Party Pro by Ruchi began with a simple belief: a child's first birthday happens once, and it should look the way it feels — magical. Today, families across Delhi NCR trust Ruchi and her team with their most photographed milestones, from first birthdays in banquet halls to intimate celebrations at home.</p>
+<p>Every theme starts as a conversation about your child — their name in lights, a photo board tracing their first year, colours matched to their outfit, even the cake table styled into the story. The result is décor that guests photograph before they sit down, and memories that outlast the balloons.</p>
+<p>Venues we've styled include celebrations at The Imperium and The Grandeur By Lavanya, alongside homes and halls across Delhi NCR.</p>
+<p class="signature">— Ruchi<small>Founder &amp; Event Stylist</small></p>
+</div>
+</div></section>
+
+<section id="occasions"><div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Occasions</p>
+<h2>What shall we <em>celebrate?</em></h2>
+<div class="rule"></div>
+<p>No fixed packages, no copy-paste setups. Tell us the occasion and we'll design — and quote — around your venue, guest count and theme.</p>
+</div>
+<div class="occ-grid">
+<article class="occ reveal"><div class="glyph">1</div><h3>First Birthdays</h3><p>Our signature. ONEderland themes, name-in-lights stages, first-year photo boards and cake-table styling.</p><span class="from">Custom Quote</span></article>
+<article class="occ reveal"><div class="glyph">2</div><h3>Themed Kids' Birthdays</h3><p>Jungle, mermaid, Frozen, teddy-preppy and beyond — for ages two to sixteen, styled to your child's obsession.</p><span class="from">Custom Quote</span></article>
+<article class="occ reveal"><div class="glyph">3</div><h3>Mundan &amp; Baby Celebrations</h3><p>Gentle, traditional setups with elegant balloon work and family photo corners.</p><span class="from">Custom Quote</span></article>
+<article class="occ reveal"><div class="glyph">4</div><h3>Baby Showers</h3><p>Soft pastels, floral backdrops and sweet details for the mum-to-be.</p><span class="from">Custom Quote</span></article>
+<article class="occ reveal"><div class="glyph">5</div><h3>Anniversaries</h3><p>Romantic tablescapes, photo journeys and warm lighting for milestone years.</p><span class="from">Custom Quote</span></article>
+<article class="occ reveal"><div class="glyph">6</div><h3>Corporate &amp; Festive</h3><p>Office celebrations and festival décor — including Ganpati setups — with a polished finish.</p><span class="from">Custom Quote</span></article>
+</div>
+</div></section>
+
+<section class="details"><div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow" style="color:#e9cf9f">Signature Details</p>
+<h2>The little things guests <em style="color:#e0a899">remember</em></h2>
+<p>It's never just balloons. These are the details woven into every Party Pro setup.</p>
+</div>
+<div class="detail-grid">
+<div class="detail reveal"><span class="no">i.</span><h3>Balloon Architecture</h3><p>Arches, garlands and columns colour-matched to your theme — and sometimes to the birthday child's outfit.</p></div>
+<div class="detail reveal"><span class="no">ii.</span><h3>Custom Backdrops</h3><p>Personalised stage backdrops with names, ages and themed artwork, framed by neon signs.</p></div>
+<div class="detail reveal"><span class="no">iii.</span><h3>Marquee Letters</h3><p>Illuminated name letters and giant age numbers that anchor every photo.</p></div>
+<div class="detail reveal"><span class="no">iv.</span><h3>Photo Corners</h3><p>First-year collage boards, welcome signage, wish trees and styled centrepieces throughout the venue.</p></div>
+</div>
+</div></section>
+
+<section id="process"><div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">How It Works</p>
+<h2>From first DM to <em>first dance</em></h2>
+<div class="rule"></div>
+</div>
+<div class="process-grid">
+<div class="step reveal"><div class="dot">1</div><h3>Say Hello</h3><p>WhatsApp or DM us your date, venue and the occasion. A reference photo you love helps too.</p></div>
+<div class="step reveal"><div class="dot">2</div><h3>Design &amp; Quote</h3><p>We shape the theme, colours and elements around your space and share a custom quote.</p></div>
+<div class="step reveal"><div class="dot">3</div><h3>We Build It</h3><p>Our team arrives early, builds the full setup and styles every corner before guests arrive.</p></div>
+<div class="step reveal"><div class="dot">4</div><h3>You Celebrate</h3><p>Walk in, take the photos, cut the cake. We handle the rest — including the memories.</p></div>
+</div>
+</div></section>
+
+<section class="enquire" id="enquire"><div class="wrap enq-grid">
+<div class="reveal">
+<p class="eyebrow">Enquire</p>
+<h2>Your date might be someone else's <em>dream date</em> too</h2>
+<p>Weekends in Delhi NCR book out fast, especially in birthday season. Share a few details and we'll come back with ideas and a quote — no obligation.</p>
+<ul class="enq-list">
+<li>Occasion and your child's age</li>
+<li>Date and venue (or area of Delhi NCR)</li>
+<li>A theme you love — or let us suggest one</li>
+<li>Approximate guest count</li>
+</ul>
+<a class="btn btn-line" href="https://www.instagram.com/thepartypro_by_ruchi" target="_blank" rel="noopener">See Latest Work on Instagram</a>
+</div>
+<div class="enq-card reveal">
+<h3>Start your enquiry</h3>
+<p>Fastest on WhatsApp — tap below and the message is already written for you.</p>
+<a class="btn btn-navy" href="https://wa.me/919811311820?text=Hi%20Ruchi%2C%20I%27d%20like%20to%20enquire%20about%20event%20d%C3%A9cor.%0AOccasion%3A%20%0ADate%3A%20%0AVenue%20%2F%20Area%3A%20%0ATheme%20I%20love%3A%20" target="_blank" rel="noopener">WhatsApp 98113 11820</a>
+<a class="btn btn-line" href="tel:+919811311820">Call Instead</a>
+<small>Delhi NCR · @thepartypro_by_ruchi</small>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Good To Know</p>
+<h2>Questions, <em>answered</em></h2>
+<div class="rule"></div>
+</div>
+<div class="faq-wrap">
+<details><summary>How much does a themed birthday setup cost?</summary><p>Every setup is custom — venue size, theme elements and guest count all change the quote, so we don't publish fixed packages. WhatsApp your date and venue and we'll share a tailored estimate.</p></details>
+<details><summary>Which areas do you cover?</summary><p>Delhi NCR — banquet halls, hotels and homes. Recent celebrations include venues like The Imperium and The Grandeur By Lavanya.</p></details>
+<details><summary>How early should we book?</summary><p>As early as you can — popular weekends go first. Even if your date is close, message us; we'll tell you honestly if we can do it justice.</p></details>
+<details><summary>Can you recreate a theme from a photo?</summary><p>Send us the reference. We'll design our version of it around your venue and colours, personalised with your child's name and photos.</p></details>
+<details><summary>Do you only do birthdays?</summary><p>Birthdays are our signature, but we also design Mundan celebrations, baby showers, anniversaries, festive décor and corporate events.</p></details>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<p class="brand">The Party Pro <em>by Ruchi</em></p>
+<p class="tag">Designing Moments · Creating Memories · Delhi NCR</p>
+<div class="foot-links">
+<a href="#themes">Themes</a><a href="#occasions">Occasions</a><a href="#process">How It Works</a>
+<a href="https://www.instagram.com/thepartypro_by_ruchi" target="_blank" rel="noopener">Instagram</a>
+<a href="https://wa.me/919811311820" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+<div class="foot-base">
+<span>© The Party Pro by Ruchi, Delhi NCR · 98113 11820</span>
+<span class="demo-note">Demo concept — not the official website</span>
+</div>
+</div></footer>
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

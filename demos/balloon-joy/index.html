@@ -1,62 +1,243 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Balloon Joy Michigan — Metro Detroit, MI</title><meta name="description" content="Custom balloon installations for birthdays, showers and corporate events across Metro Detroit — 2,400 celebrations and counting.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,800;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>:root{--bg:#fff8f2;--ink:#2b2118;--accent:#e2543e;--muted:#937d6c;--disp:'Fraunces';--body:'Inter'} 
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balloon Joy Michigan — Metro Detroit Balloon Decor, Face Painting & Cotton Candy Art</title>
+<meta name="description" content="Balloon decor, balloon twisting, face painting, live cotton candy art and coffee station for birthdays, holidays, corporate events and weddings across Metro Detroit. Based in Westland. Text to book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fff7e8;--ink:#26221c;--coral:#ff5a4e;--teal:#0e9594;--sun:#ffb703;--pink:#ff8fab;--sky:#4cc9f0}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:var(--body),system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-nav .brand{font-family:var(--disp),serif;font-size:20px;letter-spacing:.02em;text-transform:none;font-weight:600}
-nav .links{display:none;gap:36px;color:var(--muted)}
-@media(min-width:760px){nav .links{display:flex}}
-.hero{display:grid;gap:40px;padding:48px 0 72px;align-items:end}
-@media(min-width:900px){.hero{grid-template-columns:42% 58%;padding:72px 0 96px}}
-.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:24px;display:flex;align-items:center;gap:12px}
-.eyebrow:before{content:"";width:36px;height:1px;background:var(--accent)}
-h1{font-family:var(--disp),serif;font-weight:500;font-size:clamp(3rem,7.5vw,6.2rem);line-height:.98;letter-spacing:-.02em;text-wrap:balance}
-h1 em{font-style:italic;font-weight:400;color:var(--accent)}
-h1 span{color:var(--accent)}
-.sub{margin:28px 0 36px;font-size:17px;line-height:1.65;color:var(--muted);max-width:46ch}
-.cta{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);padding:16px 30px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:.04em;transition:transform .25s,opacity .25s}
-.cta:hover{transform:translateY(-2px);opacity:.92}.cta .arr{transition:transform .25s}.cta:hover .arr{transform:translateX(4px)}
-.ghost{display:inline-block;margin-left:20px;font-size:14px;font-weight:600;border-bottom:1px solid var(--accent);padding-bottom:3px}
-.heroimg{border-radius:18px;overflow:hidden;aspect-ratio:4/3}
-.heroimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.6,.2,1)}
-.heroimg:hover img{transform:scale(1.04)}
-.meta{display:flex;gap:16px;align-items:center;margin-top:18px;font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-section{padding:72px 0}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:40px}
-h2{font-family:var(--disp),serif;font-weight:500;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.01em}
-.sec-head span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.rows{border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
-.row{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:baseline;padding:28px 8px;border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent);transition:background .25s,padding-left .25s}
-.row:hover{background:color-mix(in srgb,var(--accent) 6%,transparent);padding-left:18px}
-.row .num{font-size:13px;color:var(--accent);font-weight:600}
-.row h3{font-family:var(--disp),serif;font-weight:500;font-size:clamp(1.3rem,2.4vw,1.8rem)}
-.row p{color:var(--muted);font-size:15px;margin-top:6px}
-.row .go{font-size:20px;color:var(--accent)}
-.band{background:var(--ink);color:var(--bg);border-radius:24px;padding:64px 32px;text-align:left}
-@media(min-width:900px){.band{padding:88px 72px}}
-.band h2{max-width:16ch}.band p{color:color-mix(in srgb,var(--bg) 70%,transparent);margin:20px 0 36px;max-width:52ch;line-height:1.65}
-.band .cta{background:var(--accent);color:var(--bg)}
-footer{padding:48px 0 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-.reveal{opacity:0;transform:translateY(24px);animation:up .8s cubic-bezier(.2,.6,.2,1) forwards}
-.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}
-@keyframes up{to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
+body{font-family:'Nunito',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Baloo 2',cursive;line-height:1.08}img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}section{padding:84px 0}
+.eyebrow{display:inline-block;font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;padding:6px 14px;border-radius:999px;border:2px solid var(--ink)}
+.btn{display:inline-block;padding:15px 30px;border-radius:999px;font-weight:900;text-decoration:none;border:2.5px solid var(--ink);transition:.2s;box-shadow:4px 4px 0 var(--ink)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn-coral{background:var(--coral);color:#fff}.btn-sun{background:var(--sun)}.btn-white{background:#fff}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,247,232,.94);backdrop-filter:blur(8px);border-bottom:2.5px solid var(--ink)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:1180px;margin:0 auto}
+.logo{font-family:'Baloo 2';font-weight:800;font-size:1.55rem;text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}
+.balloon-dot{width:34px;height:42px;background:var(--coral);border:2.5px solid var(--ink);border-radius:50% 50% 50% 50%/55% 55% 45% 45%;position:relative;flex:none}
+.balloon-dot::after{content:"";position:absolute;left:50%;bottom:-9px;width:2px;height:9px;background:var(--ink)}
+.logo small{display:block;font-family:'Nunito';font-size:.62rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-top:3px}
+.nav-links{display:flex;gap:26px;font-weight:800;font-size:.95rem}.nav-links a{text-decoration:none}.nav-links a:hover{color:var(--coral)}
+.nav-cta{background:var(--teal);color:#fff;padding:10px 22px;border-radius:999px;border:2.5px solid var(--ink);font-weight:900;text-decoration:none;box-shadow:3px 3px 0 var(--ink)}
+@media(max-width:820px){.nav-links{display:none}}
+.hero{padding:64px 0 30px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.7rem,6vw,4.6rem);font-weight:800;margin-top:18px}
+.c1{color:var(--coral)}.c2{color:var(--teal)}.c3{color:#e08e00}
+.lead{font-size:1.18rem;margin:20px 0 28px;max-width:34rem;font-weight:600}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hero-badges span{background:#fff;border:2px solid var(--ink);border-radius:999px;padding:7px 15px;font-weight:800;font-size:.86rem}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.collage figure{border:2.5px solid var(--ink);border-radius:22px;overflow:hidden;box-shadow:5px 5px 0 var(--ink)}
+.collage img{height:100%;width:100%;object-fit:cover;aspect-ratio:4/5}
+.collage figure:first-child{grid-row:span 2}.collage figure:first-child img{aspect-ratio:auto;min-height:100%}
+.collage figure:nth-child(2){transform:rotate(2deg)}.collage figure:nth-child(3){transform:rotate(-2deg)}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.float-balloon{position:absolute;border:2.5px solid var(--ink);border-radius:50% 50% 50% 50%/55% 55% 45% 45%;animation:floaty 5s ease-in-out infinite}
+@media(max-width:900px){.float-balloon{display:none}}
+.marquee{background:var(--ink);color:var(--cream);overflow:hidden;padding:14px 0;transform:rotate(-1.2deg) scale(1.02);margin-top:48px}
+.marquee-track{display:flex;gap:44px;white-space:nowrap;font-family:'Baloo 2';font-weight:700;font-size:1.15rem;animation:scroll 26s linear infinite;width:max-content}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.marquee i{color:var(--sun);font-style:normal;margin-left:44px}
+.head{max-width:44rem;margin-bottom:42px}.head h2{font-size:clamp(2rem,4.4vw,3.1rem);margin:16px 0 12px}
+.head p{font-size:1.08rem;font-weight:600;color:#554e42}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.filters button{font-family:'Nunito';font-weight:900;font-size:.95rem;padding:11px 22px;border-radius:999px;border:2.5px solid var(--ink);background:#fff;cursor:pointer;transition:.18s}
+.filters button.active{background:var(--coral);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:960px){.pkg-grid{grid-template-columns:1fr 1fr}}@media(max-width:620px){.pkg-grid{grid-template-columns:1fr}}
+.pkg{background:#fff;border:2.5px solid var(--ink);border-radius:26px;overflow:hidden;box-shadow:5px 5px 0 var(--ink);transition:.25s;display:flex;flex-direction:column}
+.pkg:hover{transform:translateY(-6px)}.pkg.hide{display:none}
+.pkg img{height:200px;width:100%;object-fit:cover;border-bottom:2.5px solid var(--ink)}
+.pkg-body{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{align-self:flex-start;font-size:.72rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;padding:4px 12px;border-radius:999px;border:2px solid var(--ink)}
+.tag-b{background:#ffe3e0}.tag-h{background:#d8f3f2}.tag-c{background:#fff0c9}.tag-w{background:#ffe4ec}
+.pkg h3{font-size:1.45rem}.pkg ul{list-style:none;font-weight:600;color:#554e42;font-size:.96rem}
+.pkg li{padding-left:24px;position:relative;margin-bottom:5px}
+.pkg li::before{content:"";position:absolute;left:2px;top:8px;width:10px;height:12px;background:var(--sun);border:2px solid var(--ink);border-radius:50% 50% 50% 50%/55% 55% 45% 45%}
+.pkg .foot{margin-top:auto;padding-top:12px;border-top:2px dashed #e5d9c3;display:flex;justify-content:space-between;align-items:center;font-weight:900}
+.pkg .foot a{color:var(--teal);text-decoration:none}.note{margin-top:26px;font-weight:700;color:#554e42}
+.gallery-sec{background:#fff;border-top:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink)}
+.masonry{columns:3;column-gap:18px}@media(max-width:900px){.masonry{columns:2}}@media(max-width:540px){.masonry{columns:1}}
+.masonry figure{break-inside:avoid;margin-bottom:18px;border:2.5px solid var(--ink);border-radius:20px;overflow:hidden;position:relative}
+.masonry img{width:100%}
+.masonry figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,247,232,.95);border:2px solid var(--ink);border-radius:999px;padding:5px 14px;font-weight:900;font-size:.82rem}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:960px){.svc-grid{grid-template-columns:1fr 1fr}}@media(max-width:620px){.svc-grid{grid-template-columns:1fr}}
+.svc{background:#fff;border:2.5px solid var(--ink);border-radius:24px;padding:28px;box-shadow:5px 5px 0 var(--ink)}
+.svc .num{font-family:'Baloo 2';font-weight:800;font-size:1.6rem;width:56px;height:64px;display:grid;place-items:center;border:2.5px solid var(--ink);border-radius:50% 50% 50% 50%/55% 55% 45% 45%;margin-bottom:16px}
+.svc h3{font-size:1.35rem;margin-bottom:8px}.svc p{font-weight:600;color:#554e42;font-size:.97rem}
+.story{background:var(--teal);color:#fff;border-top:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink)}
+.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:center}
+@media(max-width:900px){.story-grid{grid-template-columns:1fr}}
+.story img{border:2.5px solid var(--ink);border-radius:26px;box-shadow:6px 6px 0 var(--ink);aspect-ratio:4/5;object-fit:cover;width:100%}
+.story h2{font-size:clamp(2rem,4.4vw,3rem);margin:16px 0}
+.story p{font-size:1.08rem;font-weight:600;margin-bottom:16px;color:#eafffe}
+.story .eyebrow{background:var(--sun)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.stats div{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.5);border-radius:18px;padding:18px;text-align:center}
+.stats b{font-family:'Baloo 2';font-size:1.7rem;display:block}
+.stats span{font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
+@media(max-width:960px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:2.5px solid var(--ink);border-radius:24px;padding:28px}
+.step::before{counter-increment:step;content:counter(step);font-family:'Baloo 2';font-weight:800;font-size:1.3rem;width:46px;height:46px;display:grid;place-items:center;background:var(--sun);border:2.5px solid var(--ink);border-radius:50%;margin-bottom:16px}
+.step h3{font-size:1.25rem;margin-bottom:8px}.step p{font-weight:600;color:#554e42;font-size:.96rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:52px}@media(max-width:900px){.split{grid-template-columns:1fr}}
+.area-card{background:var(--ink);color:var(--cream);border-radius:26px;padding:36px;border:2.5px solid var(--ink);box-shadow:6px 6px 0 var(--coral);align-self:start}
+.area-card h3{font-size:1.7rem;margin-bottom:12px}.area-card p{font-weight:600;color:#e8e0cf;margin-bottom:14px}
+.towns{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.towns span{border:2px solid rgba(255,247,232,.55);border-radius:999px;padding:5px 14px;font-weight:800;font-size:.86rem}
+details{background:#fff;border:2.5px solid var(--ink);border-radius:18px;padding:20px 24px;margin-bottom:14px}
+summary{font-family:'Baloo 2';font-weight:700;font-size:1.12rem;cursor:pointer}
+details p{margin-top:10px;font-weight:600;color:#554e42}
+.cta{background:var(--coral);color:#fff;text-align:center;border-top:2.5px solid var(--ink)}
+.cta h2{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:16px}
+.cta p{font-size:1.15rem;font-weight:700;max-width:38rem;margin:0 auto 30px}
+.cta .row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+footer{background:var(--ink);color:#cfc7b4;padding:52px 0 34px}
+.foot-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-bottom:34px}
+footer a{color:var(--cream);text-decoration:none;font-weight:700}
+footer .col{display:flex;flex-direction:column;gap:9px}
+.demo-note{border-top:1px solid #45403a;padding-top:22px;font-size:.88rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
 </style></head>
-<body><div class="wrap">
-<nav><a class="brand" href="#">Balloon Joy Michigan</a><div class="links"><a href="#services">Services</a><a href="#book">Book</a><a href="#book">Contact</a></div></nav>
-<header class="hero"><div>
-<p class="eyebrow reveal">Balloon Decor · Metro Detroit</p><h1 class="reveal d1">Parties that<br><em>float higher.</em></h1>
-<p class="sub reveal d2">Custom balloon installations for birthdays, showers and corporate events across Metro Detroit — 2,400 celebrations and counting.</p>
-<div class="reveal d3"><a class="cta" href="#book">Get a quote <span class="arr">→</span></a><a class="ghost" href="#services">Explore</a></div>
-</div><div><div class="heroimg reveal d2"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=1600&auto=format&fit=crop" alt="Balloon Joy Michigan"></div>
-<div class="meta"><span>Metro Detroit</span><span>·</span><span>Metro Detroit, MI</span></div></div></header>
-<section id="services"><div class="sec-head"><h2>Services</h2><span>What we do</span></div><div class="rows"><a class="row" href="#book"><span class="num">01</span><span><h3>Garlands & Arches</h3><p>Organic, colour-matched installs</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">02</span><span><h3>Backdrops</h3><p>Photo-ready party walls</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">03</span><span><h3>Corporate</h3><p>Openings, launches & branding</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">04</span><span><h3>Grab & Go</h3><p>Ready-made party pieces</p></span><span class="go">→</span></a></div></section>
-<section id="book"><div class="band"><p class="eyebrow">Reservations</p><h2>Your next visit starts with one tap.</h2>
-<p>Message us to book, ask about availability, or plan something bigger. We reply during business hours.</p>
-<a class="cta" href="#book">Get a quote <span class="arr">→</span></a></div></section>
-<footer><span>Balloon Joy Michigan · Metro Detroit, MI</span><span>Demo concept — not the official website</span></footer>
-</div></body></html>
+<body>
+<nav><div class="nav-in">
+<a class="logo" href="#top"><span class="balloon-dot"></span><span>Balloon Joy<small>Michigan · Metro Detroit</small></span></a>
+<div class="nav-links"><a href="#occasions">Occasions</a><a href="#gallery">Gallery</a><a href="#services">Services</a><a href="#story">Our Story</a><a href="#faq">FAQ</a></div>
+<a class="nav-cta" href="sms:+13133352019">Text to Book</a>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="float-balloon" style="width:54px;height:66px;background:var(--sun);top:70px;right:6%"></div>
+<div class="float-balloon" style="width:38px;height:48px;background:var(--sky);top:230px;left:2%;animation-delay:1.4s"></div>
+<div class="float-balloon" style="width:44px;height:56px;background:var(--pink);bottom:60px;right:16%;animation-delay:.7s"></div>
+<div class="wrap hero-grid">
+<div>
+<span class="eyebrow" style="background:#ffe3e0">Based in Westland · Serving Metro Detroit</span>
+<h1>Parties look better with <span class="c1">balloons,</span> <span class="c2">face paint</span> &amp; <span class="c3">cotton candy art.</span></h1>
+<p class="lead">Balloon Joy Michigan builds the backdrop everyone photographs — organic garlands, balloon walls and columns, gem-studded birthday setups — then keeps the kids busy with face painting, balloon twisting and cotton candy spun into characters, live at your party. We deliver, we set up, you take the credit.</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap">
+<a class="btn btn-coral" href="sms:+13133352019?&body=Hi%20Balloon%20Joy!%20My%20event%20date%20is%20___%20in%20___%20(city).">Text Your Date &amp; City</a>
+<a class="btn btn-white" href="#occasions">See Party Packages</a></div>
+<div class="hero-badges"><span>2,400+ party posts on Instagram</span><span>We deliver &amp; set up</span><span>Birthdays · Holidays · Corporate</span></div>
+</div>
+<div class="collage">
+<figure><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80" alt="Colourful balloon party decor"></figure>
+<figure><img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=700&q=80" alt="Balloons against the sky"></figure>
+<figure><img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=700&q=80" alt="Confetti celebration"></figure>
+</div></div>
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+</header>
+
+<section id="occasions"><div class="wrap">
+<div class="head reveal"><span class="eyebrow" style="background:#fff0c9">Packages by occasion</span>
+<h2>What are we celebrating?</h2>
+<p>Every setup is designed around your theme and colours — from a coffee-shop-themed 9th birthday to a tropical pool-party 12th, a Christmas balloon wall, or a New Year display made for midnight photos. Pick your occasion:</p></div>
+<div class="filters" id="filters">
+<button class="active" data-f="all">Everything</button><button data-f="birthday">Birthdays</button><button data-f="holiday">Holidays</button><button data-f="corporate">Corporate &amp; School</button><button data-f="wedding">Weddings &amp; Showers</button>
+</div>
+<div class="pkg-grid">
+<article class="pkg reveal" data-cat="birthday"><img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=800&q=80" alt="Birthday celebration"><div class="pkg-body"><span class="tag tag-b">Birthdays</span><h3>Themed Birthday Backdrop</h3><ul><li>Organic balloon garland in your theme colours</li><li>Backdrop wall for cake + photo moments</li><li>Number balloons &amp; themed details</li><li>Gem embellishments for extra sparkle</li></ul><div class="foot"><span>Custom quote</span><a href="sms:+13133352019">Text to book →</a></div></div></article>
+<article class="pkg reveal" data-cat="birthday"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80" alt="Kids party balloons"><div class="pkg-body"><span class="tag tag-b">Birthdays</span><h3>Kids' Party Entertainment</h3><ul><li>Face painting kids actually queue for</li><li>Balloon twisting, made to order</li><li>Glitter tattoos &amp; face gems</li><li>Live cotton candy art characters</li></ul><div class="foot"><span>Custom quote</span><a href="sms:+13133352019">Text to book →</a></div></div></article>
+<article class="pkg reveal" data-cat="holiday"><img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=800&q=80" alt="Christmas decor"><div class="pkg-body"><span class="tag tag-h">Holidays</span><h3>Christmas &amp; Holiday Parties</h3><ul><li>Christmas balloon walls &amp; columns</li><li>Giant balloon bows &amp; candy-cane deliveries</li><li>Festive face painting designs</li><li>Cotton candy spun into holiday characters</li></ul><div class="foot"><span>Seasonal — book early</span><a href="sms:+13133352019">Text to book →</a></div></div></article>
+<article class="pkg reveal" data-cat="holiday"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" alt="New Year party lights"><div class="pkg-body"><span class="tag tag-h">Holidays</span><h3>New Year &amp; Seasonal Displays</h3><ul><li>Midnight-photo balloon displays</li><li>4th of July &amp; game-day decor</li><li>Back-to-school balloon orders</li><li>Delivered to your doorstep</li></ul><div class="foot"><span>Custom quote</span><a href="sms:+13133352019">Text to book →</a></div></div></article>
+<article class="pkg reveal" data-cat="corporate"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="Corporate event setup"><div class="pkg-body"><span class="tag tag-c">Corporate &amp; School</span><h3>Corporate Events &amp; Festivals</h3><ul><li>Branded-colour arches, columns &amp; centerpieces</li><li>Coffee station for guests</li><li>Face painting &amp; twisting for family days</li><li>Full team for larger events</li></ul><div class="foot"><span>Custom quote</span><a href="sms:+13133352019">Text to book →</a></div></div></article>
+<article class="pkg reveal" data-cat="wedding"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="Wedding celebration"><div class="pkg-body"><span class="tag tag-w">Weddings &amp; Showers</span><h3>Weddings, Showers &amp; Milestones</h3><ul><li>Elegant garlands, arches &amp; backdrops</li><li>Henna &amp; face gems for guests</li><li>Coffee station + cotton candy art</li><li>Colours matched to your palette</li></ul><div class="foot"><span>Custom quote</span><a href="sms:+13133352019">Text to book →</a></div></div></article>
+</div>
+<p class="note">No two parties price the same — size, theme, travel and entertainment hours all matter. Text your date, city and idea and we'll quote it properly. A travel fee applies for delivery and setup.</p>
+</div></section>
+
+<section class="gallery-sec" id="gallery"><div class="wrap">
+<div class="head reveal"><span class="eyebrow" style="background:#d8f3f2">Recent setups</span>
+<h2>Straight from the party feed</h2>
+<p>Gem balloons, giant bows, tropical birthdays, cotton candy teddy bears — this is the work Metro Detroit families book again and again. Follow <a href="https://www.instagram.com/balloonjoymi" target="_blank" rel="noopener"><b>@balloonjoymi</b></a> for the latest.</p></div>
+<div class="masonry">
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=700&q=80" alt="Balloon display"><figcaption>Organic garlands</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=700&q=80" alt="Confetti party"><figcaption>Birthday backdrops</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=700&q=80" alt="Celebration crowd"><figcaption>Festivals &amp; corporate</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1496843916299-590492c751f4?auto=format&fit=crop&w=700&q=80" alt="Party table decor"><figcaption>Centerpieces</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=700&q=80" alt="Elegant event decor"><figcaption>Showers &amp; weddings</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=700&q=80" alt="Birthday cake celebration"><figcaption>Milestone birthdays</figcaption></figure>
+</div></div></section>
+
+<section id="services"><div class="wrap">
+<div class="head reveal"><span class="eyebrow" style="background:#ffe4ec">Everything in balloon — and more</span>
+<h2>One booking, the whole party covered</h2>
+<p>Decor is only half of it. Balloon Joy is a full event entertainment team, so the backdrop, the kids' entertainment and the sweet stuff arrive together.</p></div>
+<div class="svc-grid">
+<div class="svc reveal"><div class="num" style="background:#ffe3e0">1</div><h3>Balloon Decor</h3><p>Organic garlands, arches, columns, walls, backdrops and centerpieces — including the gem-embellished balloons everyone's asking for right now.</p></div>
+<div class="svc reveal"><div class="num" style="background:#d8f3f2">2</div><h3>Face Painting</h3><p>Festive designs kids pick themselves, from Christmas favourites to birthday themes. The queue forms fast — in a good way.</p></div>
+<div class="svc reveal"><div class="num" style="background:#fff0c9">3</div><h3>Balloon Twisting</h3><p>Simple twists to detailed balloon art, made live in front of your guests. Where Balloon Joy started, and still a party staple.</p></div>
+<div class="svc reveal"><div class="num" style="background:#ffe4ec">4</div><h3>Live Cotton Candy Art</h3><p>Fluffy sugar spun into characters — teddy bears, unicorns and seasonal favourites — while guests watch. Dessert and entertainment in one.</p></div>
+<div class="svc reveal"><div class="num" style="background:#e2f0ff">5</div><h3>Coffee Station</h3><p>A coffee station for the grown-ups, so parents and corporate guests are looked after while the kids are entertained.</p></div>
+<div class="svc reveal"><div class="num" style="background:#e6f4d7">6</div><h3>Glitter, Gems &amp; Henna</h3><p>Glitter tattoos, face gems and henna for birthdays, showers and festivals — the finishing sparkle guests wear home.</p></div>
+</div></div></section>
+
+<section class="story" id="story"><div class="wrap story-grid">
+<img class="reveal" src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80" alt="Balloon Joy party setup">
+<div class="reveal"><span class="eyebrow">Meet Maria</span>
+<h2>It started with one daughter's birthday.</h2>
+<p>Balloon Joy began about eight years ago, after Maria Sanchez's daughter was born — first face painting and balloon twisting at children's events around Metro Detroit. Word spread, the setups got bigger, and today Balloon Joy is a full event decor and entertainment company with a team behind it.</p>
+<p>That origin still shows: every setup is built like it's for family, because the first ones were. Voyage Michigan featured Maria's story in 2026 — and the calendar has stayed full of Metro Detroit birthdays, holiday parties and corporate events ever since.</p>
+<div class="stats"><div><b>8+ yrs</b><span>of parties</span></div><div><b>2,435</b><span>Instagram posts</span></div><div><b>15.5k</b><span>followers</span></div></div>
+</div></div></section>
+
+<section id="booking"><div class="wrap">
+<div class="head reveal"><span class="eyebrow" style="background:#d8f3f2">Booking is a text away</span>
+<h2>How booking works</h2><p>No forms, no portals. Balloon Joy books the way its customers already talk — by text.</p></div>
+<div class="steps">
+<div class="step reveal"><h3>Text date + city</h3><p>Send your event date and city to <b>(313) 335-2019</b>, plus a screenshot of any design you love.</p></div>
+<div class="step reveal"><h3>We design it</h3><p>Theme, colours and services are matched to your occasion — decor only, or decor plus entertainment.</p></div>
+<div class="step reveal"><h3>We deliver &amp; set up</h3><p>The team arrives, builds the backdrop and stations, and has everything photo-ready before guests arrive.</p></div>
+<div class="step reveal"><h3>You party</h3><p>Face painting, twisting and cotton candy art run live while you actually enjoy your own event.</p></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap split">
+<div class="area-card reveal"><h3>Westland-based, Metro Detroit-wide</h3>
+<p>Balloon Joy delivers and sets up across Metro Detroit — homes, halls, schools, offices and venues. Travel fee depends on distance, so include your city in the first text for an accurate quote.</p>
+<p>Planning something outside the metro? Ask — larger events travel further.</p>
+<div class="towns"><span>Westland</span><span>Detroit</span><span>Canton</span><span>Taylor</span><span>Ypsilanti</span><span>Birmingham</span><span>Auburn Hills</span><span>Lake Orion</span><span>+ Metro Detroit</span></div></div>
+<div id="faq" class="reveal"><span class="eyebrow" style="background:#fff0c9;margin-bottom:18px">Good questions</span>
+<details><summary>How far ahead should I book?</summary><p>Weekends and holiday season fill first — Christmas and New Year dates especially. Text as soon as you have a date; if it's close, ask anyway, deliveries sometimes fit in.</p></details>
+<details><summary>Can I order balloons without entertainment?</summary><p>Yes — garlands, walls, columns and balloon deliveries (like the candy-cane Christmas delivery) can be booked on their own.</p></details>
+<details><summary>Do you travel to my city?</summary><p>Balloon Joy is based in Westland and serves Metro Detroit. A travel fee applies; text your city for the exact figure.</p></details>
+<details><summary>What do you need from me?</summary><p>Event date, city, theme or colours, and roughly how many guests. A photo of a setup you like helps us match the look.</p></details>
+<details><summary>How do I pay?</summary><p>Payment options are confirmed when you book by text — just ask in the thread.</p></details>
+</div></div></section>
+
+<section class="cta"><div class="wrap reveal">
+<h2>Your date might already be someone else's party.</h2>
+<p>Text your event date and city today and lock in Metro Detroit's balloon, face painting and cotton candy art team.</p>
+<div class="row"><a class="btn btn-sun" href="sms:+13133352019?&body=Hi%20Balloon%20Joy!%20My%20event%20date%20is%20___%20in%20___%20(city).">Text (313) 335-2019</a>
+<a class="btn btn-white" href="https://www.instagram.com/balloonjoymi" target="_blank" rel="noopener">DM @balloonjoymi</a></div>
+</div></section>
+
+<footer><div class="wrap">
+<div class="foot-grid">
+<div class="col" style="max-width:20rem"><a class="logo" href="#top" style="color:var(--cream)"><span class="balloon-dot"></span><span>Balloon Joy<small>Michigan</small></span></a>
+<p>Balloon decor, face painting, balloon twisting, cotton candy art &amp; coffee station. Westland, Michigan — serving Metro Detroit.</p></div>
+<div class="col"><b style="color:var(--cream)">Explore</b><a href="#occasions">Occasions</a><a href="#gallery">Gallery</a><a href="#services">Services</a><a href="#story">Our Story</a></div>
+<div class="col"><b style="color:var(--cream)">Book</b><a href="sms:+13133352019">Text (313) 335-2019</a><a href="mailto:balloonjoymi@gmail.com">balloonjoymi@gmail.com</a><a href="https://www.instagram.com/balloonjoymi" target="_blank" rel="noopener">Instagram @balloonjoymi</a><a href="https://linktr.ee/balloonjoymi" target="_blank" rel="noopener">Linktree</a></div>
+</div>
+<div class="demo-note"><span>Demo concept — not the official website. Photos are stock placeholders.</span><span>Westland · Metro Detroit, MI</span></div>
+</div></footer>
+<script>
+const items=['Balloon Decor','Face Painting','Balloon Twisting','Cotton Candy Art','Coffee Station','Glitter Tattoos','Face Gems','Henna','We Deliver'];
+const seq=items.map(t=>`<span>${t}<i>●</i></span>`).join('');
+document.getElementById('marquee').innerHTML=seq+seq;
+document.querySelectorAll('#filters button').forEach(b=>b.addEventListener('click',()=>{
+document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');
+const f=b.dataset.f;document.querySelectorAll('.pkg').forEach(p=>p.classList.toggle('hide',f!=='all'&&p.dataset.cat!==f));}));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+document.querySelectorAll('img').forEach(im=>im.addEventListener('error',()=>{if(!im.dataset.fb){im.dataset.fb=1;im.src='https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80';}}));
+</script>
+</body></html>

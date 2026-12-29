@@ -1,62 +1,373 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MP09 Salon &amp; Academy — Indore</title><meta name="description" content="Three branches and a professional academy across Indore. Precision cuts, colour artistry and bridal styling — book in one tap.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,800;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>:root{--bg:#f6f1ea;--ink:#1c1713;--accent:#a4713b;--muted:#7a6a5c;--disp:'Fraunces';--body:'Inter'} 
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:var(--body),system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MP09 Family Salon &amp; Academy — Indore | Hair, Skin, Makeup, Nails, Spa</title>
+<meta name="description" content="MP09 Family Salon & Academy, Indore. Hair, skin, makeup, nails, spa, tattoo and eyelashes — plus professional salon courses. Style Meets Skill.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0d0c0a;--coal:#171510;--gold:#c9a227;--gold2:#e8c84a;--cream:#f7f2e7;--paper:#fffdf7;--ink:#1c1a15;--muted:#6f6a5c;--line:#e7dfca}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Archivo',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-nav .brand{font-family:var(--disp),serif;font-size:20px;letter-spacing:.02em;text-transform:none;font-weight:600}
-nav .links{display:none;gap:36px;color:var(--muted)}
-@media(min-width:760px){nav .links{display:flex}}
-.hero{display:grid;gap:40px;padding:48px 0 72px;align-items:end}
-@media(min-width:900px){.hero{grid-template-columns:42% 58%;padding:72px 0 96px}}
-.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:24px;display:flex;align-items:center;gap:12px}
-.eyebrow:before{content:"";width:36px;height:1px;background:var(--accent)}
-h1{font-family:var(--disp),serif;font-weight:500;font-size:clamp(3rem,7.5vw,6.2rem);line-height:.98;letter-spacing:-.02em;text-wrap:balance}
-h1 em{font-style:italic;font-weight:400;color:var(--accent)}
-h1 span{color:var(--accent)}
-.sub{margin:28px 0 36px;font-size:17px;line-height:1.65;color:var(--muted);max-width:46ch}
-.cta{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);padding:16px 30px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:.04em;transition:transform .25s,opacity .25s}
-.cta:hover{transform:translateY(-2px);opacity:.92}.cta .arr{transition:transform .25s}.cta:hover .arr{transform:translateX(4px)}
-.ghost{display:inline-block;margin-left:20px;font-size:14px;font-weight:600;border-bottom:1px solid var(--accent);padding-bottom:3px}
-.heroimg{border-radius:18px;overflow:hidden;aspect-ratio:4/3}
-.heroimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.6,.2,1)}
-.heroimg:hover img{transform:scale(1.04)}
-.meta{display:flex;gap:16px;align-items:center;margin-top:18px;font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-section{padding:72px 0}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:40px}
-h2{font-family:var(--disp),serif;font-weight:500;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.01em}
-.sec-head span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.rows{border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
-.row{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:baseline;padding:28px 8px;border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent);transition:background .25s,padding-left .25s}
-.row:hover{background:color-mix(in srgb,var(--accent) 6%,transparent);padding-left:18px}
-.row .num{font-size:13px;color:var(--accent);font-weight:600}
-.row h3{font-family:var(--disp),serif;font-weight:500;font-size:clamp(1.3rem,2.4vw,1.8rem)}
-.row p{color:var(--muted);font-size:15px;margin-top:6px}
-.row .go{font-size:20px;color:var(--accent)}
-.band{background:var(--ink);color:var(--bg);border-radius:24px;padding:64px 32px;text-align:left}
-@media(min-width:900px){.band{padding:88px 72px}}
-.band h2{max-width:16ch}.band p{color:color-mix(in srgb,var(--bg) 70%,transparent);margin:20px 0 36px;max-width:52ch;line-height:1.65}
-.band .cta{background:var(--accent);color:var(--bg)}
-footer{padding:48px 0 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-.reveal{opacity:0;transform:translateY(24px);animation:up .8s cubic-bezier(.2,.6,.2,1) forwards}
-.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}
-@keyframes up{to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
-</style></head>
-<body><div class="wrap">
-<nav><a class="brand" href="#">MP09 Salon &amp; Academy</a><div class="links"><a href="#services">Services</a><a href="#book">Book</a><a href="#book">Contact</a></div></nav>
-<header class="hero"><div>
-<p class="eyebrow reveal">Salon · Academy · Indore</p><h1 class="reveal d1">Hair that<br><em>turns heads.</em></h1>
-<p class="sub reveal d2">Three branches and a professional academy across Indore. Precision cuts, colour artistry and bridal styling — book in one tap.</p>
-<div class="reveal d3"><a class="cta" href="#book">Book on WhatsApp <span class="arr">→</span></a><a class="ghost" href="#services">Explore</a></div>
-</div><div><div class="heroimg reveal d2"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1600&auto=format&fit=crop" alt="MP09 Salon &amp; Academy"></div>
-<div class="meta"><span>3 branches · Academy</span><span>·</span><span>Indore</span></div></div></header>
-<section id="services"><div class="sec-head"><h2>Services</h2><span>What we do</span></div><div class="rows"><a class="row" href="#book"><span class="num">01</span><span><h3>Signature Haircut</h3><p>Consultation, cut, wash & finish</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">02</span><span><h3>Colour & Balayage</h3><p>Global colour, highlights, correction</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">03</span><span><h3>Bridal Studio</h3><p>Makeup, draping & complete looks</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">04</span><span><h3>MP09 Academy</h3><p>Professional hair & beauty courses</p></span><span class="go">→</span></a></div></section>
-<section id="book"><div class="band"><p class="eyebrow">Reservations</p><h2>Your next visit starts with one tap.</h2>
-<p>Message us to book, ask about availability, or plan something bigger. We reply during business hours.</p>
-<a class="cta" href="#book">Book on WhatsApp <span class="arr">→</span></a></div></section>
-<footer><span>MP09 Salon &amp; Academy · Indore</span><span>Demo concept — not the official website</span></footer>
-</div></body></html>
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{line-height:1.05;text-transform:uppercase}
+h2{font-size:clamp(2rem,4.5vw,3.4rem);font-weight:900}
+.btn{display:inline-block;padding:15px 30px;font-weight:800;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;transition:.25s}
+.btn-gold{background:var(--gold);color:#141205}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-outline{border:2px solid #fff;color:#fff}
+.btn-outline:hover{background:#fff;color:var(--black)}
+.btn-dark{background:var(--black);color:var(--gold2)}
+.btn-dark:hover{transform:translateY(-2px)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.topbar{background:var(--gold);color:#141205;font-size:.78rem;font-weight:700;letter-spacing:.06em}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+nav{position:sticky;top:0;z-index:50;background:rgba(13,12,10,.96);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-size:1.7rem;font-weight:900}
+.logo span{color:var(--gold2)}
+.logo small{display:block;font-size:.58rem;font-weight:700;letter-spacing:.34em;color:#cfc7ae;text-transform:uppercase}
+.navlinks{display:flex;gap:30px;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.navlinks a{opacity:.85}
+.navlinks a:hover{opacity:1;color:var(--gold2)}
+.nav-call{background:var(--gold);color:#141205;padding:11px 20px;font-weight:800;font-size:.8rem;letter-spacing:.1em}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+.hero{background:var(--black);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;padding:72px 24px 0}
+.hero-copy{padding-bottom:72px}
+.hero h1{font-size:clamp(3rem,7vw,5.6rem);font-weight:900;margin:18px 0 20px}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p.lead{font-size:1.12rem;color:#d8d2c0;max-width:520px;margin-bottom:32px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:44px}
+.hero-stats{display:flex;gap:40px;flex-wrap:wrap;border-top:1px solid #33301f;padding-top:26px}
+.hero-stats b{display:block;font-size:1.7rem;font-weight:900;color:var(--gold2)}
+.hero-stats span{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#a99f83}
+.hero-media{position:relative;min-height:560px}
+.hero-media .main{position:absolute;inset:0 0 0 12%;width:88%;height:100%;object-fit:cover}
+.hero-media .card{position:absolute;left:0;bottom:44px;width:46%;border:6px solid var(--black);object-fit:cover;height:250px}
+.hero-badge{position:absolute;right:18px;top:26px;background:var(--gold);color:#141205;font-weight:900;text-transform:uppercase;font-size:.72rem;letter-spacing:.16em;padding:12px 16px;transform:rotate(3deg)}
+.ticker{background:var(--gold);color:#141205;overflow:hidden;padding:13px 0;border-block:3px solid var(--black)}
+.ticker-track{display:flex;width:max-content;animation:tick 26s linear infinite;font-weight:900;text-transform:uppercase;letter-spacing:.14em;font-size:.9rem}
+.ticker-track span{padding:0 22px;white-space:nowrap}
+@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:48px;flex-wrap:wrap}
+.sec-head p{max-width:440px;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-grid img{height:540px;width:100%;object-fit:cover}
+.about-copy p{color:var(--muted);margin:18px 0}
+.checks{list-style:none;margin:24px 0 32px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.checks li{font-weight:700;font-size:.95rem;padding-left:28px;position:relative}
+.checks li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;background:var(--gold);clip-path:polygon(14% 44%,0 65%,50% 100%,100% 16%,80% 0,43% 62%)}
+.menu-sec{background:var(--black);color:#fff}
+.menu-sec .sec-head p{color:#b7ae94}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:36px}
+.tab{background:transparent;border:2px solid #3a3626;color:#d8d2c0;padding:12px 24px;font-family:inherit;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.tab.active{background:var(--gold);border-color:var(--gold);color:#141205}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:14px 56px}
+.panel.active{display:grid;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.menu-item{display:flex;justify-content:space-between;gap:20px;padding:18px 4px;border-bottom:1px dashed #3a3626}
+.menu-item h3{font-size:1.05rem;text-transform:none}
+.menu-item p{font-size:.88rem;color:#a99f83;max-width:420px}
+.price{font-weight:900;color:var(--gold2);white-space:nowrap;font-size:1.05rem}
+.price small{display:block;font-size:.65rem;letter-spacing:.14em;color:#a99f83;text-transform:uppercase;text-align:right}
+.menu-note{margin-top:28px;font-size:.85rem;color:#a99f83}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gallery figure{position:relative;overflow:hidden;height:340px}
+.gallery figure.tall{grid-row:span 2;height:694px}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.82));color:#fff;font-weight:800;text-transform:uppercase;font-size:.8rem;letter-spacing:.14em}
+.why{background:var(--cream)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why-card{background:#fff;border-top:5px solid var(--gold);padding:34px 26px}
+.why-card .num{font-size:2.4rem;font-weight:900;color:var(--gold);line-height:1}
+.why-card h3{font-size:1.05rem;margin:14px 0 10px}
+.why-card p{font-size:.92rem;color:var(--muted)}
+.academy{background:var(--coal);color:#fff}
+.academy .sec-head p{color:#b7ae94}
+.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.course{border:1px solid #3a3626;padding:34px 28px;background:#100e0a;transition:.25s}
+.course:hover{border-color:var(--gold);transform:translateY(-4px)}
+.course .tag{display:inline-block;background:var(--gold);color:#141205;font-size:.68rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;padding:5px 10px;margin-bottom:18px}
+.course h3{font-size:1.35rem;margin-bottom:12px}
+.course p{font-size:.92rem;color:#b7ae94;margin-bottom:18px}
+.course ul{list-style:none;font-size:.9rem;color:#d8d2c0;display:grid;gap:8px;margin-bottom:22px}
+.course ul li{padding-left:20px;position:relative}
+.course ul li::before{content:"—";position:absolute;left:0;color:var(--gold)}
+.course .fee{font-size:1.5rem;font-weight:900;color:var(--gold2)}
+.course .fee small{font-size:.75rem;color:#a99f83;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.academy-strip{display:flex;gap:36px;flex-wrap:wrap;margin-top:44px;border:1px dashed #4a452c;padding:28px;align-items:center;justify-content:space-between}
+.academy-strip p{max-width:640px;color:#d8d2c0}
+.branch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.branch{border:2px solid var(--line);padding:36px 30px;background:#fff}
+.branch:hover{border-color:var(--gold)}
+.branch .tag{font-size:.68rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.branch h3{font-size:1.4rem;margin:12px 0}
+.branch p{color:var(--muted);font-size:.95rem;margin-bottom:8px}
+.branch a.call{font-weight:900;font-size:1.1rem;display:inline-block;margin-top:14px;border-bottom:3px solid var(--gold)}
+.faq-book{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{font-weight:800;cursor:pointer;font-size:1.02rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--gold);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:12px;font-size:.95rem}
+.book-card{background:var(--black);color:#fff;padding:44px 38px}
+.book-card h3{font-size:1.8rem;margin:12px 0 14px}
+.book-card p{color:#b7ae94;margin-bottom:26px}
+.book-card .btn{width:100%;text-align:center;margin-bottom:12px}
+.book-card small{display:block;text-align:center;color:#8d8468}
+footer{background:var(--black);color:#a99f83;padding:64px 0 34px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;margin-bottom:48px}
+footer h4{color:#fff;text-transform:uppercase;letter-spacing:.16em;font-size:.8rem;margin-bottom:18px}
+footer li{list-style:none;margin-bottom:10px;font-size:.94rem}
+footer a:hover{color:var(--gold2)}
+.foot-base{border-top:1px solid #2c291c;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem}
+.demo-note{color:#6f6a5c}
+@media(max-width:960px){
+.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:var(--black);flex-direction:column;padding:24px;gap:18px}
+.navlinks.open{display:flex}
+.burger{display:block}.nav-call{display:none}
+.hero .wrap{grid-template-columns:1fr;padding-top:48px}
+.hero-media{min-height:380px}
+.about-grid,.faq-book{grid-template-columns:1fr}
+.panel{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr 1fr}
+.gallery figure.tall{height:340px;grid-row:auto}
+.why-grid,.course-grid,.branch-grid,.foot-grid{grid-template-columns:1fr}
+section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+<span>6 Dravid Nagar, Near Ranjeet Hanuman Mandir, Indore</span>
+<span>Style Meets Skill — Hair · Skin · Makeup · Nails · Spa</span>
+</div></div>
+<nav><div class="wrap">
+<a class="logo" href="#">MP<span>09</span><small>Family Salon &amp; Academy</small></a>
+<div class="navlinks" id="navlinks">
+<a href="#about">About</a><a href="#menu">Service Menu</a><a href="#work">Transformations</a>
+<a href="#academy">Academy</a><a href="#branches">Branches</a><a href="#faq">FAQ</a>
+</div>
+<a class="nav-call" href="tel:+919584583011">Call 95845 83011</a>
+<button class="burger" id="burger" aria-label="Menu">☰</button>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<div class="hero-copy">
+<p class="eyebrow">Indore's Family Salon &amp; Academy</p>
+<h1>One salon.<br>Every look.<br><em>Whole family.</em></h1>
+<p class="lead">From a sharp curly fade and beard styling to royal bridal makeup, ombré nails and plant-based hair rituals — MP09 does hair, skin, makeup, nails, spa, tattoo and eyelashes under one roof, and trains the next generation of stylists in its own academy.</p>
+<div class="hero-ctas">
+<a class="btn btn-gold" href="tel:+919584583011">Book Appointment</a>
+<a class="btn btn-outline" href="#menu">See Service Menu</a>
+</div>
+<div class="hero-stats">
+<div><b>25K+</b><span>Instagram Family</span></div>
+<div><b>7</b><span>Service Lines</span></div>
+<div><b>5</b><span>Academy Courses</span></div>
+</div>
+</div>
+<div class="hero-media">
+<img class="main" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1100&q=80" alt="Stylist finishing a client's hair at a salon">
+<img class="card" src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=700&q=80" alt="Makeup application close-up">
+<div class="hero-badge">Bridal · Groom · Party Looks</div>
+</div>
+</div></header>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker">
+<span>Hair</span><span>·</span><span>Skin</span><span>·</span><span>Make-Up</span><span>·</span><span>Nails</span><span>·</span><span>Spa</span><span>·</span><span>Tattoo</span><span>·</span><span>Eyelashes</span><span>·</span><span>Academy Courses</span><span>·</span>
+</div></div>
+
+<section id="about"><div class="wrap about-grid">
+<img class="reveal" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=80" alt="Bright modern salon interior with styling chairs and mirrors">
+<div class="about-copy reveal">
+<p class="eyebrow">About MP09</p>
+<h2>Style meets skill, for everyone at home</h2>
+<p>MP09 Family Salon &amp; Academy in Dravid Nagar, Indore is built for the whole family — kids' haircuts and mother-daughter makeovers on one side, men's grooming and beard styling on another, and bridal, wedding and party makeup when the big day comes.</p>
+<p>The salon pairs everyday services with serious hair science: plant-based hair treatments for frizz, dandruff care with the Orangewood Nourishing Hair Ritual, keratin, botox and global colour — alongside skin, nails, spa, tattoo and eyelash services. And because the team also runs an academy, every chair is backed by people who teach the craft, not just practise it.</p>
+<ul class="checks">
+<li>Men, women &amp; kids</li>
+<li>Bridal &amp; groom makeup</li>
+<li>Hair treatments &amp; colour</li>
+<li>Nail art &amp; extensions</li>
+<li>Skin, spa &amp; tattoo</li>
+<li>In-house training academy</li>
+</ul>
+<a class="btn btn-dark" href="#branches">Visit a Branch</a>
+</div>
+</div></section>
+
+<section class="menu-sec" id="menu"><div class="wrap">
+<div class="sec-head reveal">
+<div><p class="eyebrow">Service Menu</p><h2>Pick your<br>transformation</h2></div>
+<p>Services MP09 actually posts about — from curly fades and ocean ombré nails to Hydra Facials. Offer prices shown are from MP09's promoted seasonal menu; call to confirm today's pricing and slots.</p>
+</div>
+<div class="tabs" role="tablist">
+<button class="tab active" data-panel="p-hair">Hair</button>
+<button class="tab" data-panel="p-skin">Skin</button>
+<button class="tab" data-panel="p-makeup">Makeup</button>
+<button class="tab" data-panel="p-nails">Nails &amp; More</button>
+<button class="tab" data-panel="p-men">Men &amp; Kids</button>
+</div>
+<div class="panel active" id="p-hair">
+<div class="menu-item"><div><h3>Hair Wash</h3><p>Cleanse, condition and a fresh finish.</p></div><div class="price">₹149<small>Offer menu</small></div></div>
+<div class="menu-item"><div><h3>Hair Spa</h3><p>Deep nourishment for dry, tired hair.</p></div><div class="price">₹399<small>Offer menu</small></div></div>
+<div class="menu-item"><div><h3>Keratin / Global Colour</h3><p>Smooth, frizz-controlled hair or a full colour change.</p></div><div class="price">₹1,499<small>Offer menu</small></div></div>
+<div class="menu-item"><div><h3>Hair Botox</h3><p>Repair-focused treatment for damaged, brittle hair.</p></div><div class="price">₹1,999<small>Offer menu</small></div></div>
+<div class="menu-item"><div><h3>Plant-Based Hair Treatment</h3><p>Gentle, nature-inspired ritual for smooth, shiny, manageable hair.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Dandruff Treatment — Orangewood Ritual</h3><p>Scalp care with the Orangewood Nourishing Hair Ritual, no heat process.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Straight-to-Curly Makeover</h3><p>Perm-style curls with a blended haircut — a complete personality upgrade.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Hair Extensions &amp; Balayage</h3><p>Length, volume and dimensional colour transformations.</p></div><div class="price">Ask us</div></div>
+</div>
+<div class="panel" id="p-skin">
+<div class="menu-item"><div><h3>Cleanup</h3><p>Quick refresh for dull, congested skin.</p></div><div class="price">₹199<small>Offer menu</small></div></div>
+<div class="menu-item"><div><h3>D-Tan</h3><p>Even out sun-tanned skin before an occasion.</p></div><div class="price">₹399<small>Offer menu</small></div></div>
+<div class="menu-item"><div><h3>Hydra Facial</h3><p>Deep hydration and glow, MP09's most-posted facial.</p></div><div class="price">₹999<small>Offer menu</small></div></div>
+<div class="menu-item"><div><h3>Korean Facial</h3><p>Glass-skin inspired facial ritual.</p></div><div class="price">₹1,499<small>Offer menu</small></div></div>
+<div class="menu-item"><div><h3>Bridal Facial</h3><p>Pre-wedding skin prep for the big-day glow.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Full-Body Waxing &amp; Skin Care</h3><p>Complete skin services, also taught in the academy.</p></div><div class="price">Ask us</div></div>
+</div>
+<div class="panel" id="p-makeup">
+<div class="menu-item"><div><h3>Bridal Makeup</h3><p>Traditional, royal bridal looks with flawless base and detailing.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Groom Makeup</h3><p>Clean, camera-ready wedding look for the groom.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Party / Occasion Makeup</h3><p>Simple, elegant, classy — for weddings and celebrations.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Engagement, Haldi, Mehendi &amp; Reception Looks</h3><p>One team for every function of the wedding week.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Eyelashes</h3><p>Lash services to finish the look.</p></div><div class="price">Ask us</div></div>
+</div>
+<div class="panel" id="p-nails">
+<div class="menu-item"><div><h3>Nail Art</h3><p>Ombré, marble, glitter and themed designs — like the signature ocean-blue set.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Nail Extensions</h3><p>Including Korean-style extensions.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Spa Services</h3><p>Relaxation add-ons alongside your salon visit.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Tattoo</h3><p>Tattoo services at the salon — enquire for designs and slots.</p></div><div class="price">Ask us</div></div>
+</div>
+<div class="panel" id="p-men">
+<div class="menu-item"><div><h3>Curly Textured Fade</h3><p>Defined curls, sharp fade, clean finish — the boss look.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Haircut + Beard Styling</h3><p>Blended cut with a sharp beard makeover.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Men's Hair Treatments</h3><p>Keratin, botox and repair rituals for men too.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Kids' Haircut</h3><p>Patient, fun first haircuts and cute restyles.</p></div><div class="price">Ask us</div></div>
+<div class="menu-item"><div><h3>Mother &amp; Daughter Haircut</h3><p>Double the style, double the happiness.</p></div><div class="price">Ask us</div></div>
+</div>
+<p class="menu-note">Prices marked "Offer menu" are from MP09's promoted seasonal offers on Instagram and may change. For bridal packages, academy fees and today's slots, call <a href="tel:+919584583011" style="color:var(--gold2);font-weight:800">95845 83011</a>.</p>
+</div></section>
+
+<section id="work"><div class="wrap">
+<div class="sec-head reveal">
+<div><p class="eyebrow">Transformations</p><h2>Fresh from<br>the chair</h2></div>
+<p>The work MP09 posts every week — fades, curls, bridal glam, nail art and family makeovers. Follow @mp_09_family_salon_indore for the latest.</p>
+</div>
+<div class="gallery">
+<figure class="tall reveal"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80" alt="Barber shaping a client's haircut"><figcaption>Curly Fades &amp; Beard Styling</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80" alt="Makeup products and brushes"><figcaption>Bridal &amp; Party Makeup</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80" alt="Colourful nail polish bottles"><figcaption>Nail Art &amp; Extensions</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&q=80" alt="Hair being styled with a dryer"><figcaption>Hair Spa &amp; Treatments</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80" alt="Stylist cutting long hair"><figcaption>Family Haircuts</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80" alt="Client enjoying a salon beauty service"><figcaption>Skin &amp; Facials</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80" alt="Precision beard trim"><figcaption>Men's Grooming</figcaption></figure>
+</div>
+</div></section>
+
+<section class="why"><div class="wrap">
+<div class="sec-head reveal"><div><p class="eyebrow">Why MP09</p><h2>Not just a salon.<br>A system.</h2></div></div>
+<div class="why-grid">
+<div class="why-card reveal"><div class="num">01</div><h3>Everything under one roof</h3><p>Hair, skin, makeup, nails, spa, tattoo and eyelashes — one visit covers the whole family's list.</p></div>
+<div class="why-card reveal"><div class="num">02</div><h3>Taught by trainers</h3><p>The same team runs the MP09 Academy, so techniques on the floor stay current and consistent.</p></div>
+<div class="why-card reveal"><div class="num">03</div><h3>Occasion specialists</h3><p>Bridal, groom, engagement to reception — plus party looks, kids' cuts and mother-daughter makeovers.</p></div>
+<div class="why-card reveal"><div class="num">04</div><h3>Honest offer pricing</h3><p>Seasonal menus with clear prices — hair spa, facials and keratin without guesswork.</p></div>
+</div>
+</div></section>
+
+<section class="academy" id="academy"><div class="wrap">
+<div class="sec-head reveal">
+<div><p class="eyebrow">MP09 Academy</p><h2>Learn the craft.<br>Earn from it.</h2></div>
+<p>Professional salon courses with real-world practice, live client interaction, certification and limited batch sizes — right inside a working salon.</p>
+</div>
+<div class="course-grid">
+<article class="course reveal"><span class="tag">1 / 3 Month · Custom</span><h3>Professional Salon Course</h3><p>The complete foundation for a salon career, with hands-on practice on live clients.</p><ul><li>Hair cutting &amp; styling</li><li>Spa treatments</li><li>Colouring</li><li>Client handling &amp; salon ethics</li></ul><div class="fee">Enquire <small>for batch &amp; fees</small></div></article>
+<article class="course reveal"><span class="tag">15 Days</span><h3>Makeup Course</h3><p>From fundamentals to full bridal artistry in a focused 15-day program.</p><ul><li>Skin-type knowledge</li><li>Product basics</li><li>Bridal &amp; groom makeup</li><li>Party makeup</li></ul><div class="fee">₹8,999 <small>as promoted</small></div></article>
+<article class="course reveal"><span class="tag">1 Month · 35 Modules</span><h3>Hair Course</h3><p>The most extensive MP09 program — 35 modules from grooming to advanced work.</p><ul><li>Personal grooming &amp; ethics</li><li>Advanced cutting styles</li><li>Keratin treatments</li><li>Colour theory</li></ul><div class="fee">₹8,999 <small>as promoted</small></div></article>
+<article class="course reveal"><span class="tag">Practical Training</span><h3>Skin-Care Course</h3><p>Procedures from skin analysis through to full-body waxing, practised in-salon.</p><ul><li>Skin analysis</li><li>Facials &amp; cleanups</li><li>Full-body waxing</li><li>Client consultation</li></ul><div class="fee">Enquire <small>for batch &amp; fees</small></div></article>
+<article class="course reveal"><span class="tag">22 Techniques</span><h3>Nail-Art Course</h3><p>A specialist track covering 22 nail techniques clients actually ask for.</p><ul><li>Marble designs</li><li>Korean extensions</li><li>Glitter work</li><li>Animal-print designs</li></ul><div class="fee">Enquire <small>for batch &amp; fees</small></div></article>
+<article class="course reveal" style="background:var(--gold);color:#141205"><span class="tag" style="background:#141205;color:var(--gold2)">Next Batch</span><h3>Seats are limited</h3><p style="color:#3d350f">Batches stay small so every student gets chair time with real clients. Call to check the next start date and reserve your seat.</p><a class="btn btn-dark" href="tel:+919584583011">Call 95845 83011</a></article>
+</div>
+<div class="academy-strip reveal">
+<p><strong style="color:var(--gold2)">Certification included.</strong> Course fees and durations above are as promoted by MP09 Academy on Instagram — confirm the current batch schedule when you call.</p>
+<a class="btn btn-gold" href="https://www.instagram.com/mp_09_family_salon_indore" target="_blank" rel="noopener">See Academy on Instagram</a>
+</div>
+</div></section>
+
+<section id="branches"><div class="wrap">
+<div class="sec-head reveal">
+<div><p class="eyebrow">Find Us</p><h2>Branches &amp;<br>the academy</h2></div>
+<p>Walk in or call ahead — appointments keep your chair ready, especially on weekends and wedding dates.</p>
+</div>
+<div class="branch-grid">
+<article class="branch reveal"><span class="tag">Main Salon &amp; Academy</span><h3>Dravid Nagar</h3><p>6, Dravid Nagar, Near Ranjeet Hanuman Mandir, Mahunaka, Indore</p><p>Full service menu + all academy courses.</p><a class="call" href="tel:+919584583011">95845 83011</a></article>
+<article class="branch reveal"><span class="tag">Branch 2</span><h3>Kesar Bagh Road</h3><p>Kesar Bagh Road, near Bank of India, Indore</p><p>Family salon services — call to confirm today's slots.</p><a class="call" href="tel:+917415729987">74157 29987</a></article>
+<article class="branch reveal"><span class="tag">Online</span><h3>@mp_09_family_salon_indore</h3><p>Daily transformations, offers and academy updates on Instagram and YouTube.</p><p>DM us to book your appointment.</p><a class="call" href="https://www.instagram.com/mp_09_family_salon_indore" target="_blank" rel="noopener">Open Instagram</a></article>
+</div>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap faq-book">
+<div class="reveal">
+<p class="eyebrow">Good To Know</p>
+<h2 style="margin-bottom:32px">Questions,<br>answered</h2>
+<details><summary>Do I need an appointment?</summary><p>Walk-ins are welcome, but calling 95845 83011 ahead is the surest way to lock your stylist and time — especially for bridal, keratin and weekend slots.</p></details>
+<details><summary>Do you do bridal and groom makeup?</summary><p>Yes — bridal, groom, engagement, haldi, mehendi, reception and party looks are core MP09 services. Share your date early in wedding season.</p></details>
+<details><summary>Are the menu prices final?</summary><p>Prices marked "Offer menu" come from MP09's promoted seasonal offers and can change. Everything else is quoted after a quick consultation — call for today's exact pricing.</p></details>
+<details><summary>How do academy courses work?</summary><p>Courses run inside the working salon with live-client practice, limited batches and certification. Makeup (15 days) and Hair (1 month, 35 modules) have been promoted at ₹8,999 — call to confirm the next batch.</p></details>
+<details><summary>Is it really for the whole family?</summary><p>Yes — men's grooming, women's hair/skin/makeup/nails, kids' haircuts and mother-daughter makeovers are all regular MP09 work.</p></details>
+</div>
+<div class="book-card reveal">
+<p class="eyebrow">Book Your Chair</p>
+<h3>Your next look starts with one call</h3>
+<p>Tell us the service, pick a branch, and we'll keep your chair ready. For bridal dates and academy seats, earlier is always better.</p>
+<a class="btn btn-gold" href="tel:+919584583011">Call 95845 83011</a>
+<a class="btn btn-outline" href="https://www.instagram.com/mp_09_family_salon_indore" target="_blank" rel="noopener">DM on Instagram</a>
+<small>6 Dravid Nagar, Near Ranjeet Hanuman Mandir, Indore</small>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<div class="foot-grid">
+<div>
+<a class="logo" href="#" style="color:#fff">MP<span>09</span><small>Family Salon &amp; Academy</small></a>
+<p style="margin-top:18px;max-width:360px">Hair, skin, makeup, nails, spa, tattoo and eyelashes — plus professional salon courses. Style meets skill in Indore.</p>
+</div>
+<div><h4>Explore</h4><ul>
+<li><a href="#menu">Service Menu</a></li><li><a href="#work">Transformations</a></li>
+<li><a href="#academy">Academy Courses</a></li><li><a href="#branches">Branches</a></li>
+</ul></div>
+<div><h4>Contact</h4><ul>
+<li><a href="tel:+919584583011">95845 83011</a></li>
+<li>6 Dravid Nagar, Near Ranjeet Hanuman Mandir, Indore</li>
+<li><a href="https://www.instagram.com/mp_09_family_salon_indore" target="_blank" rel="noopener">@mp_09_family_salon_indore</a></li>
+</ul></div>
+</div>
+<div class="foot-base">
+<span>© MP09 Family Salon &amp; Academy, Indore</span>
+<span class="demo-note">Demo concept — not the official website</span>
+</div>
+</div></footer>
+<script>
+document.getElementById('burger').addEventListener('click',function(){document.getElementById('navlinks').classList.toggle('open')});
+document.querySelectorAll('.tab').forEach(function(tab){tab.addEventListener('click',function(){
+document.querySelectorAll('.tab').forEach(function(t){t.classList.remove('active')});
+document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active')});
+tab.classList.add('active');document.getElementById(tab.dataset.panel).classList.add('active')})});
+var ticker=document.getElementById('ticker');ticker.innerHTML+=ticker.innerHTML;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

@@ -1,62 +1,325 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Studio 421 — Atlanta, GA</title><meta name="description" content="Atlanta boutique fashion — curated drops, honest prices, pickup and delivery. Shop the latest before it&#x27;s gone.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,800;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>:root{--bg:#f7f5f2;--ink:#171512;--accent:#171512;--muted:#7d766c;--disp:'Archivo';--body:'Inter'} 
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio 421 — Atlanta Boutique | On Hand. No Preorder. Ready Today.</title>
+<meta name="description" content="Atlanta's it girl closet. New fits daily, on hand and ready today — same-day pickup and Uber delivery in Atlanta. DM 421 to shop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0d0b0c;--ivory:#f6f1ea;--pink:#ff5c8a;--burg:#6e1423;--gold:#c9a24b;--grey:#8a8178}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:var(--body),system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-nav .brand{font-family:var(--disp),serif;font-size:20px;letter-spacing:.02em;text-transform:none;font-weight:600}
-nav .links{display:none;gap:36px;color:var(--muted)}
-@media(min-width:760px){nav .links{display:flex}}
-.hero{display:grid;gap:40px;padding:48px 0 72px;align-items:end}
-@media(min-width:900px){.hero{grid-template-columns:42% 58%;padding:72px 0 96px}}
-.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:24px;display:flex;align-items:center;gap:12px}
-.eyebrow:before{content:"";width:36px;height:1px;background:var(--accent)}
-h1{font-family:var(--disp),serif;font-weight:500;font-size:clamp(3rem,7.5vw,6.2rem);line-height:.98;letter-spacing:-.02em;text-wrap:balance}
-h1 em{font-style:italic;font-weight:400;color:var(--accent)}
-h1 span{color:var(--accent)}
-.sub{margin:28px 0 36px;font-size:17px;line-height:1.65;color:var(--muted);max-width:46ch}
-.cta{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);padding:16px 30px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:.04em;transition:transform .25s,opacity .25s}
-.cta:hover{transform:translateY(-2px);opacity:.92}.cta .arr{transition:transform .25s}.cta:hover .arr{transform:translateX(4px)}
-.ghost{display:inline-block;margin-left:20px;font-size:14px;font-weight:600;border-bottom:1px solid var(--accent);padding-bottom:3px}
-.heroimg{border-radius:18px;overflow:hidden;aspect-ratio:4/3}
-.heroimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.6,.2,1)}
-.heroimg:hover img{transform:scale(1.04)}
-.meta{display:flex;gap:16px;align-items:center;margin-top:18px;font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-section{padding:72px 0}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:40px}
-h2{font-family:var(--disp),serif;font-weight:500;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.01em}
-.sec-head span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.rows{border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
-.row{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:baseline;padding:28px 8px;border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent);transition:background .25s,padding-left .25s}
-.row:hover{background:color-mix(in srgb,var(--accent) 6%,transparent);padding-left:18px}
-.row .num{font-size:13px;color:var(--accent);font-weight:600}
-.row h3{font-family:var(--disp),serif;font-weight:500;font-size:clamp(1.3rem,2.4vw,1.8rem)}
-.row p{color:var(--muted);font-size:15px;margin-top:6px}
-.row .go{font-size:20px;color:var(--accent)}
-.band{background:var(--ink);color:var(--bg);border-radius:24px;padding:64px 32px;text-align:left}
-@media(min-width:900px){.band{padding:88px 72px}}
-.band h2{max-width:16ch}.band p{color:color-mix(in srgb,var(--bg) 70%,transparent);margin:20px 0 36px;max-width:52ch;line-height:1.65}
-.band .cta{background:var(--accent);color:var(--bg)}
-footer{padding:48px 0 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-.reveal{opacity:0;transform:translateY(24px);animation:up .8s cubic-bezier(.2,.6,.2,1) forwards}
-.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}
-@keyframes up{to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
+body{font-family:'Archivo',sans-serif;background:var(--ivory);color:var(--black);line-height:1.55;overflow-x:hidden}
+h1,h2,h3,.anton{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;line-height:.98;letter-spacing:.01em}
+img{display:block;max-width:100%}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}section{padding:90px 0}
+.kicker{font-size:.78rem;font-weight:900;letter-spacing:.28em;text-transform:uppercase}
+.kicker::before{content:"";display:inline-block;width:34px;height:2px;background:var(--pink);vertical-align:middle;margin-right:12px}
+.ticker{background:var(--black);color:var(--ivory);overflow:hidden;padding:10px 0}
+.ticker-track{display:flex;gap:52px;white-space:nowrap;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;animation:scroll 24s linear infinite;width:max-content}
+.ticker i{color:var(--pink);font-style:normal;margin-left:52px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+nav{position:sticky;top:0;z-index:60;background:rgba(246,241,234,.95);backdrop-filter:blur(8px);border-bottom:1px solid #ddd2c4}
+.nav-in{max-width:1240px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:'Anton';font-size:1.7rem;text-decoration:none;text-transform:uppercase}
+.logo em{color:var(--pink);font-style:normal}
+.logo small{display:block;font-family:'Archivo';font-size:.6rem;font-weight:900;letter-spacing:.3em;text-transform:uppercase;color:var(--grey)}
+.nav-links{display:flex;gap:30px;font-weight:800;font-size:.88rem;text-transform:uppercase;letter-spacing:.08em}
+.nav-links a{text-decoration:none}.nav-links a:hover{color:var(--pink)}
+.bag-btn{background:var(--black);color:var(--ivory);border:none;padding:12px 22px;font-family:'Archivo';font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:.82rem;cursor:pointer}
+.bag-btn b{background:var(--pink);color:#fff;border-radius:999px;padding:1px 9px;margin-left:8px}
+@media(max-width:860px){.nav-links{display:none}}
+/* hero */
+.hero{padding:0;display:grid;grid-template-columns:1.08fr .92fr;min-height:88vh}
+@media(max-width:920px){.hero{grid-template-columns:1fr}}
+.hero-copy{padding:84px 6vw 70px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.hero-copy .big421{position:absolute;right:2vw;top:26px;font-family:'Anton';font-size:clamp(7rem,16vw,13rem);color:transparent;-webkit-text-stroke:2px #e3d5c6;line-height:1;pointer-events:none}
+.hero h1{font-size:clamp(3.4rem,8.5vw,7rem);margin:20px 0}
+.hero h1 .pink{color:var(--pink)}.hero h1 .outline{color:transparent;-webkit-text-stroke:2.5px var(--black)}
+.hero p.lead{font-size:1.16rem;font-weight:600;max-width:30rem;color:#3d362f}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-block;padding:16px 32px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:.88rem;text-decoration:none;transition:.2s;border:2px solid var(--black)}
+.btn-black{background:var(--black);color:var(--ivory)}.btn-black:hover{background:var(--pink);border-color:var(--pink)}
+.btn-ghost{background:transparent}.btn-ghost:hover{background:var(--black);color:var(--ivory)}
+.hero-proof{display:flex;gap:0;margin-top:48px;border-top:1px solid #ddd2c4}
+.hero-proof div{padding:18px 26px 0 0;margin-right:26px}
+.hero-proof b{font-family:'Anton';font-size:1.7rem;display:block;font-weight:400}
+.hero-proof span{font-size:.74rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--grey)}
+.hero-img{position:relative;min-height:520px}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-img .stamp{position:absolute;left:24px;bottom:24px;background:var(--pink);color:#fff;padding:14px 20px;font-family:'Anton';text-transform:uppercase;font-size:1.15rem;transform:rotate(-3deg)}
+.hero-img .stamp small{display:block;font-family:'Archivo';font-size:.68rem;font-weight:900;letter-spacing:.2em}
+/* strip */
+.strip{background:var(--burg);color:#f9e8ea;padding:26px 0}
+.strip .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:.86rem}
+.strip span b{color:var(--pink)}
+/* shop */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:38px}
+.head h2{font-size:clamp(2.6rem,6vw,4.6rem);margin-top:14px}
+.head p{max-width:26rem;font-weight:600;color:#4a4239}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.filters button{font-family:'Archivo';font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;padding:11px 22px;border:2px solid var(--black);background:transparent;cursor:pointer;transition:.18s}
+.filters button.active{background:var(--black);color:var(--ivory)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+@media(max-width:1080px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:780px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #e4d9cb;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 40px rgba(13,11,12,.14)}
+.card.hide{display:none}
+.card .ph{position:relative;overflow:hidden}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:.5s}
+.card:hover img{transform:scale(1.05)}
+.badge{position:absolute;top:14px;left:14px;background:var(--black);color:var(--ivory);font-size:.68rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px}
+.badge.pink{background:var(--pink)}.badge.burg{background:var(--burg)}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{font-size:1.3rem}
+.card .meta{font-size:.88rem;font-weight:600;color:var(--grey)}
+.card .price{font-weight:900}.card .price span{color:var(--pink)}
+.sizes{display:flex;gap:7px;margin:8px 0 4px}
+.sizes button{width:38px;height:38px;border:1.5px solid #cfc2b0;background:#fff;font-family:'Archivo';font-weight:800;cursor:pointer}
+.sizes button.sel{background:var(--black);color:#fff;border-color:var(--black)}
+.add{margin-top:auto;background:var(--black);color:var(--ivory);border:none;padding:14px;font-family:'Archivo';font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:.82rem;cursor:pointer;transition:.2s}
+.add:hover{background:var(--pink)}
+.shop-note{margin-top:26px;font-weight:600;color:#4a4239;max-width:46rem}
+/* collections */
+.collections{background:var(--black);color:var(--ivory)}
+.collections .head p{color:#b9aea0}
+.col-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.col-grid{grid-template-columns:1fr}}
+.col-card{position:relative;overflow:hidden;min-height:460px;display:flex;align-items:flex-end;text-decoration:none}
+.col-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.82;transition:.6s}
+.col-card:hover img{transform:scale(1.06);opacity:.95}
+.col-card .txt{position:relative;padding:30px;background:linear-gradient(transparent,rgba(0,0,0,.78));width:100%}
+.col-card h3{font-size:2.2rem}.col-card p{font-weight:600;color:#e8ded0;margin-top:8px}
+.col-card .go{margin-top:16px;display:inline-block;font-weight:900;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;color:var(--pink)}
+/* how */
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.how-grid{grid-template-columns:1fr}}
+.how{border:2px solid var(--black);padding:34px;background:#fff}
+.how .no{font-family:'Anton';font-size:3.4rem;color:transparent;-webkit-text-stroke:2px var(--pink);line-height:1}
+.how h3{font-size:1.7rem;margin:16px 0 10px}
+.how p{font-weight:600;color:#4a4239}.how ul{list-style:none;margin-top:14px;font-weight:700}
+.how li{padding:8px 0;border-top:1px dashed #ddd2c4}
+.night{margin-top:22px;background:var(--burg);color:#f9e8ea;padding:40px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
+@media(max-width:760px){.night{grid-template-columns:1fr}}
+.night h3{font-size:clamp(2rem,4.5vw,3.2rem)}
+.night p{font-weight:600;margin-top:10px;max-width:36rem}
+.btn-pink{background:var(--pink);color:#fff;border-color:var(--pink)}.btn-pink:hover{background:#fff;color:var(--black);border-color:#fff}
+/* lookbook */
+.look{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:900px){.look{grid-template-columns:1fr 1fr}}
+.look figure{overflow:hidden;position:relative}
+.look img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;transition:.5s}
+.look figure:hover img{transform:scale(1.06)}
+.look figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}
+/* about/faq */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+@media(max-width:920px){.split{grid-template-columns:1fr}}
+.about h2{font-size:clamp(2.4rem,5vw,3.8rem);margin:14px 0 18px}
+.about p{font-weight:600;color:#4a4239;margin-bottom:16px;font-size:1.05rem}
+.about .sig{font-family:'Anton';font-size:1.4rem;text-transform:uppercase;color:var(--burg)}
+details{border-bottom:2px solid var(--black);padding:20px 2px}
+summary{font-family:'Anton';text-transform:uppercase;font-size:1.15rem;cursor:pointer;list-style:none}
+summary::after{content:"+";float:right;color:var(--pink)}
+details p{margin-top:12px;font-weight:600;color:#4a4239}
+.cta{background:var(--pink);color:#fff;text-align:center}
+.cta h2{font-size:clamp(3rem,8vw,6rem)}
+.cta p{font-weight:700;font-size:1.12rem;max-width:36rem;margin:18px auto 32px}
+.btn-white{background:#fff;color:var(--black);border-color:#fff}.btn-white:hover{background:var(--black);color:#fff;border-color:var(--black)}
+footer{background:var(--black);color:#a99c8d;padding:56px 0 34px}
+.foot-grid{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap;margin-bottom:36px}
+footer a{color:var(--ivory);text-decoration:none;font-weight:700}
+footer .col{display:flex;flex-direction:column;gap:10px}
+.demo-note{border-top:1px solid #2c2729;padding-top:22px;font-size:.88rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+/* drawer */
+.overlay{position:fixed;inset:0;background:rgba(13,11,12,.55);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.overlay.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(420px,92vw);background:var(--ivory);z-index:90;transform:translateX(105%);transition:.35s;display:flex;flex-direction:column;box-shadow:-20px 0 50px rgba(0,0,0,.25)}
+.drawer.open{transform:none}
+.drawer header{padding:24px;border-bottom:2px solid var(--black);display:flex;justify-content:space-between;align-items:center}
+.drawer h3{font-size:1.7rem}
+.drawer .close{background:none;border:none;font-size:1.6rem;cursor:pointer;font-weight:900}
+.drawer .items{flex:1;overflow:auto;padding:22px 24px;display:flex;flex-direction:column;gap:16px}
+.drawer .item{display:flex;justify-content:space-between;gap:14px;background:#fff;border:1px solid #e4d9cb;padding:16px}
+.drawer .item b{text-transform:uppercase}
+.drawer .item button{background:none;border:none;color:var(--pink);font-weight:900;cursor:pointer}
+.drawer footer{padding:24px;border-top:2px solid var(--black);background:#fff;color:var(--black)}
+.drawer footer p{font-size:.9rem;font-weight:600;color:#4a4239;margin-bottom:16px}
+.drawer .btn{width:100%;text-align:center}
+.empty{font-weight:700;color:var(--grey);text-align:center;padding:40px 10px}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
 </style></head>
-<body><div class="wrap">
-<nav><a class="brand" href="#">Studio 421</a><div class="links"><a href="#services">Services</a><a href="#book">Book</a><a href="#book">Contact</a></div></nav>
-<header class="hero"><div>
-<p class="eyebrow reveal">Boutique · Atlanta</p><h1 class="reveal d1">New pieces,<br><em>weekly.</em></h1>
-<p class="sub reveal d2">Atlanta boutique fashion — curated drops, honest prices, pickup and delivery. Shop the latest before it's gone.</p>
-<div class="reveal d3"><a class="cta" href="#book">Shop new arrivals <span class="arr">→</span></a><a class="ghost" href="#services">Explore</a></div>
-</div><div><div class="heroimg reveal d2"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1600&auto=format&fit=crop" alt="Studio 421"></div>
-<div class="meta"><span>Atlanta, Georgia</span><span>·</span><span>Atlanta, GA</span></div></div></header>
-<section id="services"><div class="sec-head"><h2>Services</h2><span>What we do</span></div><div class="rows"><a class="row" href="#book"><span class="num">01</span><span><h3>New Arrivals</h3><p>Fresh drops every week</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">02</span><span><h3>Dresses & Sets</h3><p>Occasion to everyday</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">03</span><span><h3>Pickup</h3><p>Atlanta local pickup</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">04</span><span><h3>Delivery</h3><p>Shipped to your door</p></span><span class="go">→</span></a></div></section>
-<section id="book"><div class="band"><p class="eyebrow">Reservations</p><h2>Your next visit starts with one tap.</h2>
-<p>Message us to book, ask about availability, or plan something bigger. We reply during business hours.</p>
-<a class="cta" href="#book">Shop new arrivals <span class="arr">→</span></a></div></section>
-<footer><span>Studio 421 · Atlanta, GA</span><span>Demo concept — not the official website</span></footer>
-</div></body></html>
+<body>
+<div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+<nav><div class="nav-in">
+<a class="logo" href="#top">Studio <em>421</em><small>Atlanta Boutique</small></a>
+<div class="nav-links"><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#how">Pickup &amp; Delivery</a><a href="#lookbook">Lookbook</a><a href="#faq">FAQ</a></div>
+<button class="bag-btn" id="bagBtn">Bag<b id="bagCount">0</b></button>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="hero-copy">
+<div class="big421">421</div>
+<span class="kicker">Atlanta's it girl closet</span>
+<h1>On hand.<br><span class="outline">No preorder.</span><br><span class="pink">Ready today.</span></h1>
+<p class="lead">New fits daily — bodysuits, cutout sets, croc minis, purses and frames, sitting in Atlanta right now. Not in a warehouse. Not "shipping in 7–10 days." Grab it today, or send the Uber and wear it tonight.</p>
+<div class="hero-ctas">
+<a class="btn btn-black" href="#shop">Shop What's On Hand</a>
+<a class="btn btn-ghost" href="https://www.instagram.com/thestudio421" target="_blank" rel="noopener">DM "421" to Shop</a>
+</div>
+<div class="hero-proof">
+<div><b>Same-day</b><span>Pickup in Atlanta</span></div>
+<div><b>Uber</b><span>Delivery to your door</span></div>
+<div><b>13k</b><span>Atlanta girls following</span></div>
+</div></div>
+<div class="hero-img">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1100&q=80" alt="Studio 421 fashion look">
+<div class="stamp">Ready for tonight<small>Pickup · Uber delivery · Shipping</small></div>
+</div>
+</header>
+
+<div class="strip"><div class="wrap">
+<span><b>01</b> New fits daily</span><span><b>02</b> On hand in Atlanta</span><span><b>03</b> Same-day pickup</span><span><b>04</b> Uber delivery</span><span><b>05</b> DM "421" + size</span>
+</div></div>
+
+<section id="shop"><div class="wrap">
+<div class="head reveal"><div><span class="kicker">The drop</span><h2>Shop the closet</h2></div>
+<p>Real Studio 421 piece names, straight from the feed. Pick your size, add to bag, then DM "421" to lock it in — quantities are limited and "1 small left" means exactly that.</p></div>
+<div class="filters" id="filters">
+<button class="active" data-f="all">All Fits</button><button data-f="sets">Sets</button><button data-f="dresses">Dresses &amp; Minis</button><button data-f="bodysuits">Bodysuits</button><button data-f="extras">Extras</button>
+</div>
+<div class="grid" id="grid"></div>
+<p class="shop-note">Prices are confirmed in DM — Studio 421 drops move fast and stock is on-hand only, so the DM is where your size gets secured. The Fur Bolero was listed at $59.99 on Instagram; everything else, ask and it's yours if it's still here.</p>
+</div></section>
+
+<section class="collections" id="collections"><div class="wrap">
+<div class="head reveal"><div><span class="kicker">Collections</span><h2>Pick your mood</h2></div>
+<p>White or black. Burgundy or nude. Birthday, girls night or date night — the closet is organised by the night you're planning.</p></div>
+<div class="col-grid">
+<a class="col-card reveal" href="#shop"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80" alt="After Dark collection"><div class="txt"><h3>After Dark</h3><p>Cutout sets, croc minis and lace-up two-pieces. On hand, no preorder, ready for tonight.</p><span class="go">Shop After Dark →</span></div></a>
+<a class="col-card reveal" href="#shop"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80" alt="Not For The Shy collection"><div class="txt"><h3>Not For The Shy</h3><p>The signature bodysuit and mini — nude, black and red. Sculpting stretch fit, on hand today.</p><span class="go">Shop Not For The Shy →</span></div></a>
+<a class="col-card reveal" href="#shop"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80" alt="Rich Girl Extras collection"><div class="txt"><h3>Rich Girl Extras</h3><p>Purses in black, burgundy and gold, plus 421 Rich Girl Frames. Once you add the extras, it hits different.</p><span class="go">Shop Extras →</span></div></a>
+</div></div></section>
+
+<section id="how"><div class="wrap">
+<div class="head reveal"><div><span class="kicker">How it works</span><h2>Yours today.<br>Three ways.</h2></div>
+<p>Studio 421 was built for last-minute plans. Here's how Atlanta girls actually get their fits:</p></div>
+<div class="how-grid">
+<div class="how reveal"><div class="no">01</div><h3>Same-Day Pickup</h3><p>DM "421" + your size, confirm it's on hand, and pick up in Atlanta the same day. Pickup details are shared once your order is locked in.</p><ul><li>Ready today</li><li>No waiting on shipping</li></ul></div>
+<div class="how reveal"><div class="no">02</div><h3>Uber Delivery</h3><p>The Studio 421 signature: DM "421", send a picture of the item for a size check, pay, then send the Uber to the pickup address. Your outfit rides to you.</p><ul><li>Atlanta + surrounding areas</li><li>Same-day, outfit-tonight energy</li></ul></div>
+<div class="how reveal"><div class="no">03</div><h3>Shipping</h3><p>Not in Atlanta? Shipping is available on on-hand pieces — DM "421" with the item and size and we'll sort the rest.</p><ul><li>On-hand stock only</li><li>Limited quantities</li></ul></div>
+</div>
+<div class="night reveal">
+<div><span class="kicker" style="color:#f3c6d3">Night Shop</span>
+<h3>It gets dark at 6.<br>We don't close at 6.</h3>
+<p>Studio 421 runs Night Shop hours — featured 6–10PM — for the girls whose plans come together after dark. DM "421" and get tonight's fit sorted tonight.</p></div>
+<a class="btn btn-pink" href="https://www.instagram.com/thestudio421" target="_blank" rel="noopener">DM "421" Now</a>
+</div>
+</div></section>
+
+<section id="lookbook" style="padding-top:0"><div class="wrap">
+<div class="head reveal"><div><span class="kicker">Lookbook</span><h2>421 girl energy</h2></div>
+<p>Ms get what she want. Real 421 girl energy — follow <a href="https://www.instagram.com/thestudio421" target="_blank" rel="noopener"><b>@thestudio421</b></a> for daily drops.</p></div>
+<div class="look">
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Lookbook look one"><figcaption>Birthday fit</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1495385794356-15371f348c31?auto=format&fit=crop&w=700&q=80" alt="Lookbook look two"><figcaption>Girls night</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="Lookbook look three"><figcaption>New fits daily</figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=80" alt="Lookbook look four"><figcaption>Date night</figcaption></figure>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap split">
+<div class="about reveal"><span class="kicker">The closet</span>
+<h2>Not just outfits anymore.</h2>
+<p>Studio 421 started as Atlanta's on-hand answer to "I need something to wear tonight" — and grew into purses, frames and full looks. Everything is physically in Atlanta, checked by size in DM, and gone when it's gone.</p>
+<p>Black-owned, Atlanta-based, and built on one promise: if it's posted, it's on hand. No preorders, no waiting, no "your package is delayed." Just DM "421" and pull up — or send the Uber.</p>
+<p class="sig">— Studio 421, Atlanta</p></div>
+<div id="faq" class="reveal"><span class="kicker">Before you DM</span>
+<details><summary>How do I order?</summary><p>DM "421" + your size on Instagram <a href="https://www.instagram.com/thestudio421" target="_blank" rel="noopener">@thestudio421</a>. Send a picture of the item you want, we check your size, you pay, and choose pickup, Uber delivery or shipping.</p></details>
+<details><summary>Is it really same-day?</summary><p>Yes — pieces are on hand in Atlanta, not preordered. Same-day pickup and Uber delivery in Atlanta and surrounding areas are the whole point of Studio 421.</p></details>
+<details><summary>Where is pickup?</summary><p>The pickup address is shared in DM once your order is confirmed — that's also the address you send your Uber to.</p></details>
+<details><summary>What sizes do you carry?</summary><p>Sizes vary by piece and stock moves fast ("1 small left" is a real caption). DM your size and we'll confirm what's on hand — some pieces, like the yellow fur vest, land in all sizes.</p></details>
+<details><summary>How much is it?</summary><p>Prices are confirmed in DM. For reference, the Fur Bolero was listed at $59.99. Ask about any piece — no obligation until you lock it in.</p></details>
+</div></div></section>
+
+<section class="cta"><div class="wrap reveal">
+<h2>DM "421"</h2>
+<p>That's the whole checkout. Send it with your size, and tonight's outfit is handled — pickup, Uber or shipping.</p>
+<div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+<a class="btn btn-white" href="https://www.instagram.com/thestudio421" target="_blank" rel="noopener">Shop on Instagram</a>
+<a class="btn btn-black" href="tel:+14046412306">Call 404-641-2306</a></div>
+</div></section>
+
+<footer><div class="wrap">
+<div class="foot-grid">
+<div class="col" style="max-width:20rem"><a class="logo" href="#top">Studio <em>421</em><small>Atlanta Boutique</small></a>
+<p>Atlanta's it girl closet. New fits daily, on hand and ready today — same-day pickup, Uber delivery and shipping.</p></div>
+<div class="col"><b style="color:var(--ivory)">Shop</b><a href="#shop">All Fits</a><a href="#collections">Collections</a><a href="#lookbook">Lookbook</a></div>
+<div class="col"><b style="color:var(--ivory)">Order</b><a href="https://www.instagram.com/thestudio421" target="_blank" rel="noopener">DM "421" @thestudio421</a><a href="tel:+14046412306">404-641-2306</a><a href="#how">Pickup &amp; Uber Delivery</a><a href="#faq">FAQ</a></div>
+</div>
+<div class="demo-note"><span>Demo concept — not the official website. Photos are stock placeholders; piece names from @thestudio421.</span><span>Atlanta, GA</span></div>
+</div></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag">
+<header><h3>Your Bag</h3><button class="close" id="closeDrawer">×</button></header>
+<div class="items" id="bagItems"><p class="empty">Your bag is empty.<br>Add a fit, then DM "421" to lock it in.</p></div>
+<footer><p>Demo bag — real ordering happens in Instagram DM, where your size is checked against on-hand stock.</p>
+<a class="btn btn-black" href="https://www.instagram.com/thestudio421" target="_blank" rel="noopener">DM "421" to Order</a></footer>
+</aside>
+
+<script>
+const tickerItems=['On Hand — No Preorder','Same-Day Pickup','Uber Delivery in Atlanta','New Fits Daily','DM "421" to Shop','Night Shop 6–10PM'];
+const seq=tickerItems.map(t=>`<span>${t}<i>●</i></span>`).join('');
+document.getElementById('ticker').innerHTML=seq+seq;
+const products=[
+{name:'Not For The Shy Bodysuit',cat:'bodysuits',meta:'Sculpting stretch fit · Nude, black & red',badge:'Signature',bc:'pink',img:'photo-1509631179647-0177331693ae'},
+{name:'After Dark Cutout Set',cat:'sets',meta:'On hand. No preorder. Ready for tonight',badge:'After Dark',bc:'',img:'photo-1515886657613-9f3515b0c78f'},
+{name:'Boss Croc Mini',cat:'dresses',meta:'Croc texture bodycon · Red + black · Birthday / girls night / date night',badge:'Croc',bc:'burg',img:'photo-1496747611176-843222e1e57c'},
+{name:'Burgundy Body Stocking',cat:'bodysuits',meta:'Studio 421 style — y\'all loved this one',badge:'Loved',bc:'burg',img:'photo-1524504388940-b1c1722653e1'},
+{name:'Lace-Up Two-Piece Set',cat:'sets',meta:'Black and brown available · On hand in Atlanta',badge:'On Hand',bc:'',img:'photo-1495385794356-15371f348c31'},
+{name:'Not For The Shy Mini',cat:'dresses',meta:'Sheer black mini · Club-ready',badge:'Signature',bc:'pink',img:'photo-1539109136881-3be0616acf4b'},
+{name:'Black Label Romper',cat:'dresses',meta:'Limited — when it\'s gone, it\'s gone',badge:'Almost Gone',bc:'pink',img:'photo-1483985988355-763728e1935b'},
+{name:'Center of Attention Set',cat:'sets',meta:'Croc two-piece · Burgundy & black · Limited quantities',badge:'Limited',bc:'burg',img:'photo-1490481651871-ab68de25d43d'},
+{name:'BODY CHILL SET',cat:'sets',meta:'Soft, stretchy crop + pants set',badge:'Set',bc:'',img:'photo-1485968579580-b6d095142e6e'},
+{name:'Fur Bolero',cat:'extras',meta:'Ms get what she want',badge:'$59.99',bc:'pink',price:'$59.99',img:'photo-1529139574466-a303027c1d8b'},
+{name:'Yellow Fur Vest',cat:'extras',meta:'On hand in all sizes in Atlanta',badge:'All Sizes',bc:'',img:'photo-1554412933-514a83d2f3c8'},
+{name:'421 Purses',cat:'extras',meta:'Black, burgundy & gold · On hand, no preorders',badge:'Extras',bc:'burg',img:'photo-1584917865442-de89df76afd3',nosize:true},
+{name:'421 Rich Girl Frames',cat:'extras',meta:'Limited pairs · Once you add the extras…',badge:'Limited',bc:'pink',img:'photo-1572635196237-14b3f281503f',nosize:true}
+];
+const grid=document.getElementById('grid');
+grid.innerHTML=products.map((p,i)=>`
+<article class="card reveal" data-cat="${p.cat}">
+<div class="ph"><img src="https://images.unsplash.com/${p.img}?auto=format&fit=crop&w=700&q=80" alt="${p.name}"><span class="badge ${p.bc}">${p.badge}</span></div>
+<div class="card-body"><h3>${p.name}</h3><p class="meta">${p.meta}</p>
+<p class="price">${p.price?`<span>${p.price}</span> · as listed on Instagram`:'Price in DM'}</p>
+${p.nosize?'':'<div class="sizes" data-sizes><button>S</button><button>M</button><button>L</button></div>'}
+<button class="add" data-add="${i}">Add to Bag</button></div></article>`).join('');
+document.querySelectorAll('[data-sizes]').forEach(g=>g.addEventListener('click',e=>{
+if(e.target.tagName!=='BUTTON')return;
+g.querySelectorAll('button').forEach(b=>b.classList.remove('sel'));e.target.classList.add('sel');}));
+document.querySelectorAll('#filters button').forEach(b=>b.addEventListener('click',()=>{
+document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');
+const f=b.dataset.f;document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.cat!==f));}));
+let bag=[];
+const drawer=document.getElementById('drawer'),overlay=document.getElementById('overlay');
+function renderBag(){
+document.getElementById('bagCount').textContent=bag.length;
+document.getElementById('bagItems').innerHTML=bag.length?bag.map((it,i)=>`
+<div class="item"><div><b>${it.name}</b><br><small>${it.size?'Size '+it.size+' · ':''}DM "421" to secure</small></div>
+<button data-remove="${i}">Remove</button></div>`).join('')
+:'<p class="empty">Your bag is empty.<br>Add a fit, then DM "421" to lock it in.</p>';
+document.querySelectorAll('[data-remove]').forEach(b=>b.addEventListener('click',()=>{bag.splice(+b.dataset.remove,1);renderBag();}));}
+function openDrawer(o){drawer.classList.toggle('open',o);overlay.classList.toggle('open',o);}
+document.getElementById('bagBtn').addEventListener('click',()=>openDrawer(true));
+document.getElementById('closeDrawer').addEventListener('click',()=>openDrawer(false));
+overlay.addEventListener('click',()=>openDrawer(false));
+grid.addEventListener('click',e=>{
+const btn=e.target.closest('[data-add]');if(!btn)return;
+const card=btn.closest('.card');const sel=card.querySelector('.sizes .sel');
+bag.push({name:products[+btn.dataset.add].name,size:sel?sel.textContent:null});
+renderBag();openDrawer(true);});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
+document.querySelectorAll('img').forEach(im=>im.addEventListener('error',()=>{if(!im.dataset.fb){im.dataset.fb=1;im.src='https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80';}}));
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body></html>

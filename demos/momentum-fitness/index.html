@@ -1,62 +1,129 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Momentum Fitness — Pune · Hadapsar</title><meta name="description" content="Hadapsar&#x27;s newest training floor. Coached strength, conditioning and a community that shows up — first session on us.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,800;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>:root{--bg:#0d0d0d;--ink:#f5f5f2;--accent:#d8ff3e;--muted:#9a9a94;--disp:'Archivo';--body:'Inter'} 
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:var(--body),system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-nav .brand{font-family:var(--disp),serif;font-size:20px;letter-spacing:.02em;text-transform:none;font-weight:600}
-nav .links{display:none;gap:36px;color:var(--muted)}
-@media(min-width:760px){nav .links{display:flex}}
-.hero{display:grid;gap:40px;padding:48px 0 72px;align-items:end}
-@media(min-width:900px){.hero{grid-template-columns:42% 58%;padding:72px 0 96px}}
-.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:24px;display:flex;align-items:center;gap:12px}
-.eyebrow:before{content:"";width:36px;height:1px;background:var(--accent)}
-h1{font-family:var(--disp),serif;font-weight:500;font-size:clamp(3rem,7.5vw,6.2rem);line-height:.98;letter-spacing:-.02em;text-wrap:balance}
-h1 em{font-style:italic;font-weight:400;color:var(--accent)}
-h1 span{color:var(--accent)}
-.sub{margin:28px 0 36px;font-size:17px;line-height:1.65;color:var(--muted);max-width:46ch}
-.cta{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);padding:16px 30px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:.04em;transition:transform .25s,opacity .25s}
-.cta:hover{transform:translateY(-2px);opacity:.92}.cta .arr{transition:transform .25s}.cta:hover .arr{transform:translateX(4px)}
-.ghost{display:inline-block;margin-left:20px;font-size:14px;font-weight:600;border-bottom:1px solid var(--accent);padding-bottom:3px}
-.heroimg{border-radius:18px;overflow:hidden;aspect-ratio:4/3}
-.heroimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.6,.2,1)}
-.heroimg:hover img{transform:scale(1.04)}
-.meta{display:flex;gap:16px;align-items:center;margin-top:18px;font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-section{padding:72px 0}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:40px}
-h2{font-family:var(--disp),serif;font-weight:500;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.01em}
-.sec-head span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.rows{border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
-.row{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:baseline;padding:28px 8px;border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent);transition:background .25s,padding-left .25s}
-.row:hover{background:color-mix(in srgb,var(--accent) 6%,transparent);padding-left:18px}
-.row .num{font-size:13px;color:var(--accent);font-weight:600}
-.row h3{font-family:var(--disp),serif;font-weight:500;font-size:clamp(1.3rem,2.4vw,1.8rem)}
-.row p{color:var(--muted);font-size:15px;margin-top:6px}
-.row .go{font-size:20px;color:var(--accent)}
-.band{background:var(--ink);color:var(--bg);border-radius:24px;padding:64px 32px;text-align:left}
-@media(min-width:900px){.band{padding:88px 72px}}
-.band h2{max-width:16ch}.band p{color:color-mix(in srgb,var(--bg) 70%,transparent);margin:20px 0 36px;max-width:52ch;line-height:1.65}
-.band .cta{background:var(--accent);color:var(--bg)}
-footer{padding:48px 0 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-.reveal{opacity:0;transform:translateY(24px);animation:up .8s cubic-bezier(.2,.6,.2,1) forwards}
-.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}
-@keyframes up{to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
-</style></head>
-<body><div class="wrap">
-<nav><a class="brand" href="#">Momentum Fitness</a><div class="links"><a href="#services">Services</a><a href="#book">Book</a><a href="#book">Contact</a></div></nav>
-<header class="hero"><div>
-<p class="eyebrow reveal">Strength · Conditioning · Pune</p><h1 class="reveal d1">START<br>YOUR<br><span>MOMENTUM</span></h1>
-<p class="sub reveal d2">Hadapsar's newest training floor. Coached strength, conditioning and a community that shows up — first session on us.</p>
-<div class="reveal d3"><a class="cta" href="#book">Claim free trial <span class="arr">→</span></a><a class="ghost" href="#services">Explore</a></div>
-</div><div><div class="heroimg reveal d2"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1600&auto=format&fit=crop" alt="Momentum Fitness"></div>
-<div class="meta"><span>Now open · Hadapsar</span><span>·</span><span>Pune · Hadapsar</span></div></div></header>
-<section id="services"><div class="sec-head"><h2>Services</h2><span>What we do</span></div><div class="rows"><a class="row" href="#book"><span class="num">01</span><span><h3>Strength Training</h3><p>Barbell-first coached sessions</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">02</span><span><h3>Conditioning</h3><p>Engine building, measurable progress</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">03</span><span><h3>Personal Training</h3><p>1-on-1 programming & nutrition</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">04</span><span><h3>Memberships</h3><p>Monthly & annual plans</p></span><span class="go">→</span></a></div></section>
-<section id="book"><div class="band"><p class="eyebrow">Reservations</p><h2>Your next visit starts with one tap.</h2>
-<p>Message us to book, ask about availability, or plan something bigger. We reply during business hours.</p>
-<a class="cta" href="#book">Claim free trial <span class="arr">→</span></a></div></section>
-<footer><span>Momentum Fitness · Pune · Hadapsar</span><span>Demo concept — not the official website</span></footer>
-</div></body></html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Momentum Fitness Hadapsar, Pune — One Destination. Total Wellness.</title>
+<meta name="description" content="Momentum Fitness, Shewalwadi Hadapsar Pune: massive gym floor, Official HYROX training, swimming pool, Pilates, sauna, steam, ice plunge and 13+ facilities.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Barlow,sans-serif;background:#0b0b0c;color:#f4f1ea;line-height:1.6}
+:root{--o:#ff6a00;--o2:#ff8a2a;--panel:#161617;--line:#2a2a2c;--mut:#b8b3a8}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.top{background:var(--o);color:#140a02;font-weight:700;font-size:.86rem;letter-spacing:.04em;text-align:center;padding:.5rem 1rem;text-transform:uppercase}
+nav{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:.9rem 5vw}
+.logo{font-family:"Barlow Condensed";font-size:1.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}.logo span{color:var(--o)}
+.links{display:flex;gap:1.6rem;font-weight:600;font-size:.95rem;text-transform:uppercase;letter-spacing:.05em}.links a:hover{color:var(--o2)}
+.btn{display:inline-block;background:var(--o);color:#160a02;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:.95rem 1.7rem;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%);transition:.2s}.btn:hover{background:var(--o2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff;clip-path:none}.btn.ghost:hover{border-color:var(--o);color:var(--o2)}
+.hero{min-height:92vh;display:grid;grid-template-columns:1.15fr .85fr}
+.hero-copy{padding:7vh 5vw;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(700px 400px at 15% 20%,rgba(255,106,0,.22),transparent 60%)}
+.eyebrow{color:var(--o2);font-weight:800;letter-spacing:.28em;text-transform:uppercase;font-size:.82rem;margin-bottom:1rem}
+h1{font-family:"Barlow Condensed";font-size:clamp(3.4rem,8.5vw,7.2rem);line-height:.92;text-transform:uppercase;font-weight:800}
+h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--o)}
+.hero-copy p{color:var(--mut);font-size:1.15rem;max-width:34rem;margin:1.4rem 0 2rem}
+.cta-row{display:flex;gap:1rem;flex-wrap:wrap}.marathi{margin-top:1.6rem;color:#d8d2c6}.marathi b{color:var(--o2)}
+.hero-img{position:relative;min-height:420px}.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0b0c,transparent 35%),linear-gradient(0deg,rgba(0,0,0,.55),transparent 45%)}
+.badge{position:absolute;z-index:2;left:1.4rem;bottom:1.4rem;background:var(--o);color:#160a02;padding:1rem 1.2rem;font-family:"Barlow Condensed";text-transform:uppercase;font-weight:800;font-size:1.25rem;line-height:1.1;transform:rotate(-2deg)}
+.ticker{overflow:hidden;background:#fff;color:#111;border-block:4px solid var(--o);padding:.7rem 0;white-space:nowrap;font-family:"Barlow Condensed";font-weight:800;text-transform:uppercase;font-size:1.3rem}
+.ticker div{display:inline-block;animation:tick 26s linear infinite}.ticker i{color:var(--o);font-style:normal}
+@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:5.5rem 5vw}.wrap{max-width:1240px;margin:auto}
+h2{font-family:"Barlow Condensed";font-size:clamp(2.4rem,5vw,4rem);text-transform:uppercase;line-height:.95;margin-bottom:1rem}h2 span{color:var(--o)}
+.lead{color:var(--mut);max-width:44rem;font-size:1.08rem;margin-bottom:2.4rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.stat{background:var(--panel);padding:1.8rem}.stat b{font-family:"Barlow Condensed";font-size:2.8rem;color:var(--o);display:block;line-height:1}.stat small{color:var(--mut);text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);padding:1.6rem;transition:.25s}.card:hover{border-color:var(--o);transform:translateY(-4px)}
+.card .num{font-family:"Barlow Condensed";color:var(--o);font-weight:800}.card h3{font-family:"Barlow Condensed";font-size:1.65rem;text-transform:uppercase;margin:.4rem 0}.card p{color:var(--mut);font-size:.97rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}.split img{height:100%;min-height:380px;width:100%;object-fit:cover;clip-path:polygon(0 0,100% 0,100% 92%,92% 100%,0 100%)}
+.check{list-style:none;margin-top:1.2rem}.check li{padding:.55rem 0;border-bottom:1px dashed var(--line);color:#e7e1d5}.check li:before{content:"▸ ";color:var(--o);font-weight:800}
+.alt{background:#111;border-block:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;background:var(--panel)}th,td{padding:1rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}th{font-family:"Barlow Condensed";text-transform:uppercase;color:var(--o2);font-size:1.15rem}td{color:#ddd6ca}td:first-child{font-weight:700;color:#fff}
+.note{color:var(--mut);font-size:.92rem;margin-top:.9rem}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}.gallery img{height:260px;width:100%;object-fit:cover;transition:.3s}.gallery img:hover{transform:scale(1.03)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;counter-reset:s}
+.step{background:#fff;color:#151310;padding:1.7rem}.step:before{counter-increment:s;content:"0" counter(s);font-family:"Barlow Condensed";font-size:2.4rem;font-weight:800;color:var(--o);display:block}.step h3{text-transform:uppercase;font-family:"Barlow Condensed";font-size:1.5rem}.step p{color:#55504a}
+details{background:var(--panel);border:1px solid var(--line);padding:1.1rem 1.3rem;margin-bottom:.7rem}summary{font-weight:700;cursor:pointer}details p{color:var(--mut);margin-top:.6rem}
+.visit{background:var(--o);color:#1a0d02}.visit h2 span{color:#fff}.visit .lead{color:#4a2a10}.visit .btn{background:#111;color:#fff}
+footer{padding:2.5rem 5vw;border-top:1px solid var(--line);color:var(--mut);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.92rem}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.links{display:none}.hero,.split{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}section{padding:3.8rem 6vw}}
+</style></head><body>
+<div class="top">Now open in Hadapsar — opened 24 December 2026 · Walk in for a tour</div>
+<nav><a class="logo" href="#">Momentum<span>.</span></a><div class="links"><a href="#facilities">Facilities</a><a href="#zones">Training Zones</a><a href="#programs">Programs</a><a href="#recovery">Recovery</a><a href="#visit">Visit</a></div><a class="btn" href="https://wa.me/919232118855">WhatsApp Us</a></nav>
+<header class="hero"><div class="hero-copy"><div class="eyebrow">Shewalwadi · Hadapsar · Pune</div>
+<h1>One destination.<br><em>Total</em> wellness.</h1>
+<p>A massive gym floor, Official HYROX training, a swimming pool and recovery spaces — 13+ facilities under one roof in Hadapsar. Train hard, swim a lap, then unwind. Everything your routine needs, in one place.</p>
+<div class="cta-row"><a class="btn" href="https://wa.me/919232118855">Book a tour on WhatsApp</a><a class="btn ghost" href="#facilities">Explore 13+ facilities</a></div>
+<p class="marathi"><b>हडपसरकरांनो,</b> पहिला workout काय असणार — strength training, HYROX की pool मध्ये एक lap?</p></div>
+<div class="hero-img"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1400&auto=format&fit=crop" alt="Athlete training on a large gym floor"><div class="badge">Official HYROX<br>+ Swimming Pool</div></div></header>
+<div class="ticker"><div id="tick"></div></div>
+<section><div class="wrap reveal"><div class="eyebrow">Why Momentum</div><h2>Built bigger than <span>a gym</span></h2>
+<p class="lead">Most gyms give you machines. Momentum was built as a destination: strength floor, HYROX arena, pool, studio classes and a full recovery wing — so one membership covers training, conditioning, mobility and rest days.</p>
+<div class="stats"><div class="stat"><b>13+</b><small>Facilities in one place</small></div><div class="stat"><b>8,000</b><small>Sq ft main workout floor*</small></div><div class="stat"><b>3,000</b><small>Sq ft HYROX training area*</small></div><div class="stat"><b>4,000</b><small>Sq ft swimming pool area*</small></div></div>
+<p class="note">*Zone sizes from Momentum's pre-opening facility tour.</p></div></section>
+<section class="alt" id="facilities"><div class="wrap reveal"><div class="eyebrow">The full list</div><h2>13+ facilities. <span>Zero excuses.</span></h2>
+<p class="lead">Every facility Momentum announced at launch — from the Jerai Crown Series floor to the snooker table you will pretend is "active recovery".</p>
+<div class="grid" id="facGrid"></div></div></section>
+<section id="zones"><div class="wrap split reveal"><div><div class="eyebrow">Training zones</div><h2>Space to actually <span>train</span></h2>
+<p class="lead">No waiting for a rack while someone films a reel. The floor is zoned by training style, with an assessment room to set your starting point.</p>
+<ul class="check"><li><b>Main gym floor</b> — strength training on Jerai Crown Series equipment</li><li><b>Cardio zone</b> — dedicated 1,000 sq ft area*</li><li><b>HYROX area</b> — 3,000 sq ft functional training space*</li><li><b>Yoga &amp; Zumba studio</b> — 2,000 sq ft group-class studio*</li><li><b>Assessment room</b> — BMI checks, physiotherapy and nutrition goal-setting*</li><li><b>Parking</b> — 8,000 sq ft of dedicated parking*</li></ul></div>
+<img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1200&auto=format&fit=crop" alt="Athlete doing functional training with battle ropes"></div></section>
+<section class="alt" id="programs"><div class="wrap reveal"><div class="eyebrow">Programs</div><h2>Pick your <span>weapon</span></h2>
+<p class="lead">Strength, HYROX conditioning, Pilates, yoga, Zumba, swimming and personal training — mix them into a week that fits your goal. This sample week shows how members combine the facilities; confirm current class timings on WhatsApp.</p>
+<table><tr><th>Day focus</th><th>Session</th><th>Where</th></tr>
+<tr><td>Strength</td><td>Progressive lifting on Jerai Crown Series machines + free weights</td><td>Main gym floor</td></tr>
+<tr><td>HYROX conditioning</td><td>Sled, erg and running-station style functional work</td><td>HYROX training area</td></tr>
+<tr><td>Mobility</td><td>Pilates / yoga for core, posture and flexibility</td><td>Studio</td></tr>
+<tr><td>Cardio + swim</td><td>Cardio zone session finished with pool laps</td><td>Cardio zone + pool</td></tr>
+<tr><td>Group energy</td><td>Zumba with live-DJ atmosphere</td><td>Studio</td></tr>
+<tr><td>Recovery</td><td>Sauna, steam, ice plunge and massage</td><td>Recovery wing</td></tr>
+<tr><td>Coached day</td><td>Personal training + nutrition consultation check-in</td><td>Floor + assessment room</td></tr></table>
+<p class="note">Sample structure only — batch timings and class schedules are confirmed at the front desk / on WhatsApp: +91 92321 18855.</p></div></section>
+<section><div class="wrap split reveal"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop" alt="Dumbbell rack in a modern gym">
+<div><div class="eyebrow">Equipment</div><h2>Jerai Crown Series, <span>a Maharashtra first</span></h2>
+<p class="lead">Momentum launched with Jerai Crown Series machinery — promoted as the first installation of its kind in Maharashtra — alongside free weights and functional kit for HYROX-style training.</p>
+<ul class="check"><li>Plate-loaded and selectorised strength machines</li><li>Free-weight zone for compound lifts</li><li>Functional rigs, sleds and conditioning tools in the HYROX area</li><li>Personal trainers to build your split around the equipment</li></ul>
+<a class="btn" href="https://wa.me/919232118855" style="margin-top:1.4rem">Ask about membership</a></div></div></section>
+<section class="alt" id="recovery"><div class="wrap reveal"><div class="eyebrow">Train · Swim · Recover</div><h2>The recovery wing is <span>half the point</span></h2>
+<p class="lead">Hard training only works if you recover from it. Momentum put the pool, heat, cold and massage in the same building as the squat racks.</p>
+<div class="grid">
+<div class="card"><div class="num">01</div><h3>Swimming Pool</h3><p>Laps for low-impact cardio, or an easy cool-down after leg day. Changing rooms by the pool.</p></div>
+<div class="card"><div class="num">02</div><h3>Sauna &amp; Steam</h3><p>Heat therapy to loosen up, sweat it out and switch off after training.</p></div>
+<div class="card"><div class="num">03</div><h3>Ice Plunge</h3><p>Cold immersion for the brave — the recovery ritual HYROX athletes swear by.</p></div>
+<div class="card"><div class="num">04</div><h3>Spa &amp; Massage</h3><p>Full-body massage and spa treatments for rest days that actually restore you.</p></div>
+<div class="card"><div class="num">05</div><h3>Cafeteria</h3><p>Refuel without leaving the building — coffee and post-workout bites on site.</p></div>
+<div class="card"><div class="num">06</div><h3>Snooker &amp; Live DJ</h3><p>A snooker zone and live-DJ energy, because a gym you enjoy is a gym you return to.</p></div>
+</div></div></section>
+<section><div class="wrap reveal"><div class="eyebrow">Inside Momentum</div><h2>See the <span>floor</span></h2><p class="lead">A feel for the training, pool and studio spaces. Follow <a href="https://www.instagram.com/momentumfitness.pune" style="color:var(--o2);font-weight:700">@momentumfitness.pune</a> for real opening-week reels from the floor.</p>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=900&auto=format&fit=crop" alt="Strength workout">
+<img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?q=80&w=900&auto=format&fit=crop" alt="Swimmer doing laps">
+<img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=900&auto=format&fit=crop" alt="Yoga session">
+<img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?q=80&w=900&auto=format&fit=crop" alt="Kettlebell training">
+</div></div></section>
+<section class="alt"><div class="wrap reveal"><div class="eyebrow">Getting started</div><h2>From enquiry to <span>first workout</span></h2>
+<div class="steps">
+<div class="step"><h3>Message us</h3><p>WhatsApp or call +91 92321 18855, or DM @momentumfitness.pune for membership enquiries.</p></div>
+<div class="step"><h3>Take the tour</h3><p>Walk the gym floor, HYROX area, pool and recovery wing before you decide.</p></div>
+<div class="step"><h3>Get assessed</h3><p>Use the assessment room — BMI, physio and nutrition goals — to set your starting point.</p></div>
+<div class="step"><h3>Start training</h3><p>Pick your mix: strength, HYROX, classes, swimming and recovery, all in one membership.</p></div>
+</div></div></section>
+<section><div class="wrap reveal"><div class="eyebrow">Questions</div><h2>Before you <span>join</span></h2>
+<details><summary>Where exactly is Momentum Fitness?</summary><p>Near Shewalwadi Bhaji Market, Bellavista Road, Hadapsar, Pune 412307. Use the "Get Directions" link on the Instagram profile or message on WhatsApp for the pin.</p></details>
+<details><summary>What facilities are included?</summary><p>The launch line-up: gym &amp; strength training, Official HYROX training, swimming pool, Pilates, yoga, Zumba, personal training, sauna, steam, ice plunge, spa &amp; massage, nutrition consultation, cafeteria, snooker and live DJ.</p></details>
+<details><summary>How much is membership?</summary><p>Current plans and any opening offers are shared on enquiry — call or WhatsApp +91 92321 18855 for today's pricing.</p></details>
+<details><summary>I'm a beginner. Is HYROX for me?</summary><p>HYROX training is scalable conditioning work, and the assessment room + personal trainers help set a sensible starting load. You can also start with strength, classes and swimming and add HYROX later.</p></details>
+<details><summary>Can I visit before joining?</summary><p>Yes — walk in for a tour, or message on WhatsApp first so the team can show you around the floor, pool and recovery spaces.</p></details>
+</div></section>
+<section class="visit" id="visit"><div class="wrap reveal"><div class="eyebrow" style="color:#5a3005">Visit us</div><h2>Hadapsar, your next level <span>starts here.</span></h2>
+<p class="lead"><b>Momentum Fitness</b> · Near Shewalwadi Bhaji Market, Bellavista Road, Hadapsar, Pune 412307<br>Call / WhatsApp: <b>+91 92321 18855</b> · Instagram: @momentumfitness.pune</p>
+<div class="cta-row"><a class="btn" href="https://wa.me/919232118855">WhatsApp for membership</a><a class="btn ghost" style="color:#1a0d02;border-color:#1a0d02" href="https://maps.app.goo.gl/vWoZ9a7cGHTs2Hey8">Get directions</a></div>
+</div></section>
+<footer><span>Momentum Fitness · Hadapsar, Pune · One Destination. Total Wellness.</span><span>Demo concept — not the official website. Stock photos for illustration.</span></footer>
+<script>
+const fac=[["Gym & Strength Training","A massive floor of Jerai Crown Series machines and free weights."],["Official HYROX","A dedicated functional arena for HYROX-style race training."],["Swimming Pool","Laps, low-impact cardio and post-workout cool-downs."],["Pilates","Core strength, posture and controlled, pain-free movement."],["Yoga","Mobility, breathing and balance in the group studio."],["Zumba","High-energy dance cardio with live-DJ atmosphere."],["Personal Training","One-to-one coaching built around your goal and schedule."],["Sauna & Steam","Heat recovery after hard sessions."],["Ice Plunge","Cold immersion for serious recovery days."],["Spa & Massage","Full-body massage and spa treatments on site."],["Nutrition Consultation","Food plans aligned with your training goal."],["Cafeteria","Coffee and refuel options without leaving the building."],["Snooker & Live DJ","Social spaces that make the gym a destination, not a chore."]];
+document.getElementById('facGrid').innerHTML=fac.map((f,i)=>`<div class="card"><div class="num">${String(i+1).padStart(2,'0')}</div><h3>${f[0]}</h3><p>${f[1]}</p></div>`).join('');
+const words=fac.map(f=>f[0]).join(' <i>◆</i> ')+' <i>◆</i> ';
+document.getElementById('tick').innerHTML='<span>'+words+'</span><span>'+words+'</span>';
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>

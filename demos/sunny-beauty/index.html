@@ -1,62 +1,328 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sunny Beauty Salon — Charlotte, NC</title><meta name="description" content="Charlotte&#x27;s balayage specialists — lived-in colour, healthy hair, and a chair with your name on it.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,800;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>:root{--bg:#faf3ec;--ink:#2e2118;--accent:#c07a3a;--muted:#927c68;--disp:'Cormorant Garamond';--body:'Inter'} 
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunny Beauty Salon — Balayage & Colorimetry in Charlotte, NC</title>
+<meta name="description" content="Women's hair and colorimetry specialists in Charlotte, NC. Balayage, cobrizo, borgoña, morena iluminada, cuts, treatments, quinceañera and bridal styling. Book on GlossGenius.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#faf5ee;--ink:#2b1d16;--burg:#6e1e2b;--copper:#b5651d;--gold:#c19a3d;--blush:#efdfd2;--muted:#7d6a5c}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:var(--body),system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-nav .brand{font-family:var(--disp),serif;font-size:20px;letter-spacing:.02em;text-transform:none;font-weight:600}
-nav .links{display:none;gap:36px;color:var(--muted)}
-@media(min-width:760px){nav .links{display:flex}}
-.hero{display:grid;gap:40px;padding:48px 0 72px;align-items:end}
-@media(min-width:900px){.hero{grid-template-columns:42% 58%;padding:72px 0 96px}}
-.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:24px;display:flex;align-items:center;gap:12px}
-.eyebrow:before{content:"";width:36px;height:1px;background:var(--accent)}
-h1{font-family:var(--disp),serif;font-weight:500;font-size:clamp(3rem,7.5vw,6.2rem);line-height:.98;letter-spacing:-.02em;text-wrap:balance}
-h1 em{font-style:italic;font-weight:400;color:var(--accent)}
-h1 span{color:var(--accent)}
-.sub{margin:28px 0 36px;font-size:17px;line-height:1.65;color:var(--muted);max-width:46ch}
-.cta{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);padding:16px 30px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:.04em;transition:transform .25s,opacity .25s}
-.cta:hover{transform:translateY(-2px);opacity:.92}.cta .arr{transition:transform .25s}.cta:hover .arr{transform:translateX(4px)}
-.ghost{display:inline-block;margin-left:20px;font-size:14px;font-weight:600;border-bottom:1px solid var(--accent);padding-bottom:3px}
-.heroimg{border-radius:18px;overflow:hidden;aspect-ratio:4/3}
-.heroimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.6,.2,1)}
-.heroimg:hover img{transform:scale(1.04)}
-.meta{display:flex;gap:16px;align-items:center;margin-top:18px;font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-section{padding:72px 0}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:40px}
-h2{font-family:var(--disp),serif;font-weight:500;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.01em}
-.sec-head span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.rows{border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
-.row{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:baseline;padding:28px 8px;border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent);transition:background .25s,padding-left .25s}
-.row:hover{background:color-mix(in srgb,var(--accent) 6%,transparent);padding-left:18px}
-.row .num{font-size:13px;color:var(--accent);font-weight:600}
-.row h3{font-family:var(--disp),serif;font-weight:500;font-size:clamp(1.3rem,2.4vw,1.8rem)}
-.row p{color:var(--muted);font-size:15px;margin-top:6px}
-.row .go{font-size:20px;color:var(--accent)}
-.band{background:var(--ink);color:var(--bg);border-radius:24px;padding:64px 32px;text-align:left}
-@media(min-width:900px){.band{padding:88px 72px}}
-.band h2{max-width:16ch}.band p{color:color-mix(in srgb,var(--bg) 70%,transparent);margin:20px 0 36px;max-width:52ch;line-height:1.65}
-.band .cta{background:var(--accent);color:var(--bg)}
-footer{padding:48px 0 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-.reveal{opacity:0;transform:translateY(24px);animation:up .8s cubic-bezier(.2,.6,.2,1) forwards}
-.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}
-@keyframes up{to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
+body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--ink);line-height:1.65;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;line-height:1.05;font-weight:600}
+img{display:block;max-width:100%}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}section{padding:96px 0}
+.eyebrow{font-size:.76rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--copper)}
+.eyebrow::before{content:"";display:inline-block;width:38px;height:1px;background:var(--gold);vertical-align:middle;margin-right:14px}
+.btn{display:inline-block;padding:16px 36px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.84rem;text-decoration:none;transition:.25s;border:1px solid var(--burg)}
+.btn-burg{background:var(--burg);color:#fff}.btn-burg:hover{background:var(--ink);border-color:var(--ink)}
+.btn-line{background:transparent;color:var(--burg)}.btn-line:hover{background:var(--burg);color:#fff}
+.btn-ivory{background:var(--ivory);color:var(--burg);border-color:var(--ivory)}.btn-ivory:hover{background:transparent;color:#fff}
+nav{position:sticky;top:0;z-index:60;background:rgba(250,245,238,.94);backdrop-filter:blur(10px);border-bottom:1px solid #e7d9c8}
+.nav-in{max-width:1180px;margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{text-decoration:none;line-height:1}
+.logo .name{font-family:'Cormorant Garamond';font-size:1.85rem;font-weight:700}
+.logo .name em{color:var(--burg)}
+.logo small{display:block;font-size:.6rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.nav-links{display:flex;gap:30px;font-weight:600;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase}
+.nav-links a{text-decoration:none}.nav-links a:hover{color:var(--burg)}
+.nav-right{display:flex;align-items:center;gap:16px}
+.lang{display:flex;border:1px solid var(--burg)}
+.lang button{background:transparent;border:none;padding:8px 14px;font-family:'Jost';font-weight:700;letter-spacing:.1em;cursor:pointer;color:var(--burg)}
+.lang button.active{background:var(--burg);color:#fff}
+.book-btn{background:var(--burg);color:#fff;padding:12px 26px;text-decoration:none;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+@media(max-width:940px){.nav-links{display:none}}
+@media(max-width:560px){.book-btn{display:none}}
+/* hero */
+.hero{padding:0;display:grid;grid-template-columns:1fr 1fr;min-height:92vh}
+@media(max-width:920px){.hero{grid-template-columns:1fr}}
+.hero-copy{padding:96px 6vw 80px;display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(3.2rem,7vw,5.8rem);margin:22px 0}
+.hero h1 em{color:var(--burg)}
+.hero h1 .gold{color:var(--copper)}
+.hero p.lead{font-size:1.16rem;color:#4c3a2f;max-width:30rem}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.hero-meta{display:flex;gap:36px;flex-wrap:wrap;margin-top:52px;padding-top:28px;border-top:1px solid #e7d9c8}
+.hero-meta div b{font-family:'Cormorant Garamond';font-size:1.65rem;display:block;color:var(--burg)}
+.hero-meta span{font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.hero-img{position:relative;min-height:560px}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-img::after{content:"";position:absolute;inset:22px;border:1px solid rgba(250,245,238,.75);pointer-events:none}
+.hero-card{position:absolute;left:44px;bottom:44px;background:rgba(250,245,238,.96);padding:22px 26px;max-width:19rem;z-index:2}
+.hero-card .serif{font-size:1.5rem;color:var(--burg)}
+.hero-card p{font-size:.92rem;color:#4c3a2f;margin-top:6px}
+/* colour stories */
+.head{max-width:42rem;margin-bottom:50px}
+.head.center{margin-left:auto;margin-right:auto;text-align:center}
+.head.center .eyebrow::after{content:"";display:inline-block;width:38px;height:1px;background:var(--gold);vertical-align:middle;margin-left:14px}
+.head h2{font-size:clamp(2.5rem,5.4vw,4rem);margin:18px 0 14px}
+.head p{font-size:1.08rem;color:#4c3a2f}
+.colour-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+@media(max-width:1020px){.colour-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.colour-grid{grid-template-columns:1fr}}
+.colour{background:#fff;border:1px solid #e7d9c8;overflow:hidden;transition:.3s}
+.colour:hover{transform:translateY(-7px);box-shadow:0 26px 44px rgba(43,29,22,.13)}
+.colour img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.colour-body{padding:24px}
+.swatch{display:flex;gap:6px;margin-bottom:14px}
+.swatch i{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #e0cfba}
+.colour h3{font-size:1.75rem}
+.colour .es{font-style:italic;color:var(--copper);font-family:'Cormorant Garamond';font-size:1.1rem}
+.colour p{font-size:.96rem;color:#5b483c;margin-top:9px}
+/* menu */
+.menu-sec{background:var(--ink);color:#f3e9dc}
+.menu-sec .head p{color:#cbb9a6}
+.menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px 72px}
+@media(max-width:880px){.menu-cols{grid-template-columns:1fr}}
+.menu-group h3{font-size:1.9rem;color:var(--gold);margin:8px 0 20px;font-style:italic}
+.item{display:flex;align-items:baseline;gap:14px;padding:15px 0;border-bottom:1px solid rgba(243,233,220,.16)}
+.item .t{flex:1}
+.item .t b{font-weight:600;font-size:1.06rem;letter-spacing:.02em}
+.item .t small{display:block;color:#bda892;font-size:.88rem;margin-top:2px}
+.item .dots{flex:1;border-bottom:1px dotted rgba(243,233,220,.4);transform:translateY(-4px);min-width:24px}
+.item .p{text-align:right;white-space:nowrap}
+.item .p b{font-family:'Cormorant Garamond';font-size:1.45rem;color:#fff}
+.item .p small{display:block;color:#bda892;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.menu-note{margin-top:44px;display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;align-items:center;background:rgba(243,233,220,.07);border:1px solid rgba(243,233,220,.2);padding:28px 32px}
+.menu-note p{max-width:38rem;color:#e4d5c2}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:920px){.gal{grid-template-columns:1fr 1fr}}
+.gal figure{overflow:hidden;position:relative}
+.gal img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;transition:.55s}
+.gal figure:hover img{transform:scale(1.06)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(43,29,22,.78));color:#fff}
+.gal figcaption .serif{font-size:1.35rem;font-style:italic}
+.gal figcaption small{display:block;letter-spacing:.2em;text-transform:uppercase;font-size:.68rem;font-weight:700;color:#ecd9bd}
+/* people */
+.people{background:var(--blush);border-top:1px solid #e7d9c8;border-bottom:1px solid #e7d9c8}
+.people-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:880px){.people-grid{grid-template-columns:1fr}}
+.person{background:var(--ivory);display:grid;grid-template-columns:.85fr 1.15fr;overflow:hidden;border:1px solid #e0cfba}
+@media(max-width:560px){.person{grid-template-columns:1fr}}
+.person img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.person-body{padding:34px}
+.person h3{font-size:2.1rem}
+.person .role{font-size:.74rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--copper);margin:8px 0 16px}
+.person p{color:#4c3a2f;margin-bottom:14px}
+.person .quote{font-family:'Cormorant Garamond';font-style:italic;font-size:1.25rem;color:var(--burg)}
+/* quince */
+.quince{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+@media(max-width:920px){.quince{grid-template-columns:1fr}}
+.quince img{width:100%;aspect-ratio:4/5;object-fit:cover;border:1px solid #e0cfba}
+.quince h2{font-size:clamp(2.5rem,5.4vw,4rem);margin:18px 0 16px}
+.quince p{font-size:1.08rem;color:#4c3a2f;margin-bottom:16px}
+.quince ul{list-style:none;margin:22px 0 32px}
+.quince li{padding:13px 0;border-bottom:1px solid #e7d9c8;font-weight:600;display:flex;gap:14px}
+.quince li::before{content:"✦";color:var(--gold)}
+/* why + visit */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+@media(max-width:920px){.split{grid-template-columns:1fr}}
+.why-item{display:flex;gap:22px;padding:26px 0;border-bottom:1px solid #e7d9c8}
+.why-item .n{font-family:'Cormorant Garamond';font-style:italic;font-size:2rem;color:var(--copper);line-height:1}
+.why-item h3{font-size:1.55rem;margin-bottom:6px}
+.why-item p{color:#5b483c}
+.visit{background:var(--burg);color:#f7e9e4;padding:44px;align-self:start}
+.visit h3{font-size:2.2rem;margin-bottom:20px}
+.visit .row{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid rgba(247,233,228,.25);font-weight:500}
+.visit .row span:first-child{letter-spacing:.18em;text-transform:uppercase;font-size:.76rem;font-weight:700;color:#eec9c2;padding-top:4px}
+.visit .btn{margin-top:28px;width:100%;text-align:center}
+details{border-bottom:1px solid #dcc7ae;padding:20px 2px}
+summary{font-family:'Cormorant Garamond';font-size:1.4rem;font-weight:600;cursor:pointer;list-style:none}
+summary::after{content:"+";float:right;color:var(--copper)}
+details p{margin-top:10px;color:#5b483c}
+.cta{background:linear-gradient(rgba(43,29,22,.72),rgba(43,29,22,.72)),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80') center/cover;color:#fff;text-align:center}
+.cta h2{font-size:clamp(2.8rem,6.5vw,5rem)}
+.cta h2 em{color:#f0c9a8}
+.cta p{font-size:1.12rem;max-width:36rem;margin:20px auto 34px;color:#f3e9dc}
+footer{background:var(--ink);color:#b3a08e;padding:58px 0 34px}
+.foot-grid{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap;margin-bottom:36px}
+footer a{color:#f3e9dc;text-decoration:none;font-weight:500}
+footer .col{display:flex;flex-direction:column;gap:10px}
+.demo-note{border-top:1px solid #453227;padding-top:22px;font-size:.88rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(26px);transition:.75s ease}.reveal.in{opacity:1;transform:none}
 </style></head>
-<body><div class="wrap">
-<nav><a class="brand" href="#">Sunny Beauty Salon</a><div class="links"><a href="#services">Services</a><a href="#book">Book</a><a href="#book">Contact</a></div></nav>
-<header class="hero"><div>
-<p class="eyebrow reveal">Balayage & Colour · Charlotte</p><h1 class="reveal d1">Colour that<br><em>lives in light.</em></h1>
-<p class="sub reveal d2">Charlotte's balayage specialists — lived-in colour, healthy hair, and a chair with your name on it.</p>
-<div class="reveal d3"><a class="cta" href="#book">Book your chair <span class="arr">→</span></a><a class="ghost" href="#services">Explore</a></div>
-</div><div><div class="heroimg reveal d2"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=1600&auto=format&fit=crop" alt="Sunny Beauty Salon"></div>
-<div class="meta"><span>Charlotte, NC</span><span>·</span><span>Charlotte, NC</span></div></div></header>
-<section id="services"><div class="sec-head"><h2>Services</h2><span>What we do</span></div><div class="rows"><a class="row" href="#book"><span class="num">01</span><span><h3>Balayage</h3><p>Hand-painted, lived-in dimension</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">02</span><span><h3>Blonding</h3><p>Highlights & platinum care</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">03</span><span><h3>Cut & Style</h3><p>Shape, movement, finish</p></span><span class="go">→</span></a><a class="row" href="#book"><span class="num">04</span><span><h3>Treatments</h3><p>Bond repair & gloss</p></span><span class="go">→</span></a></div></section>
-<section id="book"><div class="band"><p class="eyebrow">Reservations</p><h2>Your next visit starts with one tap.</h2>
-<p>Message us to book, ask about availability, or plan something bigger. We reply during business hours.</p>
-<a class="cta" href="#book">Book your chair <span class="arr">→</span></a></div></section>
-<footer><span>Sunny Beauty Salon · Charlotte, NC</span><span>Demo concept — not the official website</span></footer>
-</div></body></html>
+<body>
+<nav><div class="nav-in">
+<a class="logo" href="#top"><span class="name">Sunny <em>Beauty</em> Salon</span><small>Charlotte · North Carolina</small></a>
+<div class="nav-links">
+<a href="#colour" data-en="Colour" data-es="Color">Colour</a>
+<a href="#menu" data-en="Services" data-es="Servicios">Services</a>
+<a href="#gallery" data-en="Gallery" data-es="Galería">Gallery</a>
+<a href="#quince" data-en="Quinceañera" data-es="Quinceañera">Quinceañera</a>
+<a href="#visit" data-en="Visit" data-es="Visítanos">Visit</a>
+</div>
+<div class="nav-right">
+<div class="lang" role="group" aria-label="Language"><button id="langEn" class="active">EN</button><button id="langEs">ES</button></div>
+<a class="book-btn" href="https://sunnybeautysalon.glossgenius.com/" target="_blank" rel="noopener" data-en="Book Now" data-es="Reservar">Book Now</a>
+</div></div></nav>
+
+<header class="hero" id="top">
+<div class="hero-copy">
+<span class="eyebrow" data-en="Women's hair · Colorimetry specialists" data-es="Cabello de mujer · Especialistas en colorimetría">Women's hair · Colorimetry specialists</span>
+<h1><span data-en="Colour that" data-es="Un color que">Colour that</span> <em data-en="speaks" data-es="habla">speaks</em> <span class="gold" data-en="for itself." data-es="por sí solo.">for itself.</span></h1>
+<p class="lead" data-en="Sunny Beauty Salon transforms your beauty with passion — hand-painted balayage, luminous copper, deep burgundy and healthy, shining hair, in Charlotte, NC." data-es="Sunny Beauty Salon transforma tu belleza con pasión — balayage pintado a mano, cobrizo luminoso, borgoña profundo y un cabello sano y brillante, en Charlotte, NC.">Sunny Beauty Salon transforms your beauty with passion — hand-painted balayage, luminous copper, deep burgundy and healthy, shining hair, in Charlotte, NC.</p>
+<div class="hero-ctas">
+<a class="btn btn-burg" href="https://sunnybeautysalon.glossgenius.com/" target="_blank" rel="noopener" data-en="Book Your Appointment" data-es="Agenda tu cita">Book Your Appointment</a>
+<a class="btn btn-line" href="#menu" data-en="See Services & Prices" data-es="Ver servicios y precios">See Services &amp; Prices</a>
+</div>
+<div class="hero-meta">
+<div><b>12.9k</b><span data-en="Followers" data-es="Seguidoras">Followers</span></div>
+<div><b>Mon–Sat</b><span>10 AM – 7 PM</span></div>
+<div><b>S. Tryon St</b><span>Charlotte, NC 28273</span></div>
+</div></div>
+<div class="hero-img">
+<img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1100&q=80" alt="Hair styling at Sunny Beauty Salon">
+<div class="hero-card"><span class="serif" data-en="Balayage, done in detail" data-es="Balayage, en cada detalle">Balayage, done in detail</span>
+<p data-en="The magic of a well-worked balayage is in every detail — seamless, sun-kissed, made to grow out beautifully." data-es="La magia de un balayage bien trabajado está en cada detalle — luminoso, natural y hecho para crecer hermoso.">The magic of a well-worked balayage is in every detail — seamless, sun-kissed, made to grow out beautifully.</p></div>
+</div>
+</header>
+
+<section id="colour"><div class="wrap">
+<div class="head center reveal"><span class="eyebrow" data-en="Signature colour" data-es="Color de autor">Signature colour</span>
+<h2 data-en="Which of these tones would you wear?" data-es="¿Cuál de estos tonos te harías?">Which of these tones would you wear?</h2>
+<p data-en="The shades Sunny's clients ask for by name — painted with colorimetry, finished with shine." data-es="Los tonos que las clientas de Sunny piden por nombre — pintados con colorimetría y terminados con brillo.">The shades Sunny's clients ask for by name — painted with colorimetry, finished with shine.</p></div>
+<div class="colour-grid">
+<article class="colour reveal"><img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?auto=format&fit=crop&w=700&q=80" alt="Balayage hair"><div class="colour-body">
+<div class="swatch"><i style="background:#4a2f22"></i><i style="background:#8a5a35"></i><i style="background:#c99a5e"></i><i style="background:#ecd3a8"></i></div>
+<h3>Balayage</h3><span class="es">ilumina, transforma y enamora</span>
+<p data-en="Freehand, hand-painted highlights for a natural, sun-kissed look with seamless transitions — depth, dimension and movement that grows out softly." data-es="Mechas pintadas a mano para un look natural y luminoso, con transiciones suaves — profundidad, dimensión y movimiento.">Freehand, hand-painted highlights for a natural, sun-kissed look with seamless transitions — depth, dimension and movement that grows out softly.</p></div></article>
+<article class="colour reveal"><img src="https://images.unsplash.com/photo-1523263685509-57c1d050d19b?auto=format&fit=crop&w=700&q=80" alt="Copper hair colour"><div class="colour-body">
+<div class="swatch"><i style="background:#5c2e18"></i><i style="background:#9c4a1e"></i><i style="background:#c96f32"></i><i style="background:#eda96a"></i></div>
+<h3>Cobrizo</h3><span class="es">copper that makes you fall in love</span>
+<p data-en="A warm, luminous copper full of elegance — the tone that turns heads. Book and find your ideal cobrizo." data-es="Un cobrizo cálido, luminoso y lleno de elegancia para un cabello que se roba las miradas.">A warm, luminous copper full of elegance — the tone that turns heads. Book and find your ideal cobrizo.</p></div></article>
+<article class="colour reveal"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=700&q=80" alt="Burgundy hair colour"><div class="colour-body">
+<div class="swatch"><i style="background:#2e0d14"></i><i style="background:#571624"></i><i style="background:#7d2233"></i><i style="background:#a83a4a"></i></div>
+<h3>Borgoña</h3><span class="es">deep burgundy, vibrant reflections</span>
+<p data-en="An intense, elegant burgundy that changes with the light — sophistication and shine without losing naturalness. Would you dare to wear it?" data-es="Un borgoña intenso y elegante que cambia con la luz — sofisticación y brillo sin perder naturalidad. ¿Te atreverías?">An intense, elegant burgundy that changes with the light — sophistication and shine without losing naturalness. Would you dare to wear it?</p></div></article>
+<article class="colour reveal"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=700&q=80" alt="Morena iluminada hair"><div class="colour-body">
+<div class="swatch"><i style="background:#2b1a12"></i><i style="background:#54341f"></i><i style="background:#96683c"></i><i style="background:#d9b078"></i></div>
+<h3>Morena Iluminada</h3><span class="es">babylights &amp; soft illumination</span>
+<p data-en="Brunette, illuminated — delicate babylights and face-framing light that keeps your depth and adds glow exactly where it flatters." data-es="Morena iluminada — babylights delicadas y luz alrededor del rostro que mantiene tu profundidad y añade brillo.">Brunette, illuminated — delicate babylights and face-framing light that keeps your depth and adds glow exactly where it flatters.</p></div></article>
+</div></div></section>
+
+<section class="menu-sec" id="menu"><div class="wrap">
+<div class="head reveal"><span class="eyebrow" data-en="Services & prices" data-es="Servicios y precios">Services &amp; prices</span>
+<h2 data-en="The salon menu" data-es="El menú del salón">The salon menu</h2>
+<p data-en="Real services, prices and durations from Sunny Beauty Salon's booking page. Healthy hair first — every chemical service begins with a consultation." data-es="Servicios, precios y duraciones reales de la página de reservas de Sunny Beauty Salon. Cabello sano primero — todo servicio químico comienza con consulta.">Real services, prices and durations from Sunny Beauty Salon's booking page. Healthy hair first — every chemical service begins with a consultation.</p></div>
+<div class="menu-cols">
+<div class="menu-group reveal"><h3 data-en="Colour & Balayage" data-es="Color y balayage">Colour &amp; Balayage</h3>
+<div class="item"><div class="t"><b>Balayage</b><small data-en="Freehand colour, seamless sun-kissed finish" data-es="Color a mano alzada, acabado luminoso">Freehand colour, seamless sun-kissed finish</small></div><span class="dots"></span><div class="p"><b>$380</b><small>255 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Hand-Painted Highlights" data-es="Mechas pintadas a mano">Hand-Painted Highlights</b><small data-en="Customised, low-maintenance dimension" data-es="Dimensión personalizada, bajo mantenimiento">Customised, low-maintenance dimension</small></div><span class="dots"></span><div class="p"><b>$350</b><small>120 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Full Highlights" data-es="Mechas completas">Full Highlights</b><small data-en="Bright, dimensional colour throughout" data-es="Color brillante y dimensional">Bright, dimensional colour throughout</small></div><span class="dots"></span><div class="p"><b>$250</b><small>125 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Full Colour" data-es="Color completo">Full Colour</b><small data-en="Rich, even tone, full transformation" data-es="Tono rico y uniforme, transformación total">Rich, even tone, full transformation</small></div><span class="dots"></span><div class="p"><b>$180</b><small>60 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Root & Gray Coverage" data-es="Raíz y canas">Root &amp; Gray Coverage</b><small data-en="Regrowth refresh between appointments" data-es="Refresca el crecimiento entre citas">Regrowth refresh between appointments</small></div><span class="dots"></span><div class="p"><b>$130</b><small>60 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Toner Refresh + Blow-Dry" data-es="Matiz + secado">Toner Refresh + Blow-Dry</b><small data-en="Refreshes colour, adds shine" data-es="Refresca el color y añade brillo">Refreshes colour, adds shine</small></div><span class="dots"></span><div class="p"><b>$120</b><small>45 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Colour Gloss" data-es="Brillo de color">Colour Gloss</b><small data-en="Vibrancy, moisture and reflective shine" data-es="Vibración, hidratación y brillo">Vibrancy, moisture and reflective shine</small></div><span class="dots"></span><div class="p"><b>$70</b><small>45 min</small></div></div>
+</div>
+<div class="menu-group reveal"><h3 data-en="Cut, Style & Care" data-es="Corte, estilo y cuidado">Cut, Style &amp; Care</h3>
+<div class="item"><div class="t"><b data-en="Haircut" data-es="Corte">Haircut</b><small data-en="Tailored cut with consultation & detailing" data-es="Corte a tu medida con consulta">Tailored cut with consultation &amp; detailing</small></div><span class="dots"></span><div class="p"><b>$45</b><small>25 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Blow Dry" data-es="Secado / blowout">Blow Dry</b><small data-en="Smooth, shiny, full of volume" data-es="Suave, brillante y con volumen">Smooth, shiny, full of volume</small></div><span class="dots"></span><div class="p"><b>$65</b><small>45 min</small></div></div>
+<div class="item"><div class="t"><b>Keratin</b><small data-en="Smooths, strengthens, cuts styling time" data-es="Alisa, fortalece y reduce el peinado">Smooths, strengthens, cuts styling time</small></div><span class="dots"></span><div class="p"><b>$350</b><small>180 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Formaldehyde-Free Keratin" data-es="Keratina sin formaldehído">Formaldehyde-Free Keratin</b><small data-en="Smoothing without harsh chemicals" data-es="Alisado sin químicos agresivos">Smoothing without harsh chemicals</small></div><span class="dots"></span><div class="p"><b>$380</b><small>195 min</small></div></div>
+<div class="item"><div class="t"><b>Hair Botox</b><small data-en="Deep conditioning, repair and shine" data-es="Acondicionamiento profundo y reparación">Deep conditioning, repair and shine</small></div><span class="dots"></span><div class="p"><b>$320</b><small>185 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Hydration Treatment" data-es="Tratamiento de hidratación">Hydration Treatment</b><small data-en="Moisture for dry or damaged hair" data-es="Hidratación para cabello seco o dañado">Moisture for dry or damaged hair</small></div><span class="dots"></span><div class="p"><b>$110</b><small>45 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Deep Hydration" data-es="Hidratación profunda">Deep Hydration</b><small data-en="Restores moisture, shine and softness" data-es="Restaura hidratación, brillo y suavidad">Restores moisture, shine and softness</small></div><span class="dots"></span><div class="p"><b>$180</b><small>75 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Brow Lift & Shape" data-es="Lifting de cejas">Brow Lift &amp; Shape</b><small data-en="Fuller, defined brows up to 6 weeks" data-es="Cejas definidas hasta 6 semanas">Fuller, defined brows up to 6 weeks</small></div><span class="dots"></span><div class="p"><b>$75</b><small>45 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Extensions Consultation" data-es="Consulta de extensiones">Extensions Consultation</b><small data-en="Length, volume & hair needed, assessed first" data-es="Largo, volumen y cabello necesario">Length, volume &amp; hair needed, assessed first</small></div><span class="dots"></span><div class="p"><b>$50</b><small>30 min</small></div></div>
+<div class="item"><div class="t"><b data-en="Chemical Service Consultation" data-es="Consulta para servicio químico">Chemical Service Consultation</b><small data-en="Hair condition, history & desired result" data-es="Condición, historial y resultado deseado">Hair condition, history &amp; desired result</small></div><span class="dots"></span><div class="p"><b>$35</b><small>25 min</small></div></div>
+</div></div>
+<div class="menu-note reveal">
+<p data-en="Also at Sunny: Dominican blowout with roller set, stem cell treatment, vitamin cocktails and permanent straightening. Prices above are from the salon's booking page — confirm your service when you book." data-es="También en Sunny: blowout dominicano con rolos, tratamiento de células madre, cócteles de vitaminas y alisado permanente. Precios de la página de reservas — confirma tu servicio al reservar.">Also at Sunny: Dominican blowout with roller set, stem cell treatment, vitamin cocktails and permanent straightening. Prices above are from the salon's booking page — confirm your service when you book.</p>
+<a class="btn btn-ivory" href="https://sunnybeautysalon.glossgenius.com/" target="_blank" rel="noopener" data-en="Book on GlossGenius" data-es="Reservar en GlossGenius">Book on GlossGenius</a>
+</div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<div class="head reveal"><span class="eyebrow" data-en="Real work" data-es="Trabajos reales">Real work</span>
+<h2 data-en="Different hair, one commitment" data-es="Cabellos diferentes, un mismo compromiso">Different hair, one commitment</h2>
+<p data-en="Every head of hair is unique, and every result reflects dedication, technique and love for the craft. Follow <a href='https://www.instagram.com/sunnybeautysclt' target='_blank' rel='noopener'><b>@sunnybeautysclt</b></a> for daily transformations." data-es="Cada cabello es único y cada resultado refleja dedicación, técnica y amor por lo que hacemos. Sigue a @sunnybeautysclt para transformaciones diarias.">Every head of hair is unique, and every result reflects dedication, technique and love for the craft. Follow <a href="https://www.instagram.com/sunnybeautysclt" target="_blank" rel="noopener"><b>@sunnybeautysclt</b></a> for daily transformations.</p></div>
+<div class="gal">
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=80" alt="Balayage finish"><figcaption><span class="serif">Balayage</span><small>Sun-kissed · Seamless</small></figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=700&q=80" alt="Salon styling"><figcaption><span class="serif">Cobrizo</span><small>Warm · Luminous</small></figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=700&q=80" alt="Hair treatment"><figcaption><span class="serif">Borgoña</span><small>Deep · Elegant</small></figcaption></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=700&q=80" alt="Makeup and hair"><figcaption><span class="serif">Quinceañera</span><small>Hair · Makeup</small></figcaption></figure>
+</div></div></section>
+
+<section class="people"><div class="wrap">
+<div class="head reveal"><span class="eyebrow" data-en="The hands behind it" data-es="Las manos detrás">The hands behind it</span>
+<h2 data-en="Meet Sunny & Ileana" data-es="Conoce a Sunny e Ileana">Meet Sunny &amp; Ileana</h2></div>
+<div class="people-grid">
+<article class="person reveal"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=700&q=80" alt="Sunny at work in the salon">
+<div class="person-body"><h3>Sunny</h3><p class="role" data-en="Founder · Colorimetry & Women's Hair" data-es="Fundadora · Colorimetría y cabello de mujer">Founder · Colorimetry &amp; Women's Hair</p>
+<p data-en="Sunny built the salon around one idea: healthy, beautiful hair that feels as good as it looks. Her clients — her hermosas clientas — trust her hands for balayage, colour and the shine that follows." data-es="Sunny creó el salón con una idea: un cabello sano y hermoso que se siente tan bien como se ve. Sus hermosas clientas confían en sus manos para el balayage, el color y el brillo.">Sunny built the salon around one idea: healthy, beautiful hair that feels as good as it looks. Her clients — her <i>hermosas clientas</i> — trust her hands for balayage, colour and the shine that follows.</p>
+<p class="quote" data-en="“Each visit, each smile, each conversation makes this a place full of love and dedication.”" data-es="“Cada visita, cada sonrisa y cada conversación hacen de este un lugar lleno de amor y dedicación.”">“Each visit, each smile, each conversation makes this a place full of love and dedication.”</p></div></article>
+<article class="person reveal"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80" alt="Bridal makeup artistry">
+<div class="person-body"><h3>Ileana Glam</h3><p class="role" data-en="Makeup · Brides & Quinceañeras" data-es="Maquillaje · Novias y quinceañeras">Makeup · Brides &amp; Quinceañeras</p>
+<p data-en="Sunny Beauty Salon counts on the talent and experience of Ileana Glam, specialist in makeup for brides and quinceañeras — so hair and makeup for your big day happen under one roof." data-es="Sunny Beauty Salon cuenta con el talento y la experiencia de Ileana Glam, especialista en maquillaje para novias y quinceañeras — cabello y maquillaje bajo un mismo techo.">Sunny Beauty Salon counts on the talent and experience of Ileana Glam, specialist in makeup for brides and quinceañeras — so hair and makeup for your big day happen under one roof.</p>
+<p class="quote" data-en="“Shine radiant on your special day.”" data-es="“Luce radiante en tu día especial.”">“Shine radiant on your special day.”</p></div></article>
+</div></div></section>
+
+<section id="quince"><div class="wrap quince">
+<img class="reveal" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Quinceañera and bridal styling">
+<div class="reveal"><span class="eyebrow" data-en="Quinceañera & bridal" data-es="Quinceañera y novias">Quinceañera &amp; bridal</span>
+<h2 data-en="Every detail, thought through — so you feel like a princess." data-es="Cada detalle pensado para hacerte sentir como una princesa.">Every detail, thought through — so you feel like a princess.</h2>
+<p data-en="For quinceañeras and brides, Sunny Beauty Salon creates the full look: hairstyling by Sunny, makeup by Ileana Glam, and colour prepared in advance so the day itself is calm." data-es="Para quinceañeras y novias, Sunny Beauty Salon crea el look completo: peinado con Sunny, maquillaje con Ileana Glam y el color preparado con anticipación.">For quinceañeras and brides, Sunny Beauty Salon creates the full look: hairstyling by Sunny, makeup by Ileana Glam, and colour prepared in advance so the day itself is calm.</p>
+<ul>
+<li data-en="Quinceañera hairstyling & makeup" data-es="Peinado y maquillaje de quinceañera">Quinceañera hairstyling &amp; makeup</li>
+<li data-en="Bridal hair & makeup with Ileana Glam" data-es="Cabello y maquillaje de novia con Ileana Glam">Bridal hair &amp; makeup with Ileana Glam</li>
+<li data-en="Colour & treatment plan before the big day" data-es="Plan de color y tratamiento antes del gran día">Colour &amp; treatment plan before the big day</li>
+<li data-en="Book early — weekend dates go first" data-es="Reserva con tiempo — los fines de semana se llenan">Book early — weekend dates go first</li>
+</ul>
+<a class="btn btn-burg" href="https://sunnybeautysalon.glossgenius.com/" target="_blank" rel="noopener" data-en="Reserve Your Date" data-es="Reserva tu fecha">Reserve Your Date</a>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap split">
+<div class="reveal"><span class="eyebrow" data-en="Why Sunny" data-es="Por qué Sunny">Why Sunny</span>
+<div class="why-item"><span class="n">01</span><div><h3 data-en="Colorimetry, not guesswork" data-es="Colorimetría, no adivinanzas">Colorimetry, not guesswork</h3><p data-en="Specialists in the art of women's hair and colour theory — your tone is formulated for your skin, your history and your light." data-es="Especialistas en el arte del cabello y la teoría del color — tu tono se formula para tu piel, tu historial y tu luz.">Specialists in the art of women's hair and colour theory — your tone is formulated for your skin, your history and your light.</p></div></div>
+<div class="why-item"><span class="n">02</span><div><h3 data-en="Healthy hair first" data-es="Cabello sano primero">Healthy hair first</h3><p data-en="A consultation is required before any chemical service, and treatments — hydration, botox, keratin — are part of the colour plan, not an afterthought." data-es="Se requiere consulta antes de cualquier servicio químico, y los tratamientos forman parte del plan de color.">A consultation is required before any chemical service, and treatments — hydration, botox, keratin — are part of the colour plan, not an afterthought.</p></div></div>
+<div class="why-item"><span class="n">03</span><div><h3 data-en="En español, con cariño" data-es="In Spanish, with love">En español, con cariño</h3><p data-en="A Spanish-first salon in Charlotte — book, consult and relax in your language, from first message to final shine." data-es="Un salón en español en Charlotte — reserva, consulta y relájate en tu idioma, del primer mensaje al brillo final.">A Spanish-first salon in Charlotte — book, consult and relax in your language, from first message to final shine.</p></div></div>
+<div id="faq" style="margin-top:36px">
+<details><summary data-en="How do I book?" data-es="¿Cómo reservo?">How do I book?</summary><p data-en="Book online through GlossGenius, call (718) 877-0072, or DM @sunnybeautysclt on Instagram." data-es="Reserva en línea por GlossGenius, llama al (718) 877-0072 o escribe a @sunnybeautysclt en Instagram.">Book online through GlossGenius, call (718) 877-0072, or DM @sunnybeautysclt on Instagram.</p></details>
+<details><summary data-en="Do I need a consultation before colour?" data-es="¿Necesito consulta antes del color?">Do I need a consultation before colour?</summary><p data-en="Yes — before any chemical service, a $35 consultation evaluates your hair's condition, history and desired result, to protect its integrity." data-es="Sí — antes de cualquier servicio químico, una consulta de $35 evalúa la condición, el historial y el resultado deseado.">Yes — before any chemical service, a $35 consultation evaluates your hair's condition, history and desired result, to protect its integrity.</p></details>
+<details><summary data-en="How long does balayage take?" data-es="¿Cuánto dura el balayage?">How long does balayage take?</summary><p data-en="Plan on about 4 hours (255 minutes on the booking page) — great balayage is in the details, and it isn't rushed." data-es="Planifica unas 4 horas (255 minutos en la página de reservas) — el buen balayage está en los detalles.">Plan on about 4 hours (255 minutes on the booking page) — great balayage is in the details, and it isn't rushed.</p></details>
+<details><summary data-en="Where are you located?" data-es="¿Dónde están ubicados?">Where are you located?</summary><p>10720 S Tryon St, Unit K, Charlotte, NC 28273. <span data-en="Open Monday to Saturday, 10 AM to 7 PM; closed Sunday." data-es="Abierto de lunes a sábado, 10 AM a 7 PM; domingo cerrado.">Open Monday to Saturday, 10 AM to 7 PM; closed Sunday.</span></p></details>
+</div></div>
+<aside class="visit reveal" id="visit"><h3 data-en="Visit the salon" data-es="Visita el salón">Visit the salon</h3>
+<div class="row"><span data-en="Address" data-es="Dirección">Address</span><span style="text-align:right">10720 S Tryon St, Unit K<br>Charlotte, NC 28273</span></div>
+<div class="row"><span data-en="Hours" data-es="Horario">Hours</span><span style="text-align:right">Mon–Sat · 10:00 AM – 7:00 PM<br><span data-en="Sunday · Closed" data-es="Domingo · Cerrado">Sunday · Closed</span></span></div>
+<div class="row"><span data-en="Phone" data-es="Teléfono">Phone</span><a href="tel:+17188770072">(718) 877-0072</a></div>
+<div class="row"><span>Email</span><a href="mailto:sunnybeautysnc@gmail.com">sunnybeautysnc@gmail.com</a></div>
+<div class="row"><span>Instagram</span><a href="https://www.instagram.com/sunnybeautysclt" target="_blank" rel="noopener">@sunnybeautysclt</a></div>
+<a class="btn btn-ivory" href="https://sunnybeautysalon.glossgenius.com/" target="_blank" rel="noopener" data-en="Book Your Appointment" data-es="Agenda tu cita">Book Your Appointment</a>
+</aside>
+</div></section>
+
+<section class="cta"><div class="wrap reveal">
+<span class="eyebrow" style="color:#f0c9a8" data-en="Charlotte, NC" data-es="Charlotte, NC">Charlotte, NC</span>
+<h2><span data-en="Let Sunny transform" data-es="Deja que Sunny transforme">Let Sunny transform</span> <em data-en="your hair." data-es="tu cabello.">your hair.</em></h2>
+<p data-en="Balayage, cobrizo, borgoña or a shine treatment — book today and give your hair the love it deserves." data-es="Balayage, cobrizo, borgoña o un tratamiento de brillo — agenda hoy y dale a tu cabello el amor que merece.">Balayage, cobrizo, borgoña or a shine treatment — book today and give your hair the love it deserves.</p>
+<div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+<a class="btn btn-ivory" href="https://sunnybeautysalon.glossgenius.com/" target="_blank" rel="noopener" data-en="Book on GlossGenius" data-es="Reservar en GlossGenius">Book on GlossGenius</a>
+<a class="btn btn-line" style="color:#fff;border-color:#fff" href="tel:+17188770072" data-en="Call (718) 877-0072" data-es="Llama (718) 877-0072">Call (718) 877-0072</a></div>
+</div></section>
+
+<footer><div class="wrap">
+<div class="foot-grid">
+<div class="col" style="max-width:21rem"><a class="logo" href="#top"><span class="name" style="color:#f3e9dc">Sunny <em>Beauty</em> Salon</span><small>Charlotte · North Carolina</small></a>
+<p data-en="Women's hair and colorimetry specialists. We transform your beauty with passion." data-es="Especialistas en cabello de mujer y colorimetría. Transformamos tu belleza con pasión.">Women's hair and colorimetry specialists. We transform your beauty with passion.</p></div>
+<div class="col"><b style="color:#f3e9dc" data-en="Explore" data-es="Explorar">Explore</b><a href="#colour" data-en="Signature Colour" data-es="Color de autor">Signature Colour</a><a href="#menu" data-en="Services & Prices" data-es="Servicios y precios">Services &amp; Prices</a><a href="#gallery" data-en="Gallery" data-es="Galería">Gallery</a><a href="#quince">Quinceañera</a></div>
+<div class="col"><b style="color:#f3e9dc" data-en="Book" data-es="Reservar">Book</b><a href="https://sunnybeautysalon.glossgenius.com/" target="_blank" rel="noopener">GlossGenius</a><a href="tel:+17188770072">(718) 877-0072</a><a href="mailto:sunnybeautysnc@gmail.com">sunnybeautysnc@gmail.com</a><a href="https://www.instagram.com/sunnybeautysclt" target="_blank" rel="noopener">Instagram @sunnybeautysclt</a></div>
+<div class="col"><b style="color:#f3e9dc" data-en="Visit" data-es="Visítanos">Visit</b><span>10720 S Tryon St, Unit K</span><span>Charlotte, NC 28273</span><span>Mon–Sat 10 AM – 7 PM</span></div>
+</div>
+<div class="demo-note"><span>Demo concept — not the official website. Photos are stock placeholders; services, prices and hours from the salon's GlossGenius page.</span><span>Charlotte, NC</span></div>
+</div></footer>
+<script>
+const en=document.getElementById('langEn'),es=document.getElementById('langEs');
+function setLang(l){
+document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.dataset[l];});
+en.classList.toggle('active',l==='en');es.classList.toggle('active',l==='es');
+document.documentElement.lang=l;}
+en.addEventListener('click',()=>setLang('en'));
+es.addEventListener('click',()=>setLang('es'));
+const io=new IntersectionObserver(es2=>es2.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+document.querySelectorAll('img').forEach(im=>im.addEventListener('error',()=>{if(!im.dataset.fb){im.dataset.fb=1;im.src='https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80';}}));
+</script>
+</body></html>
