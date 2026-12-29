@@ -1,4 +1,5 @@
 import { CONTACT, FAQ_DATA } from '../data/siteData';
+import FieldVisual from './FieldVisual';
 
 export default function InfoModal({ modal, onClose, onOpenEnquiry, onSfx }) {
   if (!modal) return null;
@@ -89,11 +90,9 @@ export default function InfoModal({ modal, onClose, onOpenEnquiry, onSfx }) {
 
         {type === 'article' && (
           <div>
-            <img
-              src={payload.img}
-              alt=""
-              style={{ width: '100%', aspectRatio: '16/9', objectFit: 'cover', borderRadius: 16, marginBottom: 18 }}
-            />
+            <div style={{ marginBottom: 18 }}>
+              <FieldVisual type={payload.visual} />
+            </div>
             <h2 style={{ margin: '0 0 10px', fontSize: 26 }}>{payload.title}</h2>
             <p style={{ color: 'rgba(255,255,255,0.78)', lineHeight: 1.65, fontSize: 16 }}>
               {payload.text}

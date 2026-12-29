@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { PROCESS_DATA } from '../data/siteData';
+import FieldVisual from './FieldVisual';
 
 // Process section (keeps the original pinned clip-path stack):
 // 01 Discovery, 02 Design, 03 Build, 04 Launch & care.
@@ -89,7 +90,7 @@ export default function Products({ onSfx, onOpenEnquiry, scrollToProgress }) {
                   className={`pd-slide ${idx === activeIdx ? 'is-active' : ''}`}
                 >
                   <div className="pd-slide-media">
-                    <img src={step.preview} alt="" />
+                    <FieldVisual type={step.visual} />
                     <span className="pd-step-badge">{step.num}</span>
                   </div>
 

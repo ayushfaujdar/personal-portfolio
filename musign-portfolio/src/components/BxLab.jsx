@@ -68,6 +68,12 @@ export default function BxLab() {
           </h2>
 
           <span className="bxlab-sub">ayush® · India + US · Websites that sell</span>
+          <p className="bxlab-detail">
+            Salons, gyms, cafés, pharmacies and boutiques — I research your brand and
+            competitors, design around your photos and prices, build booking, checkout
+            and AI chat into the site, and launch it on your domain in about 7 days.
+            Fixed price agreed before we start: websites from ₹7,999 / $499.
+          </p>
         </div>
       </div>
     </section>

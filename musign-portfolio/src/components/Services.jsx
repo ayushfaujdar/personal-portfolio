@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SERVICES_DATA } from '../data/siteData';
+import FieldVisual from './FieldVisual';
 
 export default function Services({ onSfx, onOpenEnquiry, scrollToProgress }) {
   const outerRef = useRef(null);
@@ -109,6 +110,10 @@ export default function Services({ onSfx, onOpenEnquiry, scrollToProgress }) {
                           {srv.price} <span>{srv.priceNote}</span>
                         </p>
                         <p className="sv-desc">{srv.description}</p>
+                        <ul className="sv-features">
+                          {srv.features.map((f) => <li key={f}>✓ {f}</li>)}
+                        </ul>
+                        <p className="sv-outcome">{srv.outcome}</p>
                         {isExp && <p className="sv-detail">{srv.detail}</p>}
                       </div>
                       <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
@@ -136,7 +141,7 @@ export default function Services({ onSfx, onOpenEnquiry, scrollToProgress }) {
                     </div>
 
                     <div className="sv-stage-media">
-                      <img src={srv.img} alt={srv.title} />
+                      <FieldVisual type={srv.visual} />
                     </div>
                   </article>
                 );

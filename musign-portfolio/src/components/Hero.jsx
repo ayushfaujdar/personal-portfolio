@@ -1,6 +1,10 @@
 import { useEffect, useRef } from 'react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { HERO_BG, INTRO_POSTER } from '../data/siteData';
+import { WORKS_DATA } from '../data/siteData';
+import FieldVisual from './FieldVisual';
+
+const SHOWCASE = [[WORKS_DATA[0],'ecommerce'],[WORKS_DATA[1],'website'],[WORKS_DATA[5],'booking'],[WORKS_DATA[7],'chatbot']];
+const MARQUEE = ['Salon websites', 'E-commerce stores', 'AI chatbots', 'Online booking', 'Gym websites', 'Café websites', 'Pet grooming', 'Event decor', 'Pharmacy stores', 'Beauty studios'];
 
 const ABOUT_WORDS = 'Available for new website projects.'.split(' ');
 
@@ -202,7 +206,15 @@ export default function Hero({
         onPointerMove={handlePointerMove}
       >
         <div className="hero-pin">
-          <img ref={bgRef} className="hero-bg-img" src={HERO_BG} alt="" />
+          <div ref={bgRef} className="hero-showcase" aria-hidden="true">
+            {SHOWCASE.map(([w, visual], i) => (
+              <div key={w.name} className={`hero-shot hero-shot-${i}`}>
+                <div className="fv-bar"><i /><i /><i /><span>{w.name}</span></div>
+                <div className="hero-shot-fallback"><FieldVisual type={visual} /></div>
+                <iframe src={w.url} title="" loading="lazy" tabIndex={-1} />
+              </div>
+            ))}
+          </div>
           <canvas ref={canvasRef} className="hero-canvas" aria-hidden="true" />
           <div ref={coverRef} className="hero-cover-dark" aria-hidden="true" />
           <div className="hero-grain" aria-hidden="true" />
@@ -226,6 +238,18 @@ export default function Hero({
             <p ref={rightRef} className="hero-headline-right">
               THAT SELL.
             </p>
+          </div>
+
+          <div className="hero-cta-row">
+            <a className="hero-cta is-primary" href="#works">See 11 live websites ↓</a>
+            <a className="hero-cta" href="#services">Services &amp; prices</a>
+            <span className="hero-cta-note">From ₹7,999 / $499 · Live in ~7 days · India + US</span>
+          </div>
+
+          <div className="hero-marquee" aria-hidden="true">
+            <div className="hero-marquee-track">
+              {[...MARQUEE, ...MARQUEE].map((m, i) => <span key={i}>{m} ✦</span>)}
+            </div>
           </div>
 
           <p ref={pillRef} className="hero-availability">
@@ -271,7 +295,7 @@ export default function Hero({
               onOpenFilm();
             }}
           >
-            <img className="bv-pip-img" src={INTRO_POSTER} alt="Ayush Faujdar intro preview" />
+            <div className="bv-pip-img"><FieldVisual type="ecommerce" /></div>
             <canvas ref={pipCanvasRef} className="bv-pip-canvas" aria-hidden="true" />
             <div className="bv-pip-overlay">
               <span className="bv-pip-label">ayush® — intro</span>

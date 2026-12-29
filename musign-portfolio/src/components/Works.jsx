@@ -427,6 +427,7 @@ export default function Works({ onSfx, onOpenEnquiry }) {
                 </span>
               </span>
               <span className="wk-summary">{work.summary}</span>
+              <span className="wk-features">{work.features.map((f) => <i key={f}>✓ {f}</i>)}</span>
             </a>
           </li>
         ))}

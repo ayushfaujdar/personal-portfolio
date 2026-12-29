@@ -1,11 +1,6 @@
 // Ayush Faujdar — web designer & developer portfolio content.
-// Abstract visual imagery is reused from the original design system;
-// every work below links to a real, live website built by Ayush.
-const ASSET_BASE =
-  'https://zljshxrqfufdgdauahdm.supabase.co/storage/v1/object/public/uploads/musign/assets';
-
-export const HERO_BG = `${ASSET_BASE}/r6/vis/v18.webp`;
-export const INTRO_POSTER = `${ASSET_BASE}/r6/film/brand-film-pip.webp`;
+// Every visual on the page is either a live website preview or a
+// field-relevant UI mockup (FieldVisual) — no random stock imagery.
 
 export const CONTACT = {
   name: 'Ayush Faujdar',
@@ -60,6 +55,7 @@ export const WORKS_DATA = [
     accent: '#0B6B4A',
     summary:
       'A complete online pharmacy storefront — browse medicines and health products, add to cart and order, designed so repeat orders take seconds, not phone calls.',
+    features: ['Medicine catalogue & search', 'Cart & checkout', 'Repeat-order friendly'],
   },
   {
     name: 'MP09 Salon',
@@ -69,6 +65,7 @@ export const WORKS_DATA = [
     accent: '#14532d',
     summary:
       'Salon website concept that puts services, prices, branches and academy enquiries up front — so clients book online instead of waiting on DM replies.',
+    features: ['Services & academy courses', 'Branch details', 'WhatsApp booking'],
   },
   {
     name: 'The Party Pro',
@@ -78,6 +75,7 @@ export const WORKS_DATA = [
     accent: '#7c2d12',
     summary:
       'Luxury kids’ birthday and themed party decor, presented like a premium studio — galleries, packages and an enquiry flow that sells the celebration before the call.',
+    features: ['Theme galleries', 'Packages', 'Date enquiry flow'],
   },
   {
     name: 'Tathastu Salon',
@@ -87,6 +85,7 @@ export const WORKS_DATA = [
     accent: '#581c1c',
     summary:
       'Dark, maroon-and-gold luxury spa concept — therapies described like rituals, salon services and academy enquiries in one calm, premium page.',
+    features: ['Therapy menu', 'Salon services', 'Academy enquiries'],
   },
   {
     name: 'S. Tatsaya',
@@ -96,6 +95,7 @@ export const WORKS_DATA = [
     accent: '#0f766e',
     summary:
       'Light blush-and-teal calm for a family salon and spa — treatment journey, therapy menu and prices that prove the affordable positioning at a glance.',
+    features: ['Treatment journey', 'Therapy prices', 'Online booking'],
   },
   {
     name: 'Momentum Fitness',
@@ -105,6 +105,7 @@ export const WORKS_DATA = [
     accent: '#1c1917',
     summary:
       'High-energy gym concept built to convert trial visits into memberships — programs, trainers, pricing and a join-now path on every screen.',
+    features: ['Programs & trainers', 'Membership pricing', 'Trial booking'],
   },
   {
     name: 'M&R Café',
@@ -114,6 +115,7 @@ export const WORKS_DATA = [
     accent: '#7f1d1d',
     summary:
       'Southern soul-food café concept with the full menu, hours and catering front and centre — made for hungry customers deciding in ten seconds.',
+    features: ['Full menu', 'Hours & location', 'Catering enquiries'],
   },
   {
     name: 'Pawron Grooming',
@@ -123,6 +125,7 @@ export const WORKS_DATA = [
     accent: '#0B6B4A',
     summary:
       'At-home dog grooming concept for Miami & Broward — transformation galleries, services and booking that turns Instagram fans into appointments.',
+    features: ['Transformation gallery', 'Service areas', 'Appointment booking'],
   },
   {
     name: 'Balloon Joy',
@@ -132,6 +135,7 @@ export const WORKS_DATA = [
     accent: '#9d174d',
     summary:
       'Balloon decor concept for Metro Detroit parties — occasions, galleries and a date-and-city enquiry flow instead of endless text-message threads.',
+    features: ['Occasion galleries', 'Packages', 'Date & city enquiry'],
   },
   {
     name: 'Studio 421',
@@ -141,6 +145,7 @@ export const WORKS_DATA = [
     accent: '#292524',
     summary:
       'Boutique shopping concept for an “it girl closet” — new fits daily, same-day pickup and DM-to-shop turned into a real storefront.',
+    features: ['Shop the drop', 'Same-day pickup', 'Real checkout'],
   },
   {
     name: 'Sunny Beauty',
@@ -150,6 +155,7 @@ export const WORKS_DATA = [
     accent: '#a16207',
     summary:
       'Warm, bright beauty salon concept — services, stylists and online booking designed to fill the appointment book week after week.',
+    features: ['Services & stylists', 'Online booking', 'Gallery of work'],
   },
 ];
 
@@ -173,7 +179,8 @@ export const SERVICES_DATA = [
       'A fast, beautiful website that turns visitors into calls, bookings and walk-ins.',
     detail:
       'Home, services with prices, gallery, about, Google Maps, hours, reviews and contact — written and designed around your brand, mobile-first, with online booking and WhatsApp contact built in.',
-    img: `${ASSET_BASE}/r6/vis/v08.webp`,
+    visual: 'website',
+    features: ['Home, services & prices, gallery, about', 'Online booking + WhatsApp button', 'Google Maps, hours & reviews', 'Mobile-first, loads in under a second'], outcome: 'Customers see prices, trust you, and book — without a single DM.',
   },
   {
     id: 'ecommerce',
@@ -187,7 +194,8 @@ export const SERVICES_DATA = [
       'Your own online store — products, cart, checkout and orders, without marketplace commissions eating your margin.',
     detail:
       'Product catalogue, categories, cart and checkout, order notifications and a simple way to add new products yourself. Like the HealUp pharmacy store above — click it and try it.',
-    img: `${ASSET_BASE}/r6/vis/v02.webp`,
+    visual: 'ecommerce',
+    features: ['Product catalogue with categories & search', 'Cart, checkout & order notifications', 'Add products yourself in minutes', 'No marketplace commission on your sales'], outcome: 'Your shop stays open 24/7, even when your shutter is down.',
   },
   {
     id: 'chatbot',
@@ -201,7 +209,8 @@ export const SERVICES_DATA = [
       'An AI assistant on your website that answers prices, timings and service questions instantly — 24/7.',
     detail:
       'Trained on your services, prices and policies. It answers common questions, collects enquiries and hands over to you on WhatsApp or email when a human is needed.',
-    img: `${ASSET_BASE}/r6/vis/v10.webp`,
+    visual: 'chatbot',
+    features: ['Trained on your services, prices & policies', 'Answers instantly, day and night', 'Captures name, number & enquiry', 'Hands over to you on WhatsApp when needed'], outcome: 'No customer waits till morning for a price — and no enquiry is lost.',
   },
   {
     id: 'booking',
@@ -215,7 +224,8 @@ export const SERVICES_DATA = [
       'Customers pick a service, date and time and book themselves — you just get the notification.',
     detail:
       'Service menu, available slots, booking form and instant enquiry alerts to your email or WhatsApp. No more “price?” DMs at midnight going unanswered.',
-    img: `${ASSET_BASE}/r6/vis/v03.webp`,
+    visual: 'booking',
+    features: ['Service menu with real prices', 'Live slots — no double bookings', 'Instant alert on your WhatsApp/email', 'Automatic reminder to the customer'], outcome: 'Your appointment book fills itself while you work.',
   },
   {
     id: 'automation',
@@ -229,7 +239,8 @@ export const SERVICES_DATA = [
       'Enquiry alerts, review requests and follow-up messages that go out automatically, every time.',
     detail:
       'New enquiry → instant alert to you. Visit done → polite review request to the customer. Quiet week → a reminder offer. Small systems that quietly bring repeat business.',
-    img: `${ASSET_BASE}/r6/vis/v04.webp`,
+    visual: 'automation',
+    features: ['Instant enquiry alerts to you', 'Polite follow-ups on day 2 & 5', 'Review requests after every visit', 'Quiet-week reminder offers'], outcome: 'Repeat business without you remembering to chase anyone.',
   },
   {
     id: 'care',
@@ -243,7 +254,8 @@ export const SERVICES_DATA = [
       'Your website stays fast, secure and up to date — price changes, new photos, offers, done for you.',
     detail:
       'Monthly content updates, offer banners, backups and priority fixes. You run your business; I keep the website running. No lock-in — cancel whenever you like.',
-    img: `${ASSET_BASE}/r6/vis/v06-w800.webp`,
+    visual: 'care',
+    features: ['Price, photo & offer updates done for you', 'Backups and security checks', 'Speed kept under a second', 'Priority fixes when something breaks'], outcome: 'Your website always looks current — you never touch it.',
   },
 ];
 
@@ -256,7 +268,7 @@ export const PROCESS_DATA = [
     description:
       'We talk about your business: what you sell, who your customers are, and what the website must do — bookings, orders or calls. I research your brand, your Instagram and your competitors before designing anything.',
     points: ['Free first call', 'Brand & competitor research', 'Fixed price, agreed upfront'],
-    preview: `${ASSET_BASE}/r6/vis/v01.webp`,
+    visual: 'discovery',
   },
   {
     num: '02',
@@ -265,7 +277,7 @@ export const PROCESS_DATA = [
     description:
       'I design your homepage around your colours, photos and prices — not a recoloured template. You review the real design and tell me what to change before I build the rest.',
     points: ['Designed around your brand', 'Your photos & real prices', 'Revisions before build'],
-    preview: `${ASSET_BASE}/r6/vis/v13.webp`,
+    visual: 'design',
   },
   {
     num: '03',
@@ -274,7 +286,7 @@ export const PROCESS_DATA = [
     description:
       'I build every page, connect booking or checkout, add WhatsApp contact, Google Maps and the AI chatbot if you chose one — then test it on real phones, because that is where your customers are.',
     points: ['Booking / checkout connected', 'WhatsApp & Maps wired in', 'Tested on mobile first'],
-    preview: `${ASSET_BASE}/r6/vis/v10.webp`,
+    visual: 'build',
   },
   {
     num: '04',
@@ -283,7 +295,7 @@ export const PROCESS_DATA = [
     description:
       'Your website goes live on your domain and I show you how enquiries and orders reach you. After launch, the ₹999/mo care plan covers updates, offers and fixes — or you run it yourself, your choice.',
     points: ['Live on your domain', 'Enquiries straight to you', 'Optional ₹999/mo care plan'],
-    preview: `${ASSET_BASE}/r6/vis/v03.webp`,
+    visual: 'launch',
   },
 ];
 
@@ -292,50 +304,50 @@ export const FAQ_DATA = [
   {
     tag: 'Benefit',
     title: 'Customers book while you sleep',
-    text: 'Online booking and enquiry forms work at 2 AM, on Sundays, and during your busiest hour — the moments DMs go unanswered and customers book elsewhere.',
-    img: `${ASSET_BASE}/r6/vis/v08.webp`,
+    text: 'Online booking and enquiry forms work at 2 AM, on Sundays, and during your busiest hour — the moments DMs go unanswered and customers book elsewhere. Every booking lands on your WhatsApp with the service, date and customer number — you just confirm and show up.',
+    visual: 'clock',
   },
   {
     tag: 'FAQ',
     title: 'How long does it take?',
     text: 'Typically about 7 days from our first call to a live website, if photos and prices reach me on time. E-commerce stores can take a little longer depending on how many products you have.',
-    img: `${ASSET_BASE}/r6/vis/v02.webp`,
+    visual: 'cost',
   },
   {
     tag: 'Benefit',
     title: 'One person, no agency hand-offs',
     text: 'You talk to me, I design it, I build it, I launch it. No account managers, no “the team will get back to you” — and that is exactly why the price stays honest.',
-    img: `${ASSET_BASE}/r6/vis/v10.webp`,
+    visual: 'person',
   },
   {
     tag: 'FAQ',
     title: 'What do you need from me?',
-    text: 'Your logo if you have one, photos of your work or shop, your services and prices, and 30 minutes for a first call. No logo or photos yet? I will help you sort that out too.',
-    img: `${ASSET_BASE}/r6/vis/v03.webp`,
+    text: 'Your logo if you have one, photos of your work or shop, your services and prices, and 30 minutes for a first call. No logo or photos yet? I will help you sort that out too. Most clients send everything in one WhatsApp message and we are designing the next day.',
+    visual: 'discovery',
   },
   {
     tag: 'Benefit',
     title: 'Found on Google, trusted instantly',
-    text: 'Your services, prices, hours, map and reviews in one place. When someone searches “salon near me”, a real website is what makes them pick you over the next listing.',
-    img: `${ASSET_BASE}/r6/vis/v04.webp`,
+    text: 'Your services, prices, hours, map and reviews in one place. When someone searches “salon near me”, a real website is what makes them pick you over the next listing. Prices visible, booking one tap away, reviews right there — that is the difference between a search and a customer.',
+    visual: 'google',
   },
   {
     tag: 'FAQ',
     title: 'What does it cost, exactly?',
     text: 'Website design ₹7,999 ($499 US), e-commerce ₹14,999 ($799 US), AI chatbot ₹9,999, automation ₹4,999, care plan ₹999/mo. Booking is included with every website. The price we agree is the price you pay.',
-    img: `${ASSET_BASE}/r6/vis/v06-w800.webp`,
+    visual: 'cost',
   },
   {
     tag: 'Benefit',
     title: 'An AI chatbot that answers for you',
     text: 'Prices, timings, location, “do you do bridal makeup?” — answered instantly on your website, day and night, with real enquiries passed straight to you.',
-    img: `${ASSET_BASE}/r6/vis/v01.webp`,
+    visual: 'chatbot',
   },
   {
     tag: 'FAQ',
     title: 'I already have Instagram. Why a website?',
     text: 'Instagram is rented land — reach changes, accounts get restricted, and booking still happens in messy DMs. Your website is yours: it takes bookings, shows prices clearly and shows up on Google.',
-    img: `${ASSET_BASE}/r6/vis/v13.webp`,
+    visual: 'instagram',
   },
 ];
 

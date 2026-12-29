@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { CONTACT, FAQ_DATA } from '../data/siteData';
+import FieldVisual from './FieldVisual';
 
 // Benefits & FAQ (keeps the original 3-column scroll-scrubbed parallax).
 // Honest answers only — no invented testimonials or awards.
@@ -99,7 +100,7 @@ export default function Release({ onSfx, onOpenInfo }) {
                   }}
                 >
                   <div className="rl-card-img">
-                    <img src={item.img} alt="" loading="lazy" />
+                    <FieldVisual type={item.visual} />
                   </div>
                   <div className="rl-card-body">
                     <span className="rl-card-tag">{item.tag}</span>

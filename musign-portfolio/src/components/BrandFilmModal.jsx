@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { CONTACT, INTRO_POSTER, HERO_BG } from '../data/siteData';
+import { CONTACT } from '../data/siteData';
+import FieldVisual from './FieldVisual';
 
 export default function BrandFilmModal({ open, onClose, onSfx }) {
   const canvasRef = useRef(null);
@@ -68,33 +69,9 @@ export default function BrandFilmModal({ open, onClose, onSfx }) {
   return (
     <div className="modal-backdrop" role="dialog" aria-modal="true" aria-label="Ayush Faujdar intro" onClick={onClose}>
       <div className="bvm-box" onClick={(e) => e.stopPropagation()}>
-        <img
-          src={HERO_BG}
-          alt=""
-          style={{
-            position: 'absolute',
-            inset: 0,
-            width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            opacity: 0.62,
-            transform: playing ? 'scale(1.06)' : 'scale(1)',
-            transition: 'transform 6s ease',
-          }}
-        />
-        <img
-          src={INTRO_POSTER}
-          alt=""
-          style={{
-            position: 'absolute',
-            inset: 0,
-            width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            mixBlendMode: 'screen',
-            opacity: 0.55,
-          }}
-        />
+        <div style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', opacity: 0.9, padding: 40 }}>
+          <FieldVisual type="website" />
+        </div>
         <canvas
           ref={canvasRef}
           style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }}
