@@ -39,6 +39,14 @@ export default function ContactFooter({ onOpenEnquiry, onOpenInfo, onNavigate, o
                   </dd>
                 </div>
                 <div>
+                  <dt>LinkedIn</dt>
+                  <dd><a href={CONTACT.linkedinUrl} target="_blank" rel="noreferrer">{CONTACT.linkedinLabel}</a></dd>
+                </div>
+                <div>
+                  <dt>Portfolio</dt>
+                  <dd><a href={CONTACT.portfolioUrl} target="_blank" rel="noreferrer">{CONTACT.portfolioLabel}</a></dd>
+                </div>
+                <div>
                   <dt>Working with</dt>
                   <dd>Small businesses in India + the US</dd>
                 </div>
@@ -89,6 +97,8 @@ export default function ContactFooter({ onOpenEnquiry, onOpenInfo, onNavigate, o
               Instagram {CONTACT.instagramHandle}
             </a>
             <a href={`mailto:${CONTACT.email}`}>Email</a>
+            <a href={CONTACT.linkedinUrl} target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href={CONTACT.portfolioUrl} target="_blank" rel="noreferrer">Portfolio</a>
             <button
               type="button"
               onClick={() => {
@@ -112,7 +122,7 @@ export default function ContactFooter({ onOpenEnquiry, onOpenInfo, onNavigate, o
         <div className="r6-footer-corp">
           ayush® · Ayush Faujdar · Business websites, e-commerce stores and AI chatbots
           for small businesses in India and the US · {CONTACT.email} · Instagram{' '}
-          {CONTACT.instagramHandle}
+          {CONTACT.instagramHandle} · {CONTACT.portfolioLabel}
         </div>
       </footer>
     </div>

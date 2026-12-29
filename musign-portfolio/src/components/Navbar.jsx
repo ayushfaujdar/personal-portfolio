@@ -9,10 +9,15 @@ export default function Navbar({ onOpenEnquiry, onNavigate, onSfx }) {
     setMenuOpen((prev) => !prev);
   };
 
-  const handleLink = (href) => {
+  const handleLink = (href, serviceIndex) => {
     onSfx();
     setMenuOpen(false);
     onNavigate(href);
+    if (typeof serviceIndex === 'number') {
+      window.setTimeout(() => {
+        window.dispatchEvent(new CustomEvent('jump-service', { detail: serviceIndex }));
+      }, 650);
+    }
   };
 
   return (
@@ -109,7 +114,7 @@ export default function Navbar({ onOpenEnquiry, onNavigate, onSfx }) {
             <ul className="gm-list">
               {MEGA_MENU.services.map((srv) => (
                 <li key={srv.label}>
-                  <button type="button" onClick={() => handleLink(srv.href)}>
+                  <button type="button" onClick={() => handleLink(srv.href, srv.serviceIndex)}>
                     {srv.label}
                   </button>
                 </li>
@@ -142,6 +147,12 @@ export default function Navbar({ onOpenEnquiry, onNavigate, onSfx }) {
                 <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
                 <a href={CONTACT.instagramUrl} target="_blank" rel="noreferrer">
                   Instagram {CONTACT.instagramHandle}
+                </a>
+                <a href={CONTACT.linkedinUrl} target="_blank" rel="noreferrer">
+                  LinkedIn
+                </a>
+                <a href={CONTACT.portfolioUrl} target="_blank" rel="noreferrer">
+                  {CONTACT.portfolioLabel}
                 </a>
               </p>
             </div>

@@ -8,6 +8,10 @@ export const CONTACT = {
   email: 'ayushfaujdar007@gmail.com',
   instagramHandle: '@standal1_',
   instagramUrl: 'https://instagram.com/standal1_',
+  linkedinUrl: 'https://www.linkedin.com/in/ayush-faujdar-558571225',
+  linkedinLabel: 'linkedin.com/in/ayush-faujdar-558571225',
+  portfolioUrl: 'https://ayush-faujdar.vercel.app/',
+  portfolioLabel: 'ayush-faujdar.vercel.app',
 };
 
 export const MEGA_MENU = {
@@ -27,12 +31,12 @@ export const MEGA_MENU = {
     { label: 'Contact', href: '#contact' },
   ],
   services: [
-    { label: 'Website Design — ₹7,999 / $499', href: '#services' },
-    { label: 'E-commerce Store — ₹14,999 / $799', href: '#services' },
-    { label: 'AI Chatbot — ₹9,999', href: '#services' },
-    { label: 'Online Booking — included', href: '#services' },
-    { label: 'Automation — ₹4,999', href: '#services' },
-    { label: 'Care Plan — ₹999/mo', href: '#services' },
+    { label: 'Website Design — ₹7,999 / $499', href: '#services', serviceIndex: 0 },
+    { label: 'E-commerce Store — ₹14,999 / $799', href: '#services', serviceIndex: 1 },
+    { label: 'AI Chatbot — ₹9,999', href: '#services', serviceIndex: 2 },
+    { label: 'Online Booking — included', href: '#services', serviceIndex: 3 },
+    { label: 'Automation — ₹4,999', href: '#services', serviceIndex: 4 },
+    { label: 'Care Plan — ₹999/mo', href: '#services', serviceIndex: 5 },
   ],
   extras: [
     { label: 'Booking & enquiries built in', href: '#process' },

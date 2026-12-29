@@ -15,6 +15,8 @@ export default function QuickEnquiryModal({ open, initialService, onClose, onSfx
   const [showPrivacy, setShowPrivacy] = useState(false);
   const [error, setError] = useState('');
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [sendFailed, setSendFailed] = useState(false);
 
   useEffect(() => {
     if (open && initialService) {
@@ -28,7 +30,9 @@ export default function QuickEnquiryModal({ open, initialService, onClose, onSfx
   if (!open) return null;
 
   const resetAndClose = () => {
+    if (sending) return;
     setSubmitted(false);
+    setSendFailed(false);
     setStep(0);
     setError('');
     onClose();
@@ -57,14 +61,7 @@ export default function QuickEnquiryModal({ open, initialService, onClose, onSfx
     setStep((s) => Math.min(2, s + 1));
   };
 
-  const submitForm = (e) => {
-    e.preventDefault();
-    onSfx();
-    if (!consent) {
-      setError('Please agree to the collection and use of your personal data.');
-      return;
-    }
-    setError('');
+  const mailtoFallback = () => {
     const subject = encodeURIComponent(`New website enquiry — ${company}`);
     const body = encodeURIComponent(
       [
@@ -76,12 +73,59 @@ export default function QuickEnquiryModal({ open, initialService, onClose, onSfx
         budget ? `Budget: ${budget}` : null,
         '',
         message || '(no extra details)',
-      ]
-        .filter(Boolean)
-        .join('\n')
+      ].filter(Boolean).join('\n')
     );
     window.location.href = `mailto:${CONTACT.email}?subject=${subject}&body=${body}`;
-    setSubmitted(true);
+  };
+
+  const submitForm = async (e) => {
+    e.preventDefault();
+    onSfx();
+    if (sending) return;
+    if (!company.trim() || !name.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      setStep(0);
+      setError('Please add your business name, your name and a valid email.');
+      return;
+    }
+    if (services.length === 0) {
+      setStep(1);
+      setError('Please choose at least one service.');
+      return;
+    }
+    if (!consent) {
+      setError('Please agree to the collection and use of your personal data.');
+      return;
+    }
+    setError('');
+    setSendFailed(false);
+    setSending(true);
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${CONTACT.email}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          _subject: `New website enquiry — ${company}`,
+          _template: 'table',
+          _captcha: 'false',
+          Business: company,
+          Name: name,
+          Email: email,
+          'Phone / WhatsApp': phone || '—',
+          Services: services.join(', '),
+          Budget: budget || '—',
+          Message: message || '(no extra details)',
+          _replyto: email,
+        }),
+      });
+      const data = await res.json().catch(() => null);
+      if (!res.ok || (data && data.success === false)) throw new Error('send failed');
+      setSubmitted(true);
+    } catch {
+      setSendFailed(true);
+      setError('Sending failed — your enquiry was NOT sent. Use the email button below instead.');
+    } finally {
+      setSending(false);
+    }
   };
 
   const pct = submitted ? 100 : step === 0 ? 33 : step === 1 ? 66 : 90;
@@ -95,7 +139,7 @@ export default function QuickEnquiryModal({ open, initialService, onClose, onSfx
               {fullBrief ? 'Full brief' : 'Quick note'}
             </span>
             <h2 id="qeH" style={{ margin: '4px 0 0', fontSize: 24 }}>
-              {submitted ? 'Almost done — check your email app.' : 'Start a project'}
+              {submitted ? 'Enquiry sent — thank you!' : 'Start a project'}
             </h2>
           </div>
           <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
@@ -124,9 +168,9 @@ export default function QuickEnquiryModal({ open, initialService, onClose, onSfx
         {submitted ? (
           <div>
             <p style={{ color: 'rgba(255,255,255,0.78)', lineHeight: 1.6 }}>
-              Your email app should have opened with your enquiry addressed to Ayush —
-              just press send there. If it didn’t open, email {CONTACT.email} directly
-              or DM {CONTACT.instagramHandle} on Instagram.
+              Your enquiry has been emailed to Ayush ({CONTACT.email}). He usually
+              replies within a day with a fixed price and a launch date. You can also
+              DM {CONTACT.instagramHandle} on Instagram.
             </p>
             <div
               style={{
@@ -300,7 +344,12 @@ export default function QuickEnquiryModal({ open, initialService, onClose, onSfx
               </div>
             )}
 
-            {error && <p className="qe-err">{error}</p>}
+            {error && <p className="qe-err" role="alert">{error}</p>}
+            {sendFailed && (
+              <button type="button" className="pill-btn" onClick={mailtoFallback}>
+                Send via your email app instead →
+              </button>
+            )}
 
             <div className="qe-ft">
               <button
@@ -322,8 +371,8 @@ export default function QuickEnquiryModal({ open, initialService, onClose, onSfx
                   Next →
                 </button>
               ) : (
-                <button type="submit" className="gnb-cta">
-                  Send via email →
+                <button type="submit" className="gnb-cta" disabled={sending}>
+                  {sending ? 'Sending…' : 'Send enquiry →'}
                 </button>
               )}
             </div>

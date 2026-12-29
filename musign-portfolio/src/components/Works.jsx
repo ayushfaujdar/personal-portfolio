@@ -446,6 +446,7 @@ export default function Works({ onSfx, onOpenEnquiry }) {
             View all {WORKS_DATA.length} works ↓
           </button>
         ) : (
+          <>
           <button
             type="button"
             className="pill-btn wk-more-btn"
@@ -455,7 +456,11 @@ export default function Works({ onSfx, onOpenEnquiry }) {
             }}
           >
             Want one like these? Start your project →
-          </button>
+          </button>{' '}
+            <button type="button" className="pill-btn wk-more-btn" onClick={() => { onSfx(); setShowAll(false); }}>
+              Show less ↑
+            </button>
+          </>
         )}
       </div>
     </section>

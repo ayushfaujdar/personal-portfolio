@@ -11,7 +11,7 @@ const ABOUT_WORDS = 'Available for new website projects.'.split(' ');
 export default function Hero({
   soundOn,
   onToggleSound,
-  onOpenFilm,
+  onNavigate,
   onSfx,
   hudBarRef,
   hudRingRef,
@@ -19,7 +19,6 @@ export default function Hero({
 }) {
   const trackRef = useRef(null);
   const canvasRef = useRef(null);
-  const pipCanvasRef = useRef(null);
   const leftRef = useRef(null);
   const rightRef = useRef(null);
   const centerRef = useRef(null);
@@ -35,10 +34,8 @@ export default function Hero({
   // Interactive liquid light shader canvas + PiP kinetic film canvas (emerald)
   useEffect(() => {
     const canvas = canvasRef.current;
-    const pipCanvas = pipCanvasRef.current;
     if (!canvas) return undefined;
     const ctx = canvas.getContext('2d');
-    const pCtx = pipCanvas ? pipCanvas.getContext('2d') : null;
     if (!ctx) return undefined;
 
     let raf = 0;
@@ -50,10 +47,6 @@ export default function Hero({
     const resize = () => {
       canvas.width = window.innerWidth;
       canvas.height = window.innerHeight;
-      if (pipCanvas) {
-        pipCanvas.width = 320;
-        pipCanvas.height = 180;
-      }
     };
     resize();
 
@@ -94,17 +87,6 @@ export default function Hero({
         orb.addColorStop(1, 'rgba(0,0,0,0)');
         ctx.fillStyle = orb;
         ctx.fillRect(0, 0, canvas.width, canvas.height);
-      }
-
-      if (pCtx && pipCanvas) {
-        pCtx.clearRect(0, 0, pipCanvas.width, pipCanvas.height);
-        const sx = (Math.sin(t * 1.4) * 0.5 + 0.5) * pipCanvas.width;
-        const sy = (Math.cos(t * 0.9) * 0.5 + 0.5) * pipCanvas.height;
-        const pGrad = pCtx.createRadialGradient(sx, sy, 8, sx, sy, 140);
-        pGrad.addColorStop(0, 'rgba(110, 231, 183, 0.42)');
-        pGrad.addColorStop(1, 'rgba(0,0,0,0)');
-        pCtx.fillStyle = pGrad;
-        pCtx.fillRect(0, 0, pipCanvas.width, pipCanvas.height);
       }
 
       raf = requestAnimationFrame(render);
@@ -241,8 +223,8 @@ export default function Hero({
           </div>
 
           <div className="hero-cta-row">
-            <a className="hero-cta is-primary" href="#works">See 11 live websites ↓</a>
-            <a className="hero-cta" href="#services">Services &amp; prices</a>
+            <a className="hero-cta is-primary" href="#works" onClick={(e) => { e.preventDefault(); onSfx(); onNavigate('#works'); }}>See 11 live websites ↓</a>
+            <a className="hero-cta" href="#services" onClick={(e) => { e.preventDefault(); onSfx(); onNavigate('#services'); }}>Services &amp; prices</a>
             <span className="hero-cta-note">From ₹7,999 / $499 · Live in ~7 days · India + US</span>
           </div>
 
@@ -286,27 +268,6 @@ export default function Hero({
       {/* Fixed Bottom Viewport Controls & Scroll Progress Ring */}
       <div ref={hudBarRef} className="hero-bottom-bar">
         <div className="hero-bottom-left">
-          <button
-            type="button"
-            className="bv-pip"
-            aria-label="Play intro"
-            onClick={() => {
-              onSfx();
-              onOpenFilm();
-            }}
-          >
-            <div className="bv-pip-img"><FieldVisual type="ecommerce" /></div>
-            <canvas ref={pipCanvasRef} className="bv-pip-canvas" aria-hidden="true" />
-            <div className="bv-pip-overlay">
-              <span className="bv-pip-label">ayush® — intro</span>
-              <span className="bv-pip-expand" aria-hidden="true">
-                <svg width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.6">
-                  <path d="M8.5 1.5h4v4M5.5 12.5h-4v-4M12.5 1.5 8 6M1.5 12.5 6 8" />
-                </svg>
-              </span>
-            </div>
-          </button>
-
           <div className="ui-bl-row">
             <button
               type="button"

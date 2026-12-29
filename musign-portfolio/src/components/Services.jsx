@@ -42,6 +42,12 @@ export default function Services({ onSfx, onOpenEnquiry, scrollToProgress }) {
     return () => st.kill();
   }, []);
 
+  useEffect(() => {
+    const onJump = (e) => jumpToService(e.detail);
+    window.addEventListener('jump-service', onJump);
+    return () => window.removeEventListener('jump-service', onJump);
+  });
+
   const jumpToService = (idx) => {
     onSfx();
     lastIdxRef.current = idx;

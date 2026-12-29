@@ -14,7 +14,6 @@ import Release from './components/Release';
 import Clients from './components/Clients';
 import ContactFooter from './components/ContactFooter';
 import SoundPanel from './components/SoundPanel';
-import BrandFilmModal from './components/BrandFilmModal';
 import QuickEnquiryModal from './components/QuickEnquiryModal';
 import InfoModal from './components/InfoModal';
 import { audioEngine } from './lib/audioEngine';
@@ -30,7 +29,6 @@ export default function App() {
   const [soundOn, setSoundOn] = useState(false);
   const [soundPanelOpen, setSoundPanelOpen] = useState(false);
   const [sfxMode, setSfxMode] = useState('soft');
-  const [filmOpen, setFilmOpen] = useState(false);
   const [enquiryState, setEnquiryState] = useState({ open: false, service: '' });
   const [infoModal, setInfoModal] = useState(null);
 
@@ -96,6 +94,10 @@ export default function App() {
   }, [soundOn, sfxMode]);
 
   const handleToggleSound = () => {
+    if (soundOn && !soundPanelOpen) {
+      setSoundPanelOpen(true);
+      return;
+    }
     setSoundOn((prev) => {
       const next = !prev;
       if (next) {
@@ -130,6 +132,27 @@ export default function App() {
   }, []);
 
   const openEnquiry = (service = '') => setEnquiryState({ open: true, service });
+
+  // Lock page scroll while any modal is open; Esc closes the topmost layer.
+  useEffect(() => {
+    const anyOpen = enquiryState.open || Boolean(infoModal);
+    if (lenisRef.current) {
+      if (anyOpen) lenisRef.current.stop();
+      else lenisRef.current.start();
+    }
+    document.body.style.overflow = anyOpen ? 'hidden' : '';
+    const onKey = (e) => {
+      if (e.key !== 'Escape') return;
+      if (enquiryState.open) setEnquiryState({ open: false, service: '' });
+      else if (infoModal) setInfoModal(null);
+      else if (soundPanelOpen) setSoundPanelOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = '';
+    };
+  }, [enquiryState.open, infoModal, soundPanelOpen]);
   const openInfo = (type, payload) => setInfoModal({ type, payload });
 
   return (
@@ -146,7 +169,7 @@ export default function App() {
         <Hero
           soundOn={soundOn}
           onToggleSound={handleToggleSound}
-          onOpenFilm={() => setFilmOpen(true)}
+          onNavigate={navigateTo}
           onSfx={playSfx}
           hudBarRef={hudBarRef}
           hudRingRef={hudRingRef}
@@ -188,11 +211,6 @@ export default function App() {
         onClose={() => setSoundPanelOpen(false)}
       />
 
-      <BrandFilmModal
-        open={filmOpen}
-        onClose={() => setFilmOpen(false)}
-        onSfx={playSfx}
-      />
 
       <QuickEnquiryModal
         open={enquiryState.open}
